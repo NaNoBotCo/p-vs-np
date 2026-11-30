@@ -1,6 +1,7 @@
 SOURCE WATCHER
 
-The job in .github/workflows/watch.yml runs tools/collect.py every 15 minutes, and can also be started by hand from the Actions tab. GitHub may start scheduled jobs late. Taking the two schedule lines out of that file stops the polling.
+The job in .github/workflows/watch.yml runs tools/collect.py on a schedule of four times an hour (minutes 7, 22, 37, 52), and can also be started by hand: gh workflow run watch -R NaNoBotCo/p-vs-np. Taking the two schedule lines out of that file stops the polling.
+GitHub starts scheduled jobs late in this organisation. Weekly jobs in two sister repositories started 9 to 12 hours after their set time on 9, 16 and 23 Nov 2026, and this job's first schedule (every 15 minutes) did not fire once in its first 4.5 hours on 30 Nov. A late poll with no failed run is GitHub's scheduler, not a fault in the code.
 It reads the sources in data/sources.json that have a "watch" entry: a page that must still show an expected word, an RSS or Atom feed, a GitHub repository's commits, and the arXiv cs.CC listing filtered by keywords.
 The first successful poll of a source records what is there and files nothing. Later polls file a candidate for a new item, a changed title or update time, wording about a withdrawal, retraction, erratum or correction, or a page that no longer shows its expected word.
 An item whose address is already in data/events.json or data/sources.json is skipped.
