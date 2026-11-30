@@ -526,7 +526,7 @@ function drawLive() {
     var late = w.stale || Date.now() - Date.parse(w.polled_at) > 3 * 3600e3;      /* the job may have stopped: an old poll is late too */
     mo.className = "monitor" + (late ? " late" : "");
     mo.textContent = (late ? L("Monitoring delayed. Last full check: ", "การตรวจอัตโนมัติล่าช้า ตรวจครบครั้งล่าสุด: ") + stamp(w.last_all_ok_at || "") + ". " : "") +
-      L("Sources polled ", "ตรวจที่มาอัตโนมัติเมื่อ ") + stamp(w.polled_at) + L(": " + ok + " of " + ids.length + " answered. Waiting for a person to read: ", ": ตอบกลับ " + ok + " จาก " + ids.length + " แหล่ง รอคนอ่าน: ") + (w.candidates_open || 0) +
+      L("Sources polled ", "ตรวจที่มาอัตโนมัติเมื่อ ") + stamp(w.polled_at) + L(": " + ok + " of " + ids.length + " answered. Finds waiting for review: ", ": ตอบกลับ " + ok + " จาก " + ids.length + " แหล่ง สิ่งที่พบและรอตรวจทาน: ") + (w.candidates_open || 0) +
       L(". Last change to this page's text: ", " แก้ข้อความในหน้านี้ล่าสุด: ") + stamp((s || D.status).editorial_updated_at) + ".";
   }
 }
