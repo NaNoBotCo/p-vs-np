@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-sim="off" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#06080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2306080c'/%3E%3Cpath d='M14 24h36M14 40h36M40 10L24 54' stroke='%238dffc0' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>P vs NP: A Ghost Story</title>
+<meta name="description" content="Can every answer that is easy to check also be easy to find? Nobody knows. P vs NP as a ghost story with sources: a house to haunt, a graveyard of questions machines reached in autumn 2026, five doors, a library nobody has read. English and Thai.">
+<link rel="canonical" href="<!--@url-->">
+<link rel="alternate" type="application/atom+xml" title="P vs NP: approved entries and corrections" href="<!--@url-->feed.xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="NaNoBotCo">
+<meta property="og:title" content="P vs NP: A Ghost Story · เรื่องผี">
+<meta property="og:description" content="Can every answer that is easy to check also be easy to find? Nobody knows. · คำตอบที่ตรวจได้เร็ว จะหาได้เร็วด้วยไหม ยังไม่มีใครรู้">
+<meta property="og:url" content="<!--@url-->">
+<meta property="og:image" content="<!--@url-->card.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A neon sign reading P is not equal to NP over a dark hill with a lit house and gravestones. Status line: P vs NP unsolved.">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="th_TH">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="<!--@url-->card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Atkinson+Hyperlegible:wght@400;700&family=Kanit:wght@600;800&family=Sarabun:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+<!--@css-->
+</style>
+</head>
+<body>
+<canvas id="night" aria-hidden="true"></canvas>
+
+<div class="bar pad" id="bar">
+  <p class="strip" id="strip"><!--@strip--></p>
+  <div class="pill" role="group" aria-label="Language">
+    <button type="button" data-lang-set="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang-set="th" aria-pressed="false" lang="th">ไทย</button>
+  </div>
+</div>
+<div class="simbar pad" id="simbar" hidden>
+  <p><b><span class="en">SIMULATION</span><span class="th" lang="th">ภาพจำลอง</span></b> <span class="en">an imagined world where P = NP. Nothing here is news.</span><span class="th" lang="th">โลกสมมุติที่ P = NP ไม่มีอะไรในนี้เป็นข่าว</span></p>
+  <button type="button" class="go small" data-sim-set="off"><span class="en">Back to the known world</span><span class="th" lang="th">กลับสู่โลกที่รู้จัก</span></button>
+</div>
+
+<main id="top">
+
+<section class="hero pad" id="hero">
+  <p class="kicker">P vs NP · <span class="en">A ghost story</span><span class="th" lang="th">เรื่องผี</span></p>
+  <h1><span class="en">Some secrets are safe because they are easy to check and hard to find.</span><span class="th" lang="th">ความลับบางอย่างปลอดภัย เพราะตรวจง่ายแต่หายาก</span></h1>
+  <p class="second"><span class="en">Nobody knows whether that difference is fundamental.</span><span class="th" lang="th">ยังไม่มีใครรู้ว่าความต่างนี้เป็นกฎตายตัวหรือไม่</span></p>
+  <p class="third"><span class="en">AI is producing new mathematics. The P vs NP question is still open.</span><span class="th" lang="th">AI กำลังสร้างคณิตศาสตร์ใหม่ ส่วนคำถาม P กับ NP ยังเปิดอยู่</span></p>
+
+  <div class="stage">
+    <div class="sign" id="sign">
+      <span aria-hidden="true">P</span>
+      <button type="button" class="slashbtn" id="slash" aria-pressed="false"><span class="eqs" aria-hidden="true">=</span><i class="slashbar" aria-hidden="true"></i><span class="sr" id="slashlabel">The slash. Press to imagine a world where P equals NP.</span></button>
+      <span aria-hidden="true">NP</span>
+    </div>
+    <p class="caption simoff"><span class="en">The slash is a conjecture: widely believed, not proved. <b>Touch it</b> to imagine a world without it.</span><span class="th" lang="th">ขีดนี้คือข้อคาดการณ์ คนส่วนใหญ่เชื่อ แต่ยังไม่มีใครพิสูจน์ <b>แตะขีด</b>เพื่อจินตนาการโลกที่ไม่มีมัน</span></p>
+    <p class="caption simon"><span class="en">Imagined world. Same house, same rule, and the answer arrives as fast as it is checked.</span><span class="th" lang="th">โลกสมมุติ บ้านหลังเดิม กฎเดิม แต่คำตอบมาถึงเร็วเท่ากับที่ตรวจได้</span></p>
+    <div class="starter">
+      <p class="rule"><span class="en">Three haunt this house. Rooms that share a wall get different ones. Tap a room.</span><span class="th" lang="th">บ้านนี้มีสามตน ห้องที่ผนังติดกันต้องไม่ซ้ำตน แตะห้อง</span></p>
+      <svg id="starter" viewBox="0 0 800 380" role="group" aria-label="House with 5 rooms"></svg>
+      <p class="say" id="startersay" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band pad" id="house"><div class="wrap">
+  <h2><span class="en">The impossible house</span><span class="th" lang="th">บ้านที่เป็นไปไม่ได้</span></h2>
+  <p><span class="en"><b>P</b>: questions a computer answers fast. <b>NP</b>: questions where a computer checks a proposed answer fast.</span><span class="th" lang="th"><b>P</b> คือโจทย์ที่คอมพิวเตอร์หาคำตอบได้เร็ว <b>NP</b> คือโจทย์ที่คอมพิวเตอร์ตรวจคำตอบที่มีคนเสนอมาได้เร็ว</span></p>
+  <p><span class="en">A filled-in house is a certificate: anyone can check it wall by wall. Whether a valid one exists at all is the question.</span><span class="th" lang="th">บ้านที่ใส่ครบแล้วคือ certificate ใครก็ตรวจได้ทีละผนัง ส่วนคำถามคือ มีแบบที่ถูกต้องอยู่หรือไม่</span></p>
+
+  <div class="toy" id="bighouse">
+    <svg id="housesvg" viewBox="0 0 1200 1040" role="group" aria-label="House with 13 rooms"></svg>
+    <div class="legend" id="houselegend"></div>
+    <p class="say" id="housesay" role="status" aria-live="polite"></p>
+    <div class="row">
+      <button type="button" class="go big" id="hcheck"><span class="en">Is my answer right?</span><span class="th" lang="th">ตรวจคำตอบของฉัน</span></button>
+      <button type="button" class="go" id="hclear"><span class="en">Clear</span><span class="th" lang="th">ล้าง</span></button>
+    </div>
+    <div class="row" role="group" aria-labelledby="hsolv">
+      <span class="lab" id="hsolv"><span class="en">Let a machine search:</span><span class="th" lang="th">ให้เครื่องค้น:</span></span>
+      <button type="button" class="go" id="hbrute"><span class="en">Try every way</span><span class="th" lang="th">ลองทุกแบบ</span></button>
+      <button type="button" class="go" id="hback"><span class="en">Backtracking</span><span class="th" lang="th">ค้นแบบย้อนรอย</span></button>
+      <button type="button" class="go" id="horacle"><span class="en">Oracle (fiction)</span><span class="th" lang="th">ออราเคิล (เรื่องแต่ง)</span></button>
+      <button type="button" class="go" id="hstop" hidden><span class="en">Stop</span><span class="th" lang="th">หยุด</span></button>
+    </div>
+    <dl class="stats" id="hstats"></dl>
+  </div>
+
+  <h3><span class="en">The annex</span><span class="th" lang="th">ปีกบ้านที่ต่อเติม</span></h3>
+  <p><span class="en">Rooms joined by corridors, built from a seed. Same rule: two rooms on one corridor get different ones.</span><span class="th" lang="th">ห้องที่เชื่อมกันด้วยทางเดิน สร้างจากเลขตั้งต้น กฎเดิม: สองห้องบนทางเดินเดียวกันต้องไม่ซ้ำตน</span></p>
+  <div class="toy" id="annex">
+    <canvas id="annexcv" width="900" height="620" role="img" aria-label="Rooms and corridors of the annex"></canvas>
+    <div class="row">
+      <span class="lab"><span class="en">Rooms</span><span class="th" lang="th">ห้อง</span></span>
+      <div class="seg" id="an-n" role="group"></div>
+    </div>
+    <div class="row">
+      <span class="lab"><span class="en">Corridors</span><span class="th" lang="th">ทางเดิน</span></span>
+      <div class="seg" id="an-d" role="group"></div>
+    </div>
+    <div class="row">
+      <label class="lab" for="an-seed"><span class="en">Seed</span><span class="th" lang="th">เลขตั้งต้น</span></label>
+      <input type="number" id="an-seed" inputmode="numeric" min="1" max="999999" value="7">
+      <button type="button" class="go" id="an-new"><span class="en">New seed</span><span class="th" lang="th">เลขใหม่</span></button>
+    </div>
+    <div class="row">
+      <button type="button" class="go big" id="an-run"><span class="en">Search</span><span class="th" lang="th">ค้น</span></button>
+      <button type="button" class="go" id="an-stop" hidden><span class="en">Stop</span><span class="th" lang="th">หยุด</span></button>
+      <button type="button" class="go" id="an-oracle"><span class="en">Oracle (fiction)</span><span class="th" lang="th">ออราเคิล (เรื่องแต่ง)</span></button>
+      <button type="button" class="go" id="an-share"><span class="en">Share this house</span><span class="th" lang="th">แชร์บ้านหลังนี้</span></button>
+    </div>
+    <p class="say" id="an-say" role="status" aria-live="polite"></p>
+    <dl class="stats" id="an-stats"></dl>
+  </div>
+  <p><span class="en">The count of fillings is the size of the haystack. It is not a forecast of search time, and not a proof that search must be slow: this solver often finishes in milliseconds. What nobody has is a method proved fast on every house, or a proof that there is none.</span><span class="th" lang="th">จำนวนวิธีจัดคือขนาดของกองฟาง ไม่ใช่คำทำนายเวลาค้น และไม่ใช่ข้อพิสูจน์ว่าการค้นต้องช้า ตัวแก้นี้มักจบในไม่กี่มิลลิวินาที สิ่งที่ยังไม่มีใครมี คือวิธีที่พิสูจน์แล้วว่าเร็วกับทุกบ้าน หรือข้อพิสูจน์ว่าไม่มีวิธีเช่นนั้น</span></p>
+  <details class="deep"><summary><span class="en">Deciding and finding</span><span class="th" lang="th">การตัดสินกับการหา</span></summary>
+    <p><span class="en">The formal question is yes or no: can this house be filled? A fast yes-or-no method also finds a filling. Fix one room, ask again, and go on room by room. Three-colouring is on Stephen Cook's list of NP-complete problems: a fast method for it is a fast method for everything in NP.</span><span class="th" lang="th">คำถามแบบเป็นทางการคือ ใช่หรือไม่: บ้านนี้ใส่ครบได้ไหม วิธีตอบใช่หรือไม่ที่เร็วก็หาคำตอบได้ด้วย กำหนดห้องหนึ่ง ถามใหม่ แล้วทำต่อทีละห้อง การระบายสามสีอยู่ในรายการโจทย์ NP-complete ของ Stephen Cook วิธีเร็วของข้อนี้คือวิธีเร็วของทุกอย่างใน NP</span> <a class="ref" href="https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf" rel="noopener">[2]</a></p>
+  </details>
+</div></section>
+
+<section class="band pad" id="graveyard"><div class="wrap">
+  <h2><span class="en">Graveyard</span><span class="th" lang="th">สุสาน</span></h2>
+  <p><span class="en">Old questions that machines reached since September. <b>Carved</b>: a formal proof is public and named experts have written the argument up. <b>Chalked</b>: a proof or paper is public, and human review is open or unreported. None of them is a step on a path to the open grave.</span><span class="th" lang="th">คำถามเก่าแก่ที่เครื่องไปถึงตั้งแต่เดือนกันยายน <b>ป้ายสลัก</b>: มีบทพิสูจน์แบบเป็นทางการให้ดู และผู้เชี่ยวชาญที่ระบุชื่อเขียนอธิบายแล้ว <b>ป้ายชอล์ก</b>: มีบทพิสูจน์หรือบทความให้ดู แต่การตรวจโดยคนยังไม่เสร็จหรือไม่มีรายงาน ไม่มีป้ายไหนเป็นขั้นบันไดไปสู่หลุมที่ยังเปิดอยู่</span></p>
+  <nav class="yard" id="yard" aria-label="Stones">
+<!--@yard-->
+  </nav>
+  <div id="accounts">
+<!--@accounts-->
+  </div>
+  <h3><span class="en">Latest inscriptions</span><span class="th" lang="th">จารึกล่าสุด</span></h3>
+  <ul class="latest">
+<!--@latest-->
+  </ul>
+</div></section>
+
+<section class="band pad" id="doors"><div class="wrap">
+  <h2><span class="en">Five doors</span><span class="th" lang="th">ประตูห้าบาน</span></h2>
+  <p><span class="en">In 1995 Russell Impagliazzo drew five worlds. We live in one. Which one is not known. Open a door and try three ordinary things there.</span><span class="th" lang="th">ปี 1995 Russell Impagliazzo วาดโลกไว้ห้าแบบ เราอยู่ในแบบใดแบบหนึ่ง ยังไม่มีใครรู้ว่าแบบไหน เปิดประตูแล้วลองทำเรื่องธรรมดาสามอย่างในนั้น</span> <a class="ref" href="https://doi.org/10.1109/SCT.1995.514853" rel="noopener">[5]</a></p>
+  <div class="hall" id="hall"></div>
+  <div class="slabtext" id="chamber"></div>
+  <p><b><span class="en">P ≠ NP is true behind four of these doors. Working locks are behind two.</span><span class="th" lang="th">P ≠ NP เป็นจริงหลังประตูสี่บานในนี้ แต่กุญแจที่ใช้ได้อยู่หลังประตูแค่สองบาน</span></b></p>
+  <div class="scroller">
+<!--@worlds-->
+  </div>
+</div></section>
+
+<section class="band pad" id="locks"><div class="wrap">
+  <h2><span class="en">Locks</span><span class="th" lang="th">กุญแจ</span></h2>
+  <p><span class="en">Ordinary things, and the puzzle each one rests on. Pick a case. Two of the three are illustrations.</span><span class="th" lang="th">ของธรรมดา กับโจทย์ที่แต่ละอย่างพึ่งอยู่ เลือกกรณี สองในสามกรณีเป็นภาพประกอบ</span></p>
+  <div class="seg wide" id="regimes" role="group" aria-label="Case"></div>
+  <div class="slabtext" id="regimetext" role="status" aria-live="polite"></div>
+  <div class="lockwall" id="lockwall"></div>
+  <div class="slabtext" id="locktext" role="status" aria-live="polite"></div>
+
+  <h3><span class="en">A toy vault</span><span class="th" lang="th">ตู้นิรภัยของเล่น</span></h3>
+  <div class="toy" id="vault">
+    <p><span class="en">A made-up lock, built here, with a short key. Checking one key takes one step. Finding the key by trying takes up to 2<sup>bits</sup> steps.</span><span class="th" lang="th">กุญแจสมมุติที่สร้างขึ้นตรงนี้ มีกุญแจสั้น ๆ การตรวจกุญแจหนึ่งดอกใช้หนึ่งขั้น การหากุญแจด้วยการลองใช้มากสุด 2<sup>บิต</sup> ขั้น</span></p>
+    <div class="row"><span class="lab"><span class="en">Key length, bits</span><span class="th" lang="th">ความยาวกุญแจ (บิต)</span></span><div class="seg" id="v-bits" role="group"></div></div>
+    <div class="row">
+      <button type="button" class="go big" id="v-run"><span class="en">Try keys in order</span><span class="th" lang="th">ลองกุญแจตามลำดับ</span></button>
+      <button type="button" class="go" id="v-stop" hidden><span class="en">Stop</span><span class="th" lang="th">หยุด</span></button>
+      <button type="button" class="go" id="v-oracle"><span class="en">Oracle (fiction)</span><span class="th" lang="th">ออราเคิล (เรื่องแต่ง)</span></button>
+    </div>
+    <div class="meter" aria-hidden="true"><i id="v-bar"></i></div>
+    <p class="say" id="v-say" role="status" aria-live="polite"></p>
+    <p class="note"><span class="en">Each added bit doubles the pile. Keys in use today are 128 or 256 bits long.</span><span class="th" lang="th">ทุกบิตที่เพิ่มทำให้กองใหญ่ขึ้นเท่าตัว กุญแจที่ใช้กันวันนี้ยาว 128 หรือ 256 บิต</span></p>
+  </div>
+
+  <h3><span class="en">The same method would also find</span><span class="th" lang="th">วิธีเดียวกันจะหาสิ่งเหล่านี้ได้ด้วย</span></h3>
+  <div class="gifts">
+    <div class="gift"><b><span class="en">Proofs of a set length</span><span class="th" lang="th">บทพิสูจน์ที่ยาวไม่เกินกำหนด</span></b><p><span class="en">Stephen Cook: a computer could find a formal proof of any theorem that has one of reasonable length, because checking a formal proof is fast. He adds that such proofs may not be readable by people at first.</span><span class="th" lang="th">Stephen Cook: คอมพิวเตอร์จะหาบทพิสูจน์แบบเป็นทางการของทฤษฎีบทใดก็ได้ที่มีบทพิสูจน์ยาวพอประมาณ เพราะการตรวจบทพิสูจน์แบบเป็นทางการทำได้เร็ว เขาเสริมว่าตอนแรกคนอาจอ่านบทพิสูจน์แบบนั้นไม่ออก</span> <a class="ref" href="https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf" rel="noopener">[2]</a></p></div>
+    <div class="gift"><b><span class="en">Plans, timetables, routes</span><span class="th" lang="th">แผนงาน ตารางเวลา เส้นทาง</span></b><p><span class="en">The best arrangement in place of a good-enough one, for the scheduling and routing problems that industry now approximates.</span><span class="th" lang="th">การจัดที่ดีที่สุด แทนแบบพอใช้ได้ สำหรับโจทย์จัดตารางและเส้นทางที่อุตสาหกรรมทุกวันนี้ใช้การประมาณ</span> <a class="ref" href="https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf" rel="noopener">[2]</a></p></div>
+  </div>
+</div></section>
+
+<section class="window pad" data-flash><p class="punch"><span class="en">A proof can be correct and unread.</span><span class="th" lang="th">บทพิสูจน์ถูกได้ ทั้งที่ยังไม่มีใครอ่าน</span></p></section>
+
+<section class="band pad" id="library"><div class="wrap">
+  <h2><span class="en">The unread library</span><span class="th" lang="th">ห้องสมุดที่ยังไม่มีใครอ่าน</span></h2>
+  <p><span class="en">The Riemann proof, shelved: 175,187 files, 17.4 million lines, 34.8 metres of paper. Two programs have checked every line. As of 26 November no person had read them all.</span><span class="th" lang="th">บทพิสูจน์ Riemann เมื่อวางขึ้นชั้น: 175,187 ไฟล์ 17.4 ล้านบรรทัด กระดาษหนา 34.8 เมตร โปรแกรมสองตัวตรวจครบทุกบรรทัดแล้ว ณ 26 พฤศจิกายน ยังไม่มีคนอ่านครบ</span> <a class="ref" href="https://github.com/CocoSgt/riemann-hypothesis-lean" rel="noopener">[10]</a> <a class="ref" href="https://scottaaronson.blog/?p=10344" rel="noopener">[22]</a> <a class="ref" href="https://aiweekly.co/issues/ai-labs-hold-unpublished-crypto-bombshells-a-top-theorist" rel="noopener">[30]</a><!-- stylecheck: allow, the article's own address --></p>
+  <div class="toy" id="lib">
+    <canvas id="libcv" width="900" height="520" role="img" aria-label="A corridor of shelves 34.8 metres long with a reader walking along it"></canvas>
+    <div class="row">
+      <button type="button" class="go big" data-read="day"><span class="en">Read for a day</span><span class="th" lang="th">อ่านหนึ่งวัน</span></button>
+      <button type="button" class="go" data-read="year"><span class="en">A year</span><span class="th" lang="th">หนึ่งปี</span></button>
+      <button type="button" class="go" data-read="decade"><span class="en">Ten years</span><span class="th" lang="th">สิบปี</span></button>
+      <button type="button" class="go" data-read="reset"><span class="en">Start over</span><span class="th" lang="th">เริ่มใหม่</span></button>
+    </div>
+    <p class="say" id="libsay" role="status" aria-live="polite"></p>
+    <div class="row"><span class="lab"><span class="en">Seconds per line</span><span class="th" lang="th">วินาทีต่อบรรทัด</span></span><div class="seg" id="lib-s" role="group"></div></div>
+    <div class="row"><span class="lab"><span class="en">Readers</span><span class="th" lang="th">จำนวนผู้อ่าน</span></span><div class="seg" id="lib-r" role="group"></div></div>
+    <div class="row"><span class="lab"><span class="en">Hours a year, each</span><span class="th" lang="th">ชั่วโมงต่อปี ต่อคน</span></span><div class="seg" id="lib-h" role="group"></div></div>
+    <p class="say" id="libcalc"></p>
+    <p class="note"><span class="en">Arithmetic: 50 lines to a page, one side, 0.1 mm a sheet. It assumes the reading splits evenly among readers, which review does not. Reading a line is not the same as checking it, and checking is not the same as understanding.</span><span class="th" lang="th">วิธีคิด: หน้าละ 50 บรรทัด พิมพ์หน้าเดียว แผ่นละ 0.1 มม. สมมุติว่าแบ่งงานอ่านได้เท่ากันทุกคน ซึ่งการตรวจจริงแบ่งแบบนั้นไม่ได้ การอ่านหนึ่งบรรทัดไม่เท่ากับการตรวจ และการตรวจไม่เท่ากับการเข้าใจ</span></p>
+    <div class="row"><button type="button" class="go" id="lib-share"><span class="en">Share this count</span><span class="th" lang="th">แชร์ตัวเลขนี้</span></button></div>
+  </div>
+
+  <h3><span class="en">Four different questions</span><span class="th" lang="th">สี่คำถามที่ต่างกัน</span></h3>
+  <table class="evidence axes">
+    <tr class="v-yes"><th scope="row"><span class="en">Did a checker accept every step?</span><span class="th" lang="th">ตัวตรวจยอมรับทุกขั้นไหม</span></th><td><span class="mark" aria-hidden="true">✓</span> <span class="en">Yes: the Lean kernel, then a second checker on 21 Nov.</span><span class="th" lang="th">ใช่: เคอร์เนล Lean แล้วตามด้วยตัวตรวจตัวที่สองเมื่อ 21 พ.ย.</span></td></tr>
+    <tr class="v-yes"><th scope="row"><span class="en">Does the checked statement say what the headline says?</span><span class="th" lang="th">ข้อความที่ตรวจ พูดตรงกับพาดหัวไหม</span></th><td><span class="mark" aria-hidden="true">✓</span> <span class="en">For the main theorem: it is the definition already in Lean's shared library.</span><span class="th" lang="th">สำหรับทฤษฎีบทหลัก: เป็นนิยามที่อยู่ในคลังกลางของ Lean อยู่แล้ว</span></td></tr>
+    <tr class="v-partial"><th scope="row"><span class="en">Has someone else re-run it?</span><span class="th" lang="th">มีคนอื่นรันซ้ำแล้วไหม</span></th><td><span class="mark" aria-hidden="true">◐</span> <span class="en">The Lean community, once, per Scott Aaronson.</span><span class="th" lang="th">ชุมชน Lean หนึ่งครั้ง ตามที่ Scott Aaronson เขียน</span></td></tr>
+    <tr class="v-no"><th scope="row"><span class="en">Does a person understand why it is true?</span><span class="th" lang="th">มีคนเข้าใจไหมว่าทำไมจึงจริง</span></th><td><span class="mark" aria-hidden="true">✕</span> <span class="en">Not reported. Nobody had read it in full by 26 Nov.</span><span class="th" lang="th">ไม่มีรายงาน ณ 26 พ.ย. ยังไม่มีใครอ่านจบ</span></td></tr>
+  </table>
+
+  <h3><span class="en">The green check</span><span class="th" lang="th">เครื่องหมายถูกสีเขียว</span></h3>
+  <div class="toy" id="green">
+    <p class="cover"><span class="lab"><span class="en">On the cover</span><span class="th" lang="th">บนหน้าปก</span></span> <b><span class="en">“Every house on this street can be haunted by three without a clash.”</span><span class="th" lang="th">“บ้านทุกหลังบนถนนนี้ ให้สามตนอยู่ได้โดยไม่ชนกัน”</span></b></p>
+    <p class="lab"><span class="en">In the file the checker reads</span><span class="th" lang="th">ในไฟล์ที่ตัวตรวจอ่าน</span></p>
+    <pre class="stmt" id="g-stmt"></pre>
+    <ul class="street" id="g-street"></ul>
+    <div class="row">
+      <button type="button" class="go big" id="g-run"><span class="en">Run the checker</span><span class="th" lang="th">รันตัวตรวจ</span></button>
+      <button type="button" class="go" id="g-read" disabled><span class="en">Read the statement</span><span class="th" lang="th">อ่านข้อความ</span></button>
+      <button type="button" class="go" id="g-fix" disabled><span class="en">Fix the statement</span><span class="th" lang="th">แก้ข้อความ</span></button>
+    </div>
+    <p class="say" id="g-say" role="status" aria-live="polite"></p>
+    <p class="note"><span class="en">The checker here is small and it does run: it tests the statement in the box against the three houses. Anthropic's notes on VP ≠ VNP say no machine checks that the statement file says what is claimed.</span><span class="th" lang="th">ตัวตรวจตรงนี้เป็นตัวเล็ก ๆ และรันจริง: มันทดสอบข้อความในกรอบกับบ้านสามหลัง บันทึกของ Anthropic เรื่อง VP ≠ VNP บอกว่าไม่มีเครื่องใดตรวจว่าไฟล์ข้อความพูดตรงกับที่อ้าง</span> <a class="ref" href="https://github.com/anthropics/formal-math" rel="noopener">[6]</a></p>
+  </div>
+</div></section>
+
+<section class="band pad" id="watch"><div class="wrap">
+  <h2><span class="en">The watch</span><span class="th" lang="th">เวรยาม</span></h2>
+  <p><span class="en">Reports of what has not been published, each marked for what it is. A change is written as a new entry beside the old one.</span><span class="th" lang="th">รายงานถึงสิ่งที่ยังไม่ได้เผยแพร่ แต่ละข้อระบุว่าเป็นอะไร การเปลี่ยนแปลงเขียนเป็นรายการใหม่ข้างรายการเดิม</span></p>
+  <p class="monitor" id="monitor"><span class="en">Automatic polling is off. Sources were last checked by hand: <!--@checked_en-->.</span><span class="th" lang="th">ยังไม่ได้เปิดการตรวจอัตโนมัติ ตรวจที่มาด้วยมือล่าสุด: <!--@checked_th--></span></p>
+  <ul class="reports">
+<!--@watch-->
+  </ul>
+  <p class="row feeds"><a class="go small" href="feed.xml"><span class="en">Feed</span><span class="th" lang="th">ฟีด</span></a> <a class="go small" href="status.json">status.json</a> <a class="go small" href="events.json">events.json</a> <a class="go small" href="changelog.txt"><span class="en">Corrections</span><span class="th" lang="th">รายการแก้ไข</span></a> <button type="button" class="go small" id="share-status"><span class="en">Share the status</span><span class="th" lang="th">แชร์สถานะ</span></button></p>
+</div></section>
+
+<section class="band pad" id="words"><div class="wrap">
+  <h2><span class="en">Words</span><span class="th" lang="th">คำศัพท์</span></h2>
+  <dl class="words">
+<!--@words-->
+  </dl>
+  <h2 id="sources"><span class="en">Sources</span><span class="th" lang="th">ที่มา</span></h2>
+  <ol class="sources">
+<!--@sources-->
+  </ol>
+</div></section>
+
+</main>
+<footer class="pad"><div class="wrap">
+  <span class="en">NaNoBotCo · status revision <!--@rev--> · text CC BY 4.0, code MIT · <a href="<!--@repo-->">source</a></span>
+  <span class="th" lang="th">NaNoBotCo · สถานะฉบับที่ <!--@rev--> · ข้อความ CC BY 4.0 โค้ด MIT · <a href="<!--@repo-->">ซอร์ส</a></span>
+</div></footer>
+
+<dialog id="sharebox" aria-labelledby="sharetitle">
+  <h3 id="sharetitle"><span class="en">Share</span><span class="th" lang="th">แชร์</span></h3>
+  <p id="sharetext"></p>
+  <label class="sr" for="sharelink">Link</label>
+  <input id="sharelink" readonly>
+  <canvas id="sharecv" width="1200" height="630" aria-hidden="true"></canvas>
+  <div class="row">
+    <button type="button" class="go big" id="sh-share"><span class="en">Share</span><span class="th" lang="th">แชร์</span></button>
+    <button type="button" class="go" id="sh-copy"><span class="en">Copy link</span><span class="th" lang="th">คัดลอกลิงก์</span></button>
+    <button type="button" class="go" id="sh-wide"><span class="en">Save picture</span><span class="th" lang="th">บันทึกรูป</span></button>
+    <button type="button" class="go" id="sh-tall"><span class="en">Save tall picture</span><span class="th" lang="th">บันทึกรูปแนวตั้ง</span></button>
+    <button type="button" class="go" id="sh-close"><span class="en">Close</span><span class="th" lang="th">ปิด</span></button>
+  </div>
+  <p class="say" id="sh-say" role="status" aria-live="polite"></p>
+</dialog>
+
+<script type="application/json" id="data"><!--@data--></script>
+<script>
+<!--@worker-->
+</script>
+<script>
+<!--@js-->
+</script>
+</body>
+</html>

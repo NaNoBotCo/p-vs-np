@@ -1,0 +1,7 @@
+{
+ "status": 200,
+ "headers": {
+  "ETag": "\"v1\""
+ },
+ "body": "<?xml version=\"1.0\"?><rss version=\"2.0\"><channel><title>Blog</title><item><title>Post A</title><link>https://blog.example.org/a</link><guid>post-a</guid><pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate><description>First post.</description></item><item><title>Post B</title><link>https://blog.example.org/b</link><guid>post-b</guid><pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate><description>Second post.</description></item><item><title>Paper X withdrawn by the authors</title><link>https://blog.example.org/d</link><guid>post-d</guid><pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate><description>A note.</description></item></channel></rss>"
+}

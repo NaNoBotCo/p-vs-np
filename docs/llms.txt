@@ -1,15 +1,33 @@
-# P = NP: A Ghost Story · เรื่องผี
+# P vs NP: A Ghost Story · เรื่องผี
 
-The state of P vs NP on 30 November 2026, told as a ghost story with sources, in English and Thai. https://nanobotco.github.io/p-vs-np/
+P vs NP as it stands, told as a ghost story with sources, in English and Thai. https://nanobotco.github.io/p-vs-np/
 
-Status: Clay Mathematics Institute lists P vs NP as unsolved. No lab, researcher or paper has shown P = NP or P ≠ NP.
+Status: UNSOLVED per the Clay Mathematics Institute. Accepted proofs that P = NP: 0. Accepted proofs that P ≠ NP: 0. Sources last checked 2026-11-30T01:50Z (by hand).
 
-- The slash: P is questions a computer answers fast, NP is questions where a computer checks an answer fast. A haunted house to three-colour (13 rooms, 1,594,323 ways to fill, 26 walls to check) shows checking against finding.
-- Graveyard, questions closed since September 2026: Navier–Stokes (OpenAI announcement, 8 Sep); the quadratic 3SUM conjecture and cubic APSP (Anthropic model, n^1.9992 and n^2.99942, 5 Oct, Lean); 372 open problems in 722 OpenAI manuscripts (6 Oct); the Exponential Time Hypothesis (OpenAI and Anthropic, published 26 Oct, Lean, human review by Impagliazzo, Paturi and Williams without a verdict as of 26 Nov); the Aaronson–Ambainis conjecture (8 Nov); the Generalized Riemann Hypothesis (Anthropic models, 17.4 million lines of Lean, 20 Nov); VP ≠ VNP (Anthropic and OpenAI, 23 Nov; Anthropic's notes say no human mathematician has checked it and it does not settle P vs NP); the matrix multiplication exponent 9/4 (OpenAI preprint, 24 Nov).
-- Sightings: posts on X saying P = NP is proved, with no proof posted; pequalnp.com, whose repository says nothing in it settles the problem; a Polymarket contract at 7% on 28 Nov.
-- Five doors: Impagliazzo's five worlds (1995): Algorithmica, Heuristica, Pessiland, Minicrypt, Cryptomania.
-- Locks: with a fast method for NP, RSA, elliptic curves, code signatures, key exchange, password hashes, AES and lattice schemes open; a one-time pad does not. Cook's list of what else opens: proofs of reasonable length, designs, schedules.
-- Three endings: P ≠ NP proved (locks still unproved); P = NP by a method too slow to run; P = NP with a fast method.
-- Unread: proofs checked by Lean and read end to end by no person; results the labs have not yet released, as reported by Scott Aaronson on 25 and 27 Nov.
+Machine files: https://nanobotco.github.io/p-vs-np/status.json · https://nanobotco.github.io/p-vs-np/events.json · https://nanobotco.github.io/p-vs-np/feed.xml · https://nanobotco.github.io/p-vs-np/changelog.txt
 
-Sources are numbered at the foot of the page: Clay, Stephen Cook's problem description, Impagliazzo 1995, the Anthropic formal-math and OpenAI math repositories, the Computational Complexity blog (Fortnow, Gasarch), Scott Aaronson's blog, Emanuele Viola's 17 Nov essay, the ETH discussion blog, arXiv:2611.00517, and news reports. Text CC BY 4.0, code MIT.
+## Results since September 2026
+
+- Navier–Stokes (review open): OpenAI says its models proved that a smooth fluid, pushed by a smooth force, can blow up in finite time. No bearing on P vs NP. https://nanobotco.github.io/p-vs-np/e/navier-stokes/
+- 3SUM and shortest paths (written up by experts): A Claude model found faster methods for two textbook problems that were conjectured to have none. Both sides of this result are inside P. https://nanobotco.github.io/p-vs-np/e/3sum-apsp/
+- Unique Games Conjecture (review open): OpenAI says its models proved a 2002 conjecture about how well hard problems can be approximated. It matters if P ≠ NP. It does not show that P ≠ NP. https://nanobotco.github.io/p-vs-np/e/unique-games/
+- Exponential Time Hypothesis (review open): OpenAI and Anthropic each published a method for 3-SAT that beats the speed limit this hypothesis set. The hypothesis was stronger than P ≠ NP. Losing it leaves P vs NP open. https://nanobotco.github.io/p-vs-np/e/eth/
+- Aaronson–Ambainis conjecture (written up by experts): A startup using a Claude model proved a conjecture about what quantum computers cannot do. No bearing on P vs NP. https://nanobotco.github.io/p-vs-np/e/aaronson-ambainis/
+- Riemann Hypothesis (review open): A mathematician at Anthropic posted a machine-checked proof of the Riemann Hypothesis, written by Claude. No bearing on P vs NP. https://nanobotco.github.io/p-vs-np/e/riemann/
+- VP vs VNP (review open): Anthropic and OpenAI each posted a proof that two algebraic classes, modelled on P and NP, differ. The algebra version of the question. It does not decide the original. https://nanobotco.github.io/p-vs-np/e/vp-vnp/
+- Matrix multiplication exponent (review open): OpenAI says the cost of multiplying two n-by-n tables of numbers grows like n to the power 2.25, for circuits that add, subtract, multiply and divide. Both sides of this result are inside P. https://nanobotco.github.io/p-vs-np/e/omega/
+- P vs NP (open): Can every answer that is quick to check also be quick to find? Nobody knows. This is the question. https://nanobotco.github.io/p-vs-np/e/p-vs-np/
+
+## Reports and rumours
+
+- 2026-11-28 · Outside check: Alex Thorn of Galaxy Research traced the claim that a lab broke cryptography or proved P = NP back through posts on X. It was going round for days before Aaronson wrote anything, starting from a post of 15 Nov. No paper, lab announcement or checkable demonstration stands behind it. https://nanobotco.github.io/p-vs-np/e/thorn-trace/
+- 2026-11-28 · Betting market: A Polymarket contract pays if an AI lab announces a full solution to P vs NP, either way, by 31 Dec 2026. 13% on 27 Nov at 20:29 GMT, 7% on 28 Nov at 10:01 GMT (CryptoSlate). A market price is what bettors paid. It is not a mathematical probability. https://nanobotco.github.io/p-vs-np/e/polymarket/
+- 2026-11-27 · Prediction: He writes that he has specific information that the labs will soon release a major breakthrough in theoretical cryptanalysis. The same post says it breaks no cryptosystem now in use any time soon, and that other rumoured breaks are unconfirmed. https://nanobotco.github.io/p-vs-np/e/aaronson-cryptanalysis/
+- 2026-11-26 · Released work: DeepMind's AI agents, working with cryptographers at UC San Diego and Inria, lowered the cost of attacking 1024-bit RSA keys. No key was factored. DeepMind says keys of 2048 bits or more are unaffected (SecurityWeek, via AI Weekly). https://nanobotco.github.io/p-vs-np/e/deepmind-rsa/
+- 2026-11-25 · Hearsay, relayed by a named expert: He writes that he is virtually certain, from several sources, that the labs are sitting on one or more unpublished bombshells in this area. What they are, he is far less sure. He later asked people to stop citing him as saying a lab can factor numbers fast. https://nanobotco.github.io/p-vs-np/e/aaronson-bombshells/
+- 2026-11-25 · Rumour: A post on X on 25 Nov said a team had proved P = NP and promised an AI-assisted proof of 45,000 pages. Two days later no proof had been posted. https://nanobotco.github.io/p-vs-np/e/x-45000-pages/
+- 2026-11-24 · Rumour: A widely shared post on X said the labs had reached superintelligence and solved P vs NP in secret. The post cited nothing. No lab has claimed a proof either way. https://nanobotco.github.io/p-vs-np/e/x-secret-post/
+- 2026-11-22 · Project: A public project has AI agents writing Lean proofs toward P vs NP, with a repository opened on 22 Nov. Its own repository says nothing in it settles P vs NP. Most of its programs aim at P ≠ NP. https://nanobotco.github.io/p-vs-np/e/pequalnp-swarm/
+- 2026-10-26 · Released work: Both labs say their models found the 3-SAT method on 16 Oct. Both published on 26 Oct. The physicists reading OpenAI's Yang–Mills proof, led by David Gross, chose not to release that AI-written material for now. https://nanobotco.github.io/p-vs-np/e/eth-ten-days/
+
+Sources are numbered at the foot of the page. Text CC BY 4.0, code MIT.

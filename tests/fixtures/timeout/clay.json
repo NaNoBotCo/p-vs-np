@@ -1,0 +1,7 @@
+{
+ "status": 200,
+ "headers": {
+  "ETag": "\"v1\""
+ },
+ "body": "<html><body><h1>P vs NP</h1><p>Status: <b>Unsolved</b></p><script>var x='Unsolved';</script></body></html>"
+}

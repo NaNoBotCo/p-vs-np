@@ -1,0 +1,61 @@
+{
+  "worlds": [
+    {"id": "algorithmica", "name": "Algorithmica", "glow": "#ff5d70",
+     "assume": {"en": "P = NP, or near enough.", "th": "P = NP หรือใกล้เคียง"},
+     "find": ["yes", "Fast, every time.", "เร็ว ทุกครั้ง"],
+     "password": ["no", "A stored password can be worked back out.", "รหัสผ่านที่เก็บไว้ถูกคำนวณย้อนกลับได้"],
+     "stranger": ["no", "Anyone listening can work out the secret.", "ใครที่ดักฟังก็คำนวณความลับได้"],
+     "say": {"en": "Any answer a machine can check, a machine can find. Locks built on hard puzzles do not work here.", "th": "คำตอบไหนที่เครื่องตรวจได้ เครื่องก็หาได้ กุญแจที่สร้างจากโจทย์ยากใช้ไม่ได้ในโลกนี้"}},
+    {"id": "heuristica", "name": "Heuristica", "glow": "#ffb84a",
+     "assume": {"en": "P ≠ NP, yet the hard cases almost never come up.", "th": "P ≠ NP แต่กรณียากแทบไม่โผล่มา"},
+     "find": ["partial", "Fast on the cases people meet. Hard cases exist and are rare.", "เร็วกับกรณีที่คนเจอ กรณียากมีอยู่แต่หายาก"],
+     "password": ["no", "The password you picked is an ordinary case. It falls.", "รหัสผ่านที่คุณเลือกเป็นกรณีธรรมดา จึงถูกหาได้"],
+     "stranger": ["no", "Same: ordinary cases fall.", "เช่นกัน กรณีธรรมดาถูกหาได้"],
+     "say": {"en": "Hard in the worst case, easy on an ordinary day. A lock has to be hard on the ordinary day.", "th": "ยากในกรณีเลวร้ายสุด แต่ง่ายในวันธรรมดา กุญแจต้องยากในวันธรรมดาด้วย"}},
+    {"id": "pessiland", "name": "Pessiland", "glow": "#8792a8",
+     "assume": {"en": "Puzzles are hard on an ordinary day. One-way functions do not exist.", "th": "โจทย์ยากแม้ในวันธรรมดา แต่ไม่มีฟังก์ชันทางเดียว"},
+     "find": ["no", "Slow, even on ordinary cases.", "ช้า แม้ในกรณีธรรมดา"],
+     "password": ["no", "Nothing is easy to do and hard to undo.", "ไม่มีอะไรที่ทำง่ายแต่ย้อนยาก"],
+     "stranger": ["no", "No.", "ไม่ได้"],
+     "say": {"en": "Hard problems and no secrets. Impagliazzo called it the worst of the five.", "th": "ได้ความยาก แต่ไม่ได้ความลับ Impagliazzo เรียกโลกนี้ว่าแย่ที่สุดในห้าโลก"}},
+    {"id": "minicrypt", "name": "Minicrypt", "glow": "#c0abff",
+     "assume": {"en": "One-way functions exist. Public-key methods do not.", "th": "มีฟังก์ชันทางเดียว แต่ไม่มีวิธีกุญแจสาธารณะ"},
+     "find": ["no", "Slow.", "ช้า"],
+     "password": ["yes", "Stored scrambled; easy to check, hard to undo.", "เก็บแบบแปลงแล้ว ตรวจง่าย ย้อนยาก"],
+     "stranger": ["no", "Two people must first meet and share a secret.", "สองคนต้องเจอกันก่อนเพื่อแบ่งความลับ"],
+     "say": {"en": "Passwords, signatures and shared-secret ciphers work. Two strangers cannot agree on a secret over an open line.", "th": "รหัสผ่าน ลายเซ็นดิจิทัล และการเข้ารหัสด้วยความลับร่วมใช้ได้ แต่คนแปลกหน้าสองคนตกลงความลับกันบนสายเปิดไม่ได้"}},
+    {"id": "cryptomania", "name": "Cryptomania", "glow": "#8dffc0",
+     "assume": {"en": "Public-key cryptography exists.", "th": "มีวิทยาการรหัสลับแบบกุญแจสาธารณะ"},
+     "find": ["no", "Slow.", "ช้า"],
+     "password": ["yes", "Yes.", "ได้"],
+     "stranger": ["yes", "Yes, in the open, with everyone listening.", "ได้ กลางที่แจ้ง ต่อหน้าทุกคนที่ฟังอยู่"],
+     "say": {"en": "Strangers trade secrets in the open. The internet was built for this one.", "th": "คนแปลกหน้าแลกความลับกันกลางที่แจ้งได้ อินเทอร์เน็ตสร้างมาเพื่อโลกนี้"}}
+  ],
+  "locks": [
+    {"id": "chat", "name": {"en": "Private conversation", "th": "บทสนทนาส่วนตัว"}, "rests": {"en": "A key exchange that is easy to run and hard to reverse (elliptic curves; lattice methods in newer apps).", "th": "การแลกกุญแจที่ทำง่ายแต่ย้อนยาก (เส้นโค้งวงรี และวิธีแลตทิซในแอปรุ่นใหม่)"},
+     "fast": {"en": "The session key could be worked out from what crossed the wire, in this illustration.", "th": "ในภาพประกอบนี้ กุญแจของรอบสนทนาถูกคำนวณจากข้อมูลที่วิ่งผ่านสายได้"}},
+    {"id": "software", "name": {"en": "Signed software", "th": "ซอฟต์แวร์ที่มีลายเซ็น"}, "rests": {"en": "A digital signature: easy to verify, hard to forge without the maker's private key.", "th": "ลายเซ็นดิจิทัล ตรวจง่าย ปลอมยากถ้าไม่มีกุญแจส่วนตัวของผู้ผลิต"},
+     "fast": {"en": "A signature the maker did not write could be found, in this illustration.", "th": "ในภาพประกอบนี้ หาลายเซ็นที่ผู้ผลิตไม่ได้เขียนได้"}},
+    {"id": "wallet", "name": {"en": "Digital wallet", "th": "กระเป๋าเงินดิจิทัล"}, "rests": {"en": "Elliptic-curve signatures and one-way hashes.", "th": "ลายเซ็นเส้นโค้งวงรี และแฮชทางเดียว"},
+     "fast": {"en": "The private key could be worked out from the public one, in this illustration.", "th": "ในภาพประกอบนี้ คำนวณกุญแจส่วนตัวจากกุญแจสาธารณะได้"}},
+    {"id": "archive", "name": {"en": "Archived message", "th": "ข้อความที่เก็บไว้นานแล้ว"}, "rests": {"en": "Whatever cipher was in use the day it was saved. A copy made then can be attacked later.", "th": "รหัสที่ใช้ในวันที่บันทึก สำเนาที่ถูกเก็บไว้ตอนนั้นถูกโจมตีในภายหลังได้"},
+     "fast": {"en": "Old copies open along with new ones, in this illustration.", "th": "ในภาพประกอบนี้ สำเนาเก่าเปิดได้พร้อมกับของใหม่"}},
+    {"id": "vault", "name": {"en": "Password vault", "th": "ตู้เก็บรหัสผ่าน"}, "rests": {"en": "A one-way function run many times over the master password, then a cipher such as AES.", "th": "ฟังก์ชันทางเดียวที่รันซ้ำหลายรอบกับรหัสผ่านหลัก ตามด้วยรหัสอย่าง AES"},
+     "fast": {"en": "A master password that fits could be found, in this illustration.", "th": "ในภาพประกอบนี้ หารหัสผ่านหลักที่เข้ากันได้"}},
+    {"id": "pad", "safe": true, "name": {"en": "One-time pad", "th": "วันไทม์แพด"}, "rests": {"en": "A random key as long as the message, used once. Its secrecy does not rest on a hard puzzle.", "th": "กุญแจสุ่มที่ยาวเท่าข้อความ ใช้ครั้งเดียว ความลับของมันไม่ได้พึ่งโจทย์ยาก"},
+     "fast": {"en": "Still shut in all three. Getting the pad to the other person, and proving who sent a message, are separate problems.", "th": "ยังปิดอยู่ในทั้งสามกรณี ส่วนการส่งแพดให้อีกฝ่าย และการพิสูจน์ว่าใครส่งข้อความ เป็นโจทย์แยกต่างหาก"}}
+  ],
+  "regimes": [
+    {"id": "base", "name": {"en": "Today", "th": "วันนี้"}, "say": {"en": "What is known today. The locks are shut. Nobody has proved they must stay shut: Scott Aaronson notes that P ≠ NP is needed for them and is not enough for them.", "th": "สิ่งที่รู้ในวันนี้ กุญแจปิดอยู่ ยังไม่มีใครพิสูจน์ว่ามันต้องปิดตลอดไป Scott Aaronson ชี้ว่ากุญแจต้องมี P ≠ NP แต่มีแค่นั้นยังไม่พอ"}},
+    {"id": "slow", "name": {"en": "P = NP, method too slow to run", "th": "P = NP แต่วิธีช้าเกินจะรัน"}, "say": {"en": "Illustration. A proof of P = NP whose method takes n^100 steps, or shows no method at all. Stephen Cook's example: n^100 steps cannot be carried out even at n = 10. The locks stay shut, and the hardness assumptions under them are known to be false.", "th": "ภาพประกอบ บทพิสูจน์ P = NP ที่วิธีใช้ n^100 ขั้น หรือไม่ได้บอกวิธีเลย ตัวอย่างของ Stephen Cook: n^100 ขั้นทำไม่ได้จริงแม้ n = 10 กุญแจยังปิดอยู่ แต่รู้แล้วว่าข้อสมมุติเรื่องความยากที่รองรับมันอยู่นั้นผิด"}},
+    {"id": "fast", "name": {"en": "P = NP, method fast in practice", "th": "P = NP และวิธีเร็วจริง"}, "say": {"en": "Illustration. A general method with a small exponent and small constants. Cook's arithmetic: 3-SAT in n² steps would factor 200-digit numbers in minutes. What happens to any one deployed system still depends on its key sizes, the method's real cost, and how its keys are handled.", "th": "ภาพประกอบ วิธีทั่วไปที่เลขชี้กำลังเล็กและค่าคงที่เล็ก Cook คำนวณไว้ว่า ถ้าแก้ 3-SAT ได้ใน n² ขั้น จะแยกตัวประกอบเลข 200 หลักได้ในไม่กี่นาที ส่วนระบบจริงแต่ละระบบจะเป็นอย่างไร ยังขึ้นกับขนาดกุญแจ ต้นทุนจริงของวิธี และการดูแลกุญแจ"}}
+  ],
+  "words": [
+    ["P", "P", "Questions a computer answers in a number of steps that grows like n², n³ and so on with the size n of the question.", "โจทย์ที่คอมพิวเตอร์ตอบได้ในจำนวนขั้นที่โตแบบ n², n³ ตามขนาด n ของโจทย์"],
+    ["NP", "NP", "Questions where a proposed answer, called a certificate, can be checked that fast.", "โจทย์ที่ตรวจคำตอบที่มีคนเสนอมา (เรียกว่า certificate) ได้เร็วระดับนั้น"],
+    ["NP-complete", "NP-complete", "The hardest questions in NP. A fast method for one is a fast method for all of NP. Three-colouring a map is one.", "โจทย์ที่ยากที่สุดใน NP วิธีเร็วของข้อเดียวคือวิธีเร็วของ NP ทั้งหมด การระบายแผนที่ด้วยสามสีเป็นหนึ่งในนั้น"],
+    ["Worst case, average case", "กรณีเลวร้ายสุด กรณีเฉลี่ย", "P vs NP asks about the hardest inputs. A lock needs ordinary inputs to be hard too.", "P กับ NP ถามถึงอินพุตที่ยากที่สุด แต่กุญแจต้องการให้อินพุตธรรมดายากด้วย"],
+    ["Lean", "Lean", "A program that checks a proof line by line once the proof is written in its language. It checks the proof against the statement in the file, and does not read the paper.", "โปรแกรมที่ตรวจบทพิสูจน์ทีละบรรทัดเมื่อบทพิสูจน์เขียนเป็นภาษาของมัน มันตรวจบทพิสูจน์เทียบกับข้อความในไฟล์ และไม่ได้อ่านบทความ"],
+    ["One-way function", "ฟังก์ชันทางเดียว", "A calculation that is fast forward and slow backward on ordinary inputs. Passwords and signatures are built on them. Nobody has proved one exists.", "การคำนวณที่ไปข้างหน้าเร็ว ย้อนกลับช้า กับอินพุตธรรมดา รหัสผ่านและลายเซ็นดิจิทัลสร้างบนสิ่งนี้ ยังไม่มีใครพิสูจน์ว่ามีอยู่จริง"]
+  ]
+}

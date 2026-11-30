@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://nanobotco.github.io/p-vs-np/</id>
+  <title>P vs NP: A Ghost Story</title>
+  <subtitle>P vs NP: UNSOLVED. Approved entries and corrections.</subtitle>
+  <link href="https://nanobotco.github.io/p-vs-np/"/>
+  <link rel="self" href="https://nanobotco.github.io/p-vs-np/feed.xml"/>
+  <updated>2026-11-30T02:00:00Z</updated>
+  <author><name>NaNoBotCo</name></author>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/thorn-trace/r1</id>
+    <title>Galaxy Research traces the rumour: no paper, no announcement, no demonstration</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/thorn-trace/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/thorn-trace/"/>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Alex Thorn of Galaxy Research traced the claim that a lab broke cryptography or proved P = NP back through posts on X. It was going round for days before Aaronson wrote anything, starting from a post of 15 Nov. No paper, lab announcement or checkable demonstration stands behind it.</summary>
+    <content type="html">&lt;p&gt;Alex Thorn of Galaxy Research traced the claim that a lab broke cryptography or proved P = NP back through posts on X. It was going round for days before Aaronson wrote anything, starting from a post of 15 Nov. No paper, lab announcement or checkable demonstration stands behind it.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;Alex Thorn จาก Galaxy Research ไล่ข้ออ้างว่าแล็บเจาะวิทยาการรหัสลับหรือพิสูจน์ P = NP ได้ ย้อนไปตามโพสต์บน X ข่าวนี้วนอยู่หลายวันก่อนที่ Aaronson จะเขียนอะไร เริ่มจากโพสต์วันที่ 15 พ.ย. ไม่มีบทความ ประกาศจากแล็บ หรือการสาธิตที่ตรวจสอบได้รองรับ&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/polymarket/r1</id>
+    <title>A betting market on an AI lab announcing a solution by year end: 7%</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/polymarket/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/polymarket/"/>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A Polymarket contract pays if an AI lab announces a full solution to P vs NP, either way, by 31 Dec 2026. 13% on 27 Nov at 20:29 GMT, 7% on 28 Nov at 10:01 GMT (CryptoSlate). A market price is what bettors paid. It is not a mathematical probability.</summary>
+    <content type="html">&lt;p&gt;A Polymarket contract pays if an AI lab announces a full solution to P vs NP, either way, by 31 Dec 2026. 13% on 27 Nov at 20:29 GMT, 7% on 28 Nov at 10:01 GMT (CryptoSlate). A market price is what bettors paid. It is not a mathematical probability.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;สัญญาบน Polymarket จ่ายเงินถ้าแล็บ AI ประกาศคำตอบสมบูรณ์ของ P กับ NP ไม่ว่าทางไหน ภายใน 31 ธ.ค. 2026 13% เมื่อ 27 พ.ย. เวลา 20:29 GMT และ 7% เมื่อ 28 พ.ย. เวลา 10:01 GMT (CryptoSlate) ราคาตลาดคือสิ่งที่ผู้พนันจ่าย ไม่ใช่ความน่าจะเป็นทางคณิตศาสตร์&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/aaronson-cryptanalysis/r1</id>
+    <title>Scott Aaronson: a major result in theoretical code-breaking is coming from the labs</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/aaronson-cryptanalysis/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/aaronson-cryptanalysis/"/>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>He writes that he has specific information that the labs will soon release a major breakthrough in theoretical cryptanalysis. The same post says it breaks no cryptosystem now in use any time soon, and that other rumoured breaks are unconfirmed.</summary>
+    <content type="html">&lt;p&gt;He writes that he has specific information that the labs will soon release a major breakthrough in theoretical cryptanalysis. The same post says it breaks no cryptosystem now in use any time soon, and that other rumoured breaks are unconfirmed.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;เขาเขียนว่ามีข้อมูลเฉพาะเจาะจงว่าแล็บจะปล่อยความก้าวหน้าครั้งใหญ่ด้านการวิเคราะห์รหัสลับเชิงทฤษฎีในเร็ว ๆ นี้ โพสต์เดียวกันบอกว่า ผลงานนี้ยังเจาะระบบรหัสลับที่ใช้งานอยู่ไม่ได้ในเร็ววันนี้ และข่าวลือเรื่องการเจาะอื่น ๆ ยังไม่ได้รับการยืนยัน&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/deepmind-rsa/r1</id>
+    <title>Google DeepMind&#x27;s agents make attacks on 1024-bit RSA cheaper</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/deepmind-rsa/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/deepmind-rsa/"/>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>DeepMind&#x27;s AI agents, working with cryptographers at UC San Diego and Inria, lowered the cost of attacking 1024-bit RSA keys. No key was factored. DeepMind says keys of 2048 bits or more are unaffected (SecurityWeek, via AI Weekly).</summary>
+    <content type="html">&lt;p&gt;DeepMind&amp;#x27;s AI agents, working with cryptographers at UC San Diego and Inria, lowered the cost of attacking 1024-bit RSA keys. No key was factored. DeepMind says keys of 2048 bits or more are unaffected (SecurityWeek, via AI Weekly).&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;เอเจนต์ AI ของ DeepMind ทำงานร่วมกับนักวิทยาการรหัสลับที่ UC San Diego และ Inria ลดต้นทุนการโจมตีกุญแจ RSA 1024 บิต ยังไม่มีกุญแจใดถูกแยกตัวประกอบ DeepMind บอกว่ากุญแจ 2048 บิตขึ้นไปไม่ได้รับผล (SecurityWeek ผ่าน AI Weekly)&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/aaronson-bombshells/r1</id>
+    <title>Scott Aaronson: the labs are sitting on unpublished results in code-breaking</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/aaronson-bombshells/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/aaronson-bombshells/"/>
+    <published>2026-11-25T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>He writes that he is virtually certain, from several sources, that the labs are sitting on one or more unpublished bombshells in this area. What they are, he is far less sure. He later asked people to stop citing him as saying a lab can factor numbers fast.</summary>
+    <content type="html">&lt;p&gt;He writes that he is virtually certain, from several sources, that the labs are sitting on one or more unpublished bombshells in this area. What they are, he is far less sure. He later asked people to stop citing him as saying a lab can factor numbers fast.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;เขาเขียนว่าแทบแน่ใจจากหลายแหล่งว่า แล็บเก็บผลงานใหญ่ด้านนี้ที่ยังไม่เผยแพร่ไว้อย่างน้อยหนึ่งชิ้น ส่วนจะเป็นผลงานอะไร เขามั่นใจน้อยกว่ามาก ต่อมาเขาขอให้เลิกอ้างว่าเขาพูดว่าแล็บแยกตัวประกอบได้เร็ว&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/x-45000-pages/r1</id>
+    <title>A post on X: P = NP is proved, in 45,000 pages</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/x-45000-pages/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/x-45000-pages/"/>
+    <published>2026-11-25T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A post on X on 25 Nov said a team had proved P = NP and promised an AI-assisted proof of 45,000 pages. Two days later no proof had been posted.</summary>
+    <content type="html">&lt;p&gt;A post on X on 25 Nov said a team had proved P = NP and promised an AI-assisted proof of 45,000 pages. Two days later no proof had been posted.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;โพสต์บน X เมื่อ 25 พ.ย. บอกว่าทีมหนึ่งพิสูจน์ P = NP ได้แล้ว และสัญญาว่าจะเผยแพร่บทพิสูจน์ที่มี AI ช่วย ยาว 45,000 หน้า ผ่านไปสองวัน ยังไม่มีบทพิสูจน์ถูกโพสต์&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/omega/r2</id>
+    <title>OpenAI reports the matrix multiplication exponent is 9/4, for arithmetic circuits</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/omega/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/omega/"/>
+    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>OpenAI says the cost of multiplying two n-by-n tables of numbers grows like n to the power 2.25, for circuits that add, subtract, multiply and divide. Matrix multiplication sits under graphics, physics and machine learning, and the exponent had been creeping down since 1969. Both ends of this result are inside P. It has no bearing on P vs NP.</summary>
+    <content type="html">&lt;p&gt;OpenAI says the cost of multiplying two n-by-n tables of numbers grows like n to the power 2.25, for circuits that add, subtract, multiply and divide. Matrix multiplication sits under graphics, physics and machine learning, and the exponent had been creeping down since 1969. Both ends of this result are inside P. It has no bearing on P vs NP.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;OpenAI บอกว่าต้นทุนการคูณตารางตัวเลขขนาด n คูณ n สองตาราง โตแบบ n ยกกำลัง 2.25 สำหรับวงจรที่บวก ลบ คูณ และหาร การคูณเมทริกซ์อยู่ใต้งานกราฟิก ฟิสิกส์ และการเรียนรู้ของเครื่อง เลขชี้กำลังนี้ค่อย ๆ ลดลงมาตั้งแต่ปี 1969 ผลนี้ทั้งสองด้านอยู่ภายใน P ไม่เกี่ยวกับ P กับ NP&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/x-secret-post/r1</id>
+    <title>A post on X: the labs solved P vs NP in secret</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/x-secret-post/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/x-secret-post/"/>
+    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A widely shared post on X said the labs had reached superintelligence and solved P vs NP in secret. The post cited nothing. No lab has claimed a proof either way.</summary>
+    <content type="html">&lt;p&gt;A widely shared post on X said the labs had reached superintelligence and solved P vs NP in secret. The post cited nothing. No lab has claimed a proof either way.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;โพสต์บน X ที่ถูกแชร์กว้างขวางบอกว่า แล็บไปถึงซูเปอร์อินเทลลิเจนซ์แล้ว และแก้ P กับ NP ได้แบบลับ ๆ โพสต์ไม่ได้อ้างอะไรเลย ยังไม่มีแล็บใดอ้างว่าพิสูจน์ได้ ไม่ว่าทางไหน&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/vp-vnp/r1</id>
+    <title>Anthropic and OpenAI each post a proof that VP ≠ VNP</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/vp-vnp/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/vp-vnp/"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Anthropic and OpenAI each posted a proof that two algebraic classes, modelled on P and NP, differ. It is the algebra version of P vs NP, and a lower bound: evidence on the side that hard things exist. Anthropic&#x27;s own notes say it does not settle P vs NP. Lance Fortnow: the matching statement for ordinary circuits does not follow from it.</summary>
+    <content type="html">&lt;p&gt;Anthropic and OpenAI each posted a proof that two algebraic classes, modelled on P and NP, differ. It is the algebra version of P vs NP, and a lower bound: evidence on the side that hard things exist. Anthropic&amp;#x27;s own notes say it does not settle P vs NP. Lance Fortnow: the matching statement for ordinary circuits does not follow from it.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;Anthropic และ OpenAI ต่างโพสต์บทพิสูจน์ว่า คลาสเชิงพีชคณิตสองคลาสที่จำลองแบบจาก P และ NP นั้นต่างกัน นี่คือ P กับ NP ฉบับพีชคณิต และเป็นขอบล่าง คือหลักฐานฝั่งที่ว่าของยากมีอยู่ บันทึกของ Anthropic เองบอกว่าผลนี้ไม่ได้ตัดสิน P กับ NP Lance Fortnow เขียนว่าข้อความคู่กันสำหรับวงจรธรรมดาไม่ได้ตามมาจากผลนี้&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/pequalnp-swarm/r1</id>
+    <title>pequalnp.com: a public swarm of AI agents on the problem</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/pequalnp-swarm/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/pequalnp-swarm/"/>
+    <published>2026-11-22T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A public project has AI agents writing Lean proofs toward P vs NP, with a repository opened on 22 Nov. Its own repository says nothing in it settles P vs NP. Most of its programs aim at P ≠ NP.</summary>
+    <content type="html">&lt;p&gt;A public project has AI agents writing Lean proofs toward P vs NP, with a repository opened on 22 Nov. Its own repository says nothing in it settles P vs NP. Most of its programs aim at P ≠ NP.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;โครงการสาธารณะให้เอเจนต์ AI เขียนบทพิสูจน์ Lean มุ่งไปที่ P กับ NP เปิดที่เก็บโค้ดเมื่อ 22 พ.ย. ที่เก็บโค้ดของโครงการเองบอกว่า ไม่มีอะไรในนั้นตัดสิน P กับ NP โปรแกรมส่วนใหญ่มุ่งพิสูจน์ P ≠ NP&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/riemann/r2</id>
+    <title>A machine-checked proof of the Riemann Hypothesis, written by Claude</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/riemann/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/riemann/"/>
+    <published>2026-11-20T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A mathematician at Anthropic posted a machine-checked proof of the Riemann Hypothesis, written by Claude. It is the most famous open problem in mathematics, about how the primes are spread. No implication to or from P vs NP is known. It shows what this autumn is like: a proof can be checked by machine and read in full by nobody.</summary>
+    <content type="html">&lt;p&gt;A mathematician at Anthropic posted a machine-checked proof of the Riemann Hypothesis, written by Claude. It is the most famous open problem in mathematics, about how the primes are spread. No implication to or from P vs NP is known. It shows what this autumn is like: a proof can be checked by machine and read in full by nobody.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;นักคณิตศาสตร์ที่ Anthropic โพสต์บทพิสูจน์ Riemann Hypothesis ที่ Claude เขียน และเครื่องตรวจแล้ว นี่คือโจทย์เปิดที่โด่งดังที่สุดในคณิตศาสตร์ ว่าด้วยการกระจายตัวของจำนวนเฉพาะ ยังไม่รู้ว่ามีผลเชื่อมโยงกับ P กับ NP ทางใดทางหนึ่ง มันแสดงให้เห็นฤดูใบไม้ร่วงนี้: บทพิสูจน์ถูกเครื่องตรวจได้ โดยไม่มีใครอ่านจบ&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/aaronson-ambainis/r1</id>
+    <title>A startup&#x27;s AI proves the Aaronson–Ambainis conjecture</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/aaronson-ambainis/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/aaronson-ambainis/"/>
+    <published>2026-11-08T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A startup using a Claude model proved a conjecture about what quantum computers cannot do. It limits where quantum computers can beat ordinary ones on most inputs. It concerns quantum query counts and has no bearing on P vs NP.</summary>
+    <content type="html">&lt;p&gt;A startup using a Claude model proved a conjecture about what quantum computers cannot do. It limits where quantum computers can beat ordinary ones on most inputs. It concerns quantum query counts and has no bearing on P vs NP.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;สตาร์ตอัปที่ใช้โมเดล Claude พิสูจน์ข้อคาดการณ์ว่าด้วยสิ่งที่คอมพิวเตอร์ควอนตัมทำไม่ได้ ผลนี้จำกัดว่าคอมพิวเตอร์ควอนตัมชนะคอมพิวเตอร์ธรรมดาได้ตรงไหนสำหรับอินพุตส่วนใหญ่ เป็นเรื่องจำนวนคำถามแบบควอนตัม ไม่เกี่ยวกับ P กับ NP&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/eth/r1</id>
+    <title>Two labs publish a 3-SAT method that breaks the Exponential Time Hypothesis</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/eth/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/eth/"/>
+    <published>2026-10-26T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>OpenAI and Anthropic each published a method for 3-SAT that beats the speed limit this hypothesis set. More than two decades of results assumed it. The hypothesis is stronger than P ≠ NP, so its fall leaves P vs NP open: the new method is still slower than any polynomial. One outside estimate puts the size where it starts to beat trying everything at 10^32 variables or more.</summary>
+    <content type="html">&lt;p&gt;OpenAI and Anthropic each published a method for 3-SAT that beats the speed limit this hypothesis set. More than two decades of results assumed it. The hypothesis is stronger than P ≠ NP, so its fall leaves P vs NP open: the new method is still slower than any polynomial. One outside estimate puts the size where it starts to beat trying everything at 10^32 variables or more.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;OpenAI และ Anthropic ต่างเผยแพร่วิธีแก้ 3-SAT ที่เร็วกว่าขีดจำกัดซึ่งสมมติฐานนี้ตั้งไว้ ผลงานกว่ายี่สิบปีตั้งอยู่บนสมมติฐานนี้ สมมติฐานนี้แรงกว่า P ≠ NP การที่มันล้มจึงยังไม่ตอบ P กับ NP วิธีใหม่ยังช้ากว่าพหุนามทุกตัว การประเมินจากภายนอกชิ้นหนึ่งบอกว่า มันเริ่มชนะการลองทุกแบบเมื่อมีตัวแปร 10^32 ตัวขึ้นไป&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/eth-ten-days/r1</id>
+    <title>The Exponential Time Hypothesis fell ten days before anyone was told</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/eth-ten-days/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/eth-ten-days/"/>
+    <published>2026-10-26T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Both labs say their models found the 3-SAT method on 16 Oct. Both published on 26 Oct. The physicists reading OpenAI&#x27;s Yang–Mills proof, led by David Gross, chose not to release that AI-written material for now.</summary>
+    <content type="html">&lt;p&gt;Both labs say their models found the 3-SAT method on 16 Oct. Both published on 26 Oct. The physicists reading OpenAI&amp;#x27;s Yang–Mills proof, led by David Gross, chose not to release that AI-written material for now.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;ทั้งสองแล็บบอกว่าโมเดลค้นพบวิธีแก้ 3-SAT เมื่อ 16 ต.ค. และทั้งคู่เผยแพร่เมื่อ 26 ต.ค. นักฟิสิกส์ที่อ่านบทพิสูจน์ Yang–Mills ของ OpenAI นำโดย David Gross เลือกยังไม่เผยแพร่เนื้อหาที่ AI เขียนชิ้นนั้น&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/unique-games/r2</id>
+    <title>OpenAI reports a proof of the Unique Games Conjecture</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/unique-games/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/unique-games/"/>
+    <published>2026-10-06T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>OpenAI says its models proved a 2002 conjecture about how well hard problems can be approximated. If it stands, the best known approximation methods for a family of NP-hard problems cannot be improved unless P = NP. It describes a world where P ≠ NP. It does not show that we live in one.</summary>
+    <content type="html">&lt;p&gt;OpenAI says its models proved a 2002 conjecture about how well hard problems can be approximated. If it stands, the best known approximation methods for a family of NP-hard problems cannot be improved unless P = NP. It describes a world where P ≠ NP. It does not show that we live in one.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;OpenAI บอกว่าโมเดลของตนพิสูจน์ข้อคาดการณ์ปี 2002 ว่าด้วยการประมาณคำตอบของโจทย์ยากได้ดีแค่ไหน ถ้าผลนี้ยืนอยู่ได้ วิธีประมาณที่ดีที่สุดที่รู้จักสำหรับโจทย์ NP-hard กลุ่มหนึ่งจะปรับปรุงไม่ได้ เว้นแต่ P = NP ผลนี้บรรยายโลกที่ P ≠ NP แต่ไม่ได้แสดงว่าเราอยู่ในโลกนั้น&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/3sum-apsp/r1</id>
+    <title>3SUM and all-pairs shortest paths get faster methods</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/3sum-apsp/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/3sum-apsp/"/>
+    <published>2026-10-05T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>A Claude model found faster methods for two textbook problems that were conjectured to have none. Hundreds of results of the form &#x27;this is as fast as it gets&#x27; lean on these two conjectures. Both problems were already in P. The result moves an exponent inside P and says nothing on P vs NP.</summary>
+    <content type="html">&lt;p&gt;A Claude model found faster methods for two textbook problems that were conjectured to have none. Hundreds of results of the form &amp;#x27;this is as fast as it gets&amp;#x27; lean on these two conjectures. Both problems were already in P. The result moves an exponent inside P and says nothing on P vs NP.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;โมเดล Claude หาวิธีที่เร็วขึ้นให้โจทย์ในตำราสองข้อ ซึ่งเคยคาดกันว่าไม่มีวิธีที่เร็วกว่านี้ ผลงานนับร้อยที่บอกว่า &amp;#x27;เร็วได้เท่านี้&amp;#x27; พึ่งข้อคาดการณ์สองข้อนี้ โจทย์ทั้งสองอยู่ใน P อยู่แล้ว ผลนี้ขยับเลขชี้กำลังภายใน P และไม่ได้บอกอะไรเรื่อง P กับ NP&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/navier-stokes/r2</id>
+    <title>OpenAI reports a Navier–Stokes blow-up</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/navier-stokes/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/navier-stokes/"/>
+    <published>2026-09-08T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>OpenAI says its models proved that a smooth fluid, pushed by a smooth force, can blow up in finite time. It is one of the seven Clay Millennium problems, answered in the breakdown direction. It is a question about fluids and has no bearing on P vs NP.</summary>
+    <content type="html">&lt;p&gt;OpenAI says its models proved that a smooth fluid, pushed by a smooth force, can blow up in finite time. It is one of the seven Clay Millennium problems, answered in the breakdown direction. It is a question about fluids and has no bearing on P vs NP.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;OpenAI บอกว่าโมเดลของตนพิสูจน์ได้ว่า ของไหลที่เรียบ เมื่อถูกดันด้วยแรงที่เรียบ ระเบิดได้ในเวลาจำกัด เป็นหนึ่งในเจ็ดโจทย์รางวัลมิลเลนเนียมของเคลย์ ตอบในทางที่ว่าคำตอบพังได้ เป็นคำถามเรื่องของไหล ไม่เกี่ยวกับ P กับ NP&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:nanobotco.github.io,2026:p-vs-np/p-vs-np/r1</id>
+    <title>P vs NP is unsolved</title>
+    <link href="https://nanobotco.github.io/p-vs-np/e/p-vs-np/"/>
+    <link rel="alternate" hreflang="th" href="https://nanobotco.github.io/p-vs-np/th/e/p-vs-np/"/>
+    <published>1971-05-01T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Can every answer that is quick to check also be quick to find? Nobody knows. The other stones are not steps toward this one. Some results this autumn are new fast methods, some are new proofs that things are hard, and none of them decides it.</summary>
+    <content type="html">&lt;p&gt;Can every answer that is quick to check also be quick to find? Nobody knows. The other stones are not steps toward this one. Some results this autumn are new fast methods, some are new proofs that things are hard, and none of them decides it.&lt;/p&gt;&lt;p lang=&quot;th&quot;&gt;คำตอบทุกอย่างที่ตรวจได้เร็ว จะหาได้เร็วด้วยหรือไม่ ยังไม่มีใครรู้ ป้ายหลุมอื่นไม่ใช่ขั้นบันไดมาสู่หลุมนี้ ผลงานบางชิ้นของฤดูใบไม้ร่วงนี้เป็นวิธีเร็วแบบใหม่ บางชิ้นเป็นบทพิสูจน์ใหม่ว่าบางอย่างยาก และไม่มีชิ้นใดตัดสินข้อนี้&lt;/p&gt;</content>
+  </entry>
+</feed>

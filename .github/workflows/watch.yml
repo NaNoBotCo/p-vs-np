@@ -1,0 +1,90 @@
+# Polls the watched sources every 15 minutes and files candidates for a person to read.
+# Results go to the branch "watch" (watch/watch.json, inbox.json, state.json) and into one
+# open issue titled "Watch inbox". It does not touch data/, docs/ or the default branch.
+# GitHub may start scheduled jobs late, so a run can arrive well after its time.
+name: watch
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore previous watch files
+        run: |
+          mkdir -p watch
+          if git ls-remote --exit-code --heads origin watch >/dev/null 2>&1; then
+            git fetch --depth=1 origin watch:refs/remotes/origin/watch
+            for f in watch.json inbox.json state.json; do
+              git show "origin/watch:watch/$f" > "watch/$f" || rm -f "watch/$f"
+            done
+          fi
+
+      - name: Poll sources
+        run: python3 tools/collect.py --out watch
+
+      - name: Push to branch watch
+        run: |
+          pub="$RUNNER_TEMP/pub"
+          mkdir -p "$pub"
+          cp watch/watch.json watch/inbox.json watch/state.json "$pub"/
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          # One commit on the branch at all times: each run replaces it.
+          git worktree add --detach "$RUNNER_TEMP/wt"
+          cd "$RUNNER_TEMP/wt"
+          git checkout --orphan watch-new
+          git rm -rf --quiet .
+          mkdir -p watch
+          cp "$pub"/*.json watch/
+          git add watch
+          git commit --quiet -m "Watch data"
+          git push --force origin watch-new:watch
+
+      - name: Update the Watch inbox issue
+        run: |
+          python3 - <<'PY'
+          import json, os
+          watch = json.load(open("watch/watch.json"))
+          if not watch["new_this_run"]:
+              raise SystemExit(0)
+          inbox = json.load(open("watch/inbox.json"))
+          def clean(s):
+              return str(s).replace("@", " at ").replace("\n", " ")
+          lines = ["Candidates found by the watcher. Each one needs a person to read the source.", ""]
+          for c in inbox:
+              mark = "NEW " if c["id"] in watch["new_this_run"] else ""
+              lines.append("- %s%s: %s (%s) %s" % (mark, c["kind"], clean(c["title"]), c["source_id"], c["url"]))
+          lines += ["", "Updated " + watch["polled_at"] + "."]
+          open(os.environ["RUNNER_TEMP"] + "/issue.md", "w").write("\n".join(lines) + "\n")
+          PY
+          if [ -f "$RUNNER_TEMP/issue.md" ]; then
+            n=$(gh issue list --state open --search '"Watch inbox" in:title' --json number,title \
+              --jq '[.[] | select(.title == "Watch inbox")][0].number // empty')
+            if [ -n "$n" ]; then
+              gh issue edit "$n" --body-file "$RUNNER_TEMP/issue.md"
+            else
+              gh issue create --title "Watch inbox" --body-file "$RUNNER_TEMP/issue.md"
+            fi
+          fi
