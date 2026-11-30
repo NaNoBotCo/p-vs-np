@@ -4,9 +4,11 @@
 # GitHub may start scheduled jobs late, so a run can arrive well after its time.
 name: watch
 
+# The schedule is off: the job runs only when started by hand from the Actions tab.
+# To poll every 15 minutes, put these two lines back under "on:":
+#   schedule:
+#     - cron: "*/15 * * * *"
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
