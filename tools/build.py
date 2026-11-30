@@ -140,6 +140,13 @@ class Site:
         return (f'<b>P vs NP: {bi(esc(s["official_label"]["en"]), esc(s["official_label"]["th"]))}</b> '
                 f'<span class="when">{when}</span>')
 
+    def monitor(self):
+        en, th = stamp(self.st["sources_checked_at"], "en"), stamp(self.st["sources_checked_at"], "th")
+        if self.st.get("monitoring") == "on":
+            return bi(f"A job polls the sources about every 15 minutes; its latest poll shows here once it loads. Read by hand: {en}.",
+                      f"มีงานอัตโนมัติตรวจที่มาราวทุก 15 นาที ผลการตรวจล่าสุดจะแสดงตรงนี้เมื่อโหลดเสร็จ อ่านด้วยมือล่าสุด: {th}")
+        return bi(f"Automatic polling is off. Sources were last checked by hand: {en}.", f"ยังไม่ได้เปิดการตรวจอัตโนมัติ ตรวจที่มาด้วยมือล่าสุด: {th}")
+
     def latest(self):
         rows = []
         for e in self.events:
@@ -248,10 +255,9 @@ class Site:
         t = (src / "page.html").read_text()
         parts = {
             "css": (src / "app.css").read_text(), "js": (src / "app.js").read_text(), "worker": (src / "worker.js").read_text(),
-            "strip": self.strip(), "latest": self.latest(), "yard": self.yard(), "accounts": self.accounts(), "watch": self.watch(),
+            "strip": self.strip(), "monitor": self.monitor(), "latest": self.latest(), "yard": self.yard(), "accounts": self.accounts(), "watch": self.watch(),
             "worlds": self.worlds(), "words": self.words(), "sources": self.sources(), "data": self.js_data(),
             "url": URL, "repo": REPO, "rev": str(self.st["revision"]),
-            "checked_en": stamp(self.st["sources_checked_at"], "en"), "checked_th": stamp(self.st["sources_checked_at"], "th"),
             "nstones": str(len([e for e in self.results if e["standing"] != "open"])),
         }
         for k, v in parts.items():

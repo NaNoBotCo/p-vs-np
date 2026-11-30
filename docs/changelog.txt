@@ -1,5 +1,5 @@
 P vs NP: A Ghost Story — corrections
-Status revision 2, sources last checked 2026-11-30T01:50Z.
+Status revision 3, sources last checked 2026-11-30T01:50Z.
 
 2026-11-30  unique-games  revision 2: Revision 1 had one stone for the whole 6 October release with the counts given as OpenAI's. The counts are Lance Fortnow's; OpenAI's page gives none.
 2026-11-30  riemann  revision 2: Revision 1 named the stone Generalized Riemann Hypothesis without saying which family. The proof covers the Riemann Hypothesis itself and Dirichlet L-functions.
