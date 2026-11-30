@@ -1,0 +1,15 @@
+# P = NP: A Ghost Story · เรื่องผี
+
+The state of P vs NP on 30 November 2026, told as a ghost story with sources, in English and Thai. https://nanobotco.github.io/p-vs-np/
+
+Status: Clay Mathematics Institute lists P vs NP as unsolved. No lab, researcher or paper has shown P = NP or P ≠ NP.
+
+- The slash: P is questions a computer answers fast, NP is questions where a computer checks an answer fast. A haunted house to three-colour (13 rooms, 1,594,323 ways to fill, 26 walls to check) shows checking against finding.
+- Graveyard, questions closed since September 2026: Navier–Stokes (OpenAI announcement, 8 Sep); the quadratic 3SUM conjecture and cubic APSP (Anthropic model, n^1.9992 and n^2.99942, 5 Oct, Lean); 372 open problems in 722 OpenAI manuscripts (6 Oct); the Exponential Time Hypothesis (OpenAI and Anthropic, published 26 Oct, Lean, human review by Impagliazzo, Paturi and Williams without a verdict as of 26 Nov); the Aaronson–Ambainis conjecture (8 Nov); the Generalized Riemann Hypothesis (Anthropic models, 17.4 million lines of Lean, 20 Nov); VP ≠ VNP (Anthropic and OpenAI, 23 Nov; Anthropic's notes say no human mathematician has checked it and it does not settle P vs NP); the matrix multiplication exponent 9/4 (OpenAI preprint, 24 Nov).
+- Sightings: posts on X saying P = NP is proved, with no proof posted; pequalnp.com, whose repository says nothing in it settles the problem; a Polymarket contract at 7% on 28 Nov.
+- Five doors: Impagliazzo's five worlds (1995): Algorithmica, Heuristica, Pessiland, Minicrypt, Cryptomania.
+- Locks: with a fast method for NP, RSA, elliptic curves, code signatures, key exchange, password hashes, AES and lattice schemes open; a one-time pad does not. Cook's list of what else opens: proofs of reasonable length, designs, schedules.
+- Three endings: P ≠ NP proved (locks still unproved); P = NP by a method too slow to run; P = NP with a fast method.
+- Unread: proofs checked by Lean and read end to end by no person; results the labs have not yet released, as reported by Scott Aaronson on 25 and 27 Nov.
+
+Sources are numbered at the foot of the page: Clay, Stephen Cook's problem description, Impagliazzo 1995, the Anthropic formal-math and OpenAI math repositories, the Computational Complexity blog (Fortnow, Gasarch), Scott Aaronson's blog, Emanuele Viola's 17 Nov essay, the ETH discussion blog, arXiv:2611.00517, and news reports. Text CC BY 4.0, code MIT.
