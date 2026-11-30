@@ -1,0 +1,12 @@
+{
+  "problem": "P vs NP",
+  "official_status": "unsolved",
+  "official_label": {"en": "UNSOLVED", "th": "ยังไม่มีใครแก้ได้"},
+  "official_source": "clay",
+  "accepted_proofs": {"p_equals_np": 0, "p_not_equals_np": 0},
+  "sources_checked_at": "2026-11-30T01:50Z",
+  "sources_checked_by": "hand",
+  "editorial_updated_at": "2026-11-30T02:00Z",
+  "revision": 2,
+  "monitoring": "off"
+}

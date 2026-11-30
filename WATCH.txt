@@ -1,0 +1,27 @@
+SOURCE WATCHER
+
+The job in .github/workflows/watch.yml runs tools/collect.py. Its schedule is off: it runs only when started by hand from the Actions tab. With the two schedule lines put back (the file says where), it runs every 15 minutes; GitHub may start scheduled jobs late.
+It reads the sources in data/sources.json that have a "watch" entry: a page that must still show an expected word, an RSS or Atom feed, a GitHub repository's commits, and the arXiv cs.CC listing filtered by keywords.
+The first successful poll of a source records what is there and files nothing. Later polls file a candidate for a new item, a changed title or update time, wording about a withdrawal, retraction, erratum or correction, or a page that no longer shows its expected word.
+An item whose address is already in data/events.json or data/sources.json is skipped.
+Results go to the branch "watch": watch/inbox.json (open candidates, oldest first), watch/watch.json (what the page reads) and watch/state.json (the watcher's own notes). New candidates also go into one open issue titled "Watch inbox".
+The watcher does not edit data/ or docs/. Nothing it finds reaches the page by itself.
+The page shows its automatic-check line only when data/status.json has "monitoring": "on". It is "off" until the job has run on the default branch; set it to "on" after the first good run and rebuild.
+The branch "watch" carries one commit, replaced on each run.
+
+FROM CANDIDATE TO PUBLISHED EVENT
+1. A person opens the candidate's address and reads the source.
+2. If it belongs on the page, add a record to data/events.json.
+3. Raise "revision" in data/status.json.
+4. Run python3 tools/build.py, then commit and merge.
+5. Remove the candidate from watch/inbox.json on the branch "watch". Its id stays in state.json, so it does not return.
+
+WHEN POLLING FAILS OR IS LATE
+A source that fails to answer shows ok false in watch.json with a short error. Its last_success_at stays at the last good poll, and the other sources are still polled.
+When any official or primary source has had no success for 6 hours, watch.json sets stale to true and the page can show its source check as late.
+polled_at is the time of the latest run. If it is old, the job is not running or GitHub is late.
+The facts on the page do not change in either case. They come from data/events.json and data/status.json.
+
+RUNNING IT BY HAND
+python3 tools/collect.py --out DIR polls live. Add --fixtures DIR to read saved replies, --now 2026-11-30T00:00:00Z to fix the clock.
+python3 -m unittest discover -s tests -v runs the tests.

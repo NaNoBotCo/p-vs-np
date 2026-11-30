@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google" content="notranslate">
+<title>AI ของสตาร์ตอัปพิสูจน์ Aaronson–Ambainis conjecture · P vs NP</title>
+<meta name="description" content="สตาร์ตอัปที่ใช้โมเดล Claude พิสูจน์ข้อคาดการณ์ว่าด้วยสิ่งที่คอมพิวเตอร์ควอนตัมทำไม่ได้">
+<link rel="canonical" href="https://nanobotco.github.io/p-vs-np/th/e/aaronson-ambainis/"><link rel="alternate" hreflang="en" href="https://nanobotco.github.io/p-vs-np/e/aaronson-ambainis/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="P vs NP: A Ghost Story">
+<meta property="og:title" content="AI ของสตาร์ตอัปพิสูจน์ Aaronson–Ambainis conjecture"><meta property="og:description" content="สตาร์ตอัปที่ใช้โมเดล Claude พิสูจน์ข้อคาดการณ์ว่าด้วยสิ่งที่คอมพิวเตอร์ควอนตัมทำไม่ได้">
+<meta property="og:url" content="https://nanobotco.github.io/p-vs-np/th/e/aaronson-ambainis/"><meta property="og:image" content="https://nanobotco.github.io/p-vs-np/cards/aaronson-ambainis-th.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI ของสตาร์ตอัปพิสูจน์ Aaronson–Ambainis conjecture"><meta property="og:locale" content="th_TH">
+<meta property="article:published_time" content="2026-11-08"><meta property="article:modified_time" content="2026-11-30">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://nanobotco.github.io/p-vs-np/cards/aaronson-ambainis-th.jpg">
+<style>
+body{margin:0;background:#06080c;color:#f3eee0;font:19px/1.6 "Sarabun",Tahoma,system-ui,sans-serif}
+main{max-width:700px;margin:0 auto;padding:0 16px 48px}
+.strip{background:#0e131b;border-bottom:1px solid #2c3548;padding:8px 16px;font:700 14px/1.4 ui-monospace,Menlo,monospace}
+h1{font-size:30px;line-height:1.2;margin:22px 0 6px} h2{font-size:19px;color:#8dffc0;margin:26px 0 4px}
+.meta{color:#b9b3a2;font-size:16px} .claim{font-size:22px} a{color:#8dffc0}
+table{border-collapse:collapse;width:100%} th,td{text-align:left;border-top:1px solid #2c3548;padding:6px 8px 6px 0;vertical-align:top;font-weight:400}
+th{color:#b9b3a2;width:46%} time{color:#ffd24a;font-weight:700} ol,ul{padding-left:1.2em} li{margin:6px 0}
+.go{display:inline-block;margin-top:22px;background:#ffd24a;color:#06080c;font-weight:700;padding:10px 18px;border-radius:12px;text-decoration:none}
+a:focus-visible{outline:3px solid #ffd24a;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="strip">P vs NP: ยังไม่มีใครแก้ได้ · ตรวจที่มาล่าสุด 30 พ.ย. 2026, 01:50 UTC</div>
+<main>
+<p class="meta">พิสูจน์แล้ว · ผู้เชี่ยวชาญเขียนอธิบายแล้ว · <time datetime="2026-11-08">8 พ.ย. 2026</time> · <a href="https://nanobotco.github.io/p-vs-np/e/aaronson-ambainis/" hreflang="en" lang="en">English</a></p>
+<h1>AI ของสตาร์ตอัปพิสูจน์ Aaronson–Ambainis conjecture</h1>
+<p class="claim">สตาร์ตอัปที่ใช้โมเดล Claude พิสูจน์ข้อคาดการณ์ว่าด้วยสิ่งที่คอมพิวเตอร์ควอนตัมทำไม่ได้</p><h2>ทำไมจึงสำคัญ และทำไมจึงยังไม่ตัดสิน P กับ NP</h2><p>ผลนี้จำกัดว่าคอมพิวเตอร์ควอนตัมชนะคอมพิวเตอร์ธรรมดาได้ตรงไหนสำหรับอินพุตส่วนใหญ่ เป็นเรื่องจำนวนคำถามแบบควอนตัม ไม่เกี่ยวกับ P กับ NP</p><p>ไม่เกี่ยวกับ P กับ NP</p><h2>ข้อความที่แน่ชัด</h2><p>พหุนามที่มีขอบเขต ดีกรี d และความแปรปรวนคงที่ทุกตัว มีตัวแปรที่มีอิทธิพลอย่างน้อยราว 1/d<sup>6</sup> (ตามที่เขียนในโพสต์ของ Scott Aaronson) พิสูจน์โดย Physical Superintelligence ด้วยโมเดล Claude ภายใน พร้อมใบรับรอง Lean มีคำอธิบายโดย Blanc, Docter, Strassle และ Tan และบทพิสูจน์ห้าหน้าโดย Podder กับนักศึกษา arXiv:2611.12795 Aaronson เขียนว่าเขาเชื่อบทพิสูจน์นี้ และยังไม่เข้าใจมัน</p><h2>หลักฐาน</h2><table><tr><th scope="row">มีการอ้าง</th><td>✓ ใช่</td></tr><tr><th scope="row">มีบทพิสูจน์แบบเป็นทางการให้ดู</th><td>✓ ใช่ · ใบรับรอง Lean</td></tr><tr><th scope="row">มีรายงานว่าเครื่องตรวจแล้ว</th><td>✓ ใช่</td></tr><tr><th scope="row">คนนอกรันซ้ำแล้ว</th><td>? ไม่มีรายงาน</td></tr><tr><th scope="row">ตรวจว่าข้อความตรงกับที่อ้าง</th><td>? ไม่มีรายงาน</td></tr><tr><th scope="row">ผู้เชี่ยวชาญอ่านแล้ว</th><td>✓ ใช่ · มีงานเขียนโดยคนสองชิ้น</td></tr><tr><th scope="row">ได้รับการยอมรับ</th><td>◐ บางส่วน · ต้นฉบับก่อนตีพิมพ์</td></tr></table><h2>ประวัติ</h2><ol><li><time datetime="2026-11-08">8 พ.ย. 2026</time> Scott Aaronson รายงานบทพิสูจน์นี้</li></ol><h2>ที่มา</h2><ul><li><a href="https://scottaaronson.blog/?p=10295" rel="noopener">Scott Aaronson, Aaronson-Ambainis Conjecture proved!, 8 Nov 2026</a></li></ul>
+<a class="go" href="../../../?lang=th#e-aaronson-ambainis">เปิดในเรื่องผี</a>
+</main>
+</body>
+</html>

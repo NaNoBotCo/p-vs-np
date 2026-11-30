@@ -1,0 +1,319 @@
+[
+  {
+    "id": "navier-stokes", "kind": "result", "topic": "analysis", "born": "2000", "standing": "scaffolding", "direction": "neither",
+    "name": {"en": "Navier–Stokes", "th": "Navier–Stokes"},
+    "how": {"en": "Lab reports a proof", "th": "แล็บรายงานว่าพิสูจน์ได้"},
+    "headline_en": "OpenAI reports a Navier–Stokes blow-up", "headline_th": "OpenAI รายงานว่าสมการ Navier–Stokes ระเบิดได้",
+    "summary_en": "OpenAI says its models proved that a smooth fluid, pushed by a smooth force, can blow up in finite time.",
+    "summary_th": "OpenAI บอกว่าโมเดลของตนพิสูจน์ได้ว่า ของไหลที่เรียบ เมื่อถูกดันด้วยแรงที่เรียบ ระเบิดได้ในเวลาจำกัด",
+    "why_en": "It is one of the seven Clay Millennium problems, answered in the breakdown direction. It is a question about fluids and has no bearing on P vs NP.",
+    "why_th": "เป็นหนึ่งในเจ็ดโจทย์รางวัลมิลเลนเนียมของเคลย์ ตอบในทางที่ว่าคำตอบพังได้ เป็นคำถามเรื่องของไหล ไม่เกี่ยวกับ P กับ NP",
+    "exact_en": "Finite-time singularity for the 3D incompressible Navier–Stokes equations with constant density, starting from a smooth fluid at rest, with a smooth external force of finite energy (Clay's statements C and D). OpenAI published a paper and a Lean repository, and wrote that it does not intend to claim the Millennium Prize.",
+    "exact_th": "ภาวะเอกฐานในเวลาจำกัดของสมการ Navier–Stokes สามมิติแบบอัดตัวไม่ได้ ความหนาแน่นคงที่ เริ่มจากของไหลเรียบที่อยู่นิ่ง มีแรงภายนอกที่เรียบและพลังงานจำกัด (ข้อความ C และ D ของเคลย์) OpenAI เผยแพร่บทความและที่เก็บโค้ด Lean และเขียนว่าไม่ตั้งใจขอรับรางวัลมิลเลนเนียม",
+    "occurred_at": "2026-09-08", "published_at": "2026-09-08", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://openai.com/index/navier-stokes-solution/", "source_type": "primary", "artifact_ref": "https://github.com/openai/NavierStokesAndEuler", "sources": ["oains", "viola"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "OpenAI, 8 Sep", "OpenAI 8 ก.ย."],
+      "formal_artifact": ["yes", "Lean repository", "ที่เก็บโค้ด Lean"],
+      "check_reported": ["unknown", "", ""], "independently_reproduced": ["unknown", "", ""], "statement_reviewed": ["unknown", "", ""], "expert_review": ["unknown", "", ""],
+      "acceptance": ["no", "prize not claimed", "ไม่ขอรับรางวัล"]
+    },
+    "relationship_to_pnp": "none", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 2, "supersedes": null, "correction_reason": "Revision 1 said only that OpenAI announced a solution. The claim is a blow-up with an external force.",
+    "history": [
+      {"at": "2026-09-08", "en": "OpenAI publishes the announcement, a paper and a Lean repository.", "th": "OpenAI เผยแพร่ประกาศ บทความ และที่เก็บโค้ด Lean"},
+      {"at": "2026-11-30", "en": "This page corrected: the claim is a blow-up with an external force, not a solution in general terms.", "th": "หน้านี้แก้ไข: ข้ออ้างคือการระเบิดเมื่อมีแรงภายนอก ไม่ใช่การแก้โจทย์แบบกว้าง ๆ"}
+    ]
+  },
+  {
+    "id": "3sum-apsp", "kind": "result", "topic": "fine-grained complexity", "born": "1995", "standing": "carved", "direction": "upper_bound",
+    "name": {"en": "3SUM and shortest paths", "th": "3SUM และเส้นทางสั้นสุด"},
+    "how": {"en": "Conjectures found false", "th": "ข้อคาดการณ์ไม่จริง"},
+    "headline_en": "3SUM and all-pairs shortest paths get faster methods", "headline_th": "3SUM และเส้นทางสั้นสุดทุกคู่มีวิธีที่เร็วขึ้น",
+    "summary_en": "A Claude model found faster methods for two textbook problems that were conjectured to have none.",
+    "summary_th": "โมเดล Claude หาวิธีที่เร็วขึ้นให้โจทย์ในตำราสองข้อ ซึ่งเคยคาดกันว่าไม่มีวิธีที่เร็วกว่านี้",
+    "why_en": "Hundreds of results of the form 'this is as fast as it gets' lean on these two conjectures. Both problems were already in P. The result moves an exponent inside P and says nothing on P vs NP.",
+    "why_th": "ผลงานนับร้อยที่บอกว่า 'เร็วได้เท่านี้' พึ่งข้อคาดการณ์สองข้อนี้ โจทย์ทั้งสองอยู่ใน P อยู่แล้ว ผลนี้ขยับเลขชี้กำลังภายใน P และไม่ได้บอกอะไรเรื่อง P กับ NP",
+    "exact_en": "Word-RAM programs solve 3SUM in O(n^1.9992) steps, and the (min,+)-product and all-pairs shortest paths in O(n^2.99942) steps, on integers of polynomial size. Paper by Josh Alman and Virginia Vassilevska Williams, arXiv:2610.06783, 5 Oct 2026. Lean 4 formalization in Anthropic's formal-math repository, checked in its CI with a second kernel.",
+    "exact_th": "โปรแกรมบน word RAM แก้ 3SUM ได้ใน O(n^1.9992) ขั้น และแก้ผลคูณ (min,+) กับเส้นทางสั้นสุดทุกคู่ได้ใน O(n^2.99942) ขั้น บนจำนวนเต็มขนาดพหุนาม บทความโดย Josh Alman และ Virginia Vassilevska Williams, arXiv:2610.06783 วันที่ 5 ต.ค. 2026 มีการเขียนเป็น Lean 4 ในที่เก็บ formal-math ของ Anthropic และตรวจใน CI ด้วยเคอร์เนลตัวที่สอง",
+    "occurred_at": "2026-10-05", "published_at": "2026-10-05", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://github.com/anthropics/formal-math/tree/main/3sum-apsp", "source_type": "primary", "artifact_ref": "https://github.com/anthropics/formal-math/tree/main/3sum-apsp", "sources": ["anth", "g1101", "viola"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "", ""], "formal_artifact": ["yes", "Lean 4", "Lean 4"], "check_reported": ["yes", "Lean kernel and a second kernel", "เคอร์เนล Lean และเคอร์เนลตัวที่สอง"],
+      "independently_reproduced": ["unknown", "", ""], "statement_reviewed": ["partial", "the repository lists Lean statements against the paper's, item by item", "ที่เก็บโค้ดเทียบข้อความ Lean กับของบทความทีละข้อ"],
+      "expert_review": ["yes", "written up by two specialists", "ผู้เชี่ยวชาญสองคนเป็นผู้เขียน"], "acceptance": ["partial", "preprint", "ต้นฉบับก่อนตีพิมพ์"]
+    },
+    "relationship_to_pnp": "inside_p", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null,
+    "history": [{"at": "2026-10-05", "en": "Paper posted to arXiv; Lean proof public.", "th": "โพสต์บทความบน arXiv และเปิดบทพิสูจน์ Lean"}]
+  },
+  {
+    "id": "unique-games", "kind": "result", "topic": "approximation", "born": "2002", "standing": "scaffolding", "direction": "lower_bound",
+    "name": {"en": "Unique Games Conjecture", "th": "Unique Games Conjecture"},
+    "how": {"en": "Lab reports a proof", "th": "แล็บรายงานว่าพิสูจน์ได้"},
+    "headline_en": "OpenAI reports a proof of the Unique Games Conjecture", "headline_th": "OpenAI รายงานบทพิสูจน์ Unique Games Conjecture",
+    "summary_en": "OpenAI says its models proved a 2002 conjecture about how well hard problems can be approximated.",
+    "summary_th": "OpenAI บอกว่าโมเดลของตนพิสูจน์ข้อคาดการณ์ปี 2002 ว่าด้วยการประมาณคำตอบของโจทย์ยากได้ดีแค่ไหน",
+    "why_en": "If it stands, the best known approximation methods for a family of NP-hard problems cannot be improved unless P = NP. It describes a world where P ≠ NP. It does not show that we live in one.",
+    "why_th": "ถ้าผลนี้ยืนอยู่ได้ วิธีประมาณที่ดีที่สุดที่รู้จักสำหรับโจทย์ NP-hard กลุ่มหนึ่งจะปรับปรุงไม่ได้ เว้นแต่ P = NP ผลนี้บรรยายโลกที่ P ≠ NP แต่ไม่ได้แสดงว่าเราอยู่ในโลกนั้น",
+    "exact_en": "Preprint titled The Unique Games Theorem, dated 23 Sep 2026, released by OpenAI on 6 Oct among several hundred manuscripts (722 covering 372 open problems, by Lance Fortnow's count), with a Lean formalization per Fortnow. A three-hour expert talk walked through the reduction and its new tree-based code and did not reach the soundness analysis. A written account went up on ECCC on 29 Nov.",
+    "exact_th": "ต้นฉบับชื่อ The Unique Games Theorem ลงวันที่ 23 ก.ย. 2026 OpenAI ปล่อยเมื่อ 6 ต.ค. พร้อมต้นฉบับอีกหลายร้อยฉบับ (722 ฉบับ ครอบคลุมโจทย์เปิด 372 ข้อ ตามที่ Lance Fortnow นับ) และ Fortnow บอกว่ามีการเขียนเป็น Lean การบรรยายสามชั่วโมงโดยผู้เชี่ยวชาญไล่ดูการลดรูปและรหัสแบบต้นไม้ชนิดใหม่ แต่ไปไม่ถึงส่วนวิเคราะห์ soundness มีรายงานเป็นลายลักษณ์อักษรขึ้นบน ECCC เมื่อ 29 พ.ย.",
+    "occurred_at": "2026-10-06", "published_at": "2026-10-06", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://github.com/openai/math", "source_type": "primary", "artifact_ref": "https://github.com/openai/math/tree/main/preprints/The-Unique-Games-Theorem-September-23-2026", "sources": ["oai", "oaioct", "f1007", "a1110"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "", ""], "formal_artifact": ["yes", "Lean, per Fortnow", "Lean ตามที่ Fortnow เขียน"], "check_reported": ["unknown", "", ""], "independently_reproduced": ["unknown", "", ""], "statement_reviewed": ["unknown", "", ""],
+      "expert_review": ["partial", "talk on 10 Nov, written account on 29 Nov", "การบรรยาย 10 พ.ย. และรายงาน 29 พ.ย."], "acceptance": ["no", "", ""]
+    },
+    "relationship_to_pnp": "conditional_on_p_neq_np", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 2, "supersedes": "oct6-release", "correction_reason": "Revision 1 had one stone for the whole 6 October release with the counts given as OpenAI's. The counts are Lance Fortnow's; OpenAI's page gives none.",
+    "history": [
+      {"at": "2026-10-06", "en": "OpenAI releases the manuscripts.", "th": "OpenAI ปล่อยต้นฉบับ"},
+      {"at": "2026-10-07", "en": "Lance Fortnow: the proofs are not yet fully verified.", "th": "Lance Fortnow: บทพิสูจน์ยังไม่ได้ตรวจครบ"},
+      {"at": "2026-11-10", "en": "Three-hour expert talk on the proof posted.", "th": "มีการโพสต์การบรรยายสามชั่วโมงเรื่องบทพิสูจน์นี้"},
+      {"at": "2026-11-29", "en": "Written account posted to ECCC.", "th": "รายงานเป็นลายลักษณ์อักษรขึ้นบน ECCC"},
+      {"at": "2026-11-30", "en": "This page corrected: the stone now names the conjecture; the release counts are credited to Fortnow.", "th": "หน้านี้แก้ไข: ป้ายหลุมระบุชื่อข้อคาดการณ์ และระบุว่าตัวเลขเป็นของ Fortnow"}
+    ]
+  },
+  {
+    "id": "eth", "kind": "result", "topic": "complexity", "born": "1999", "standing": "scaffolding", "direction": "upper_bound",
+    "name": {"en": "Exponential Time Hypothesis", "th": "Exponential Time Hypothesis"},
+    "how": {"en": "Hypothesis found false", "th": "สมมติฐานไม่จริง"},
+    "headline_en": "Two labs publish a 3-SAT method that breaks the Exponential Time Hypothesis", "headline_th": "สองแล็บเผยแพร่วิธีแก้ 3-SAT ที่ล้ม Exponential Time Hypothesis",
+    "summary_en": "OpenAI and Anthropic each published a method for 3-SAT that beats the speed limit this hypothesis set.",
+    "summary_th": "OpenAI และ Anthropic ต่างเผยแพร่วิธีแก้ 3-SAT ที่เร็วกว่าขีดจำกัดซึ่งสมมติฐานนี้ตั้งไว้",
+    "why_en": "More than two decades of results assumed it. The hypothesis is stronger than P ≠ NP, so its fall leaves P vs NP open: the new method is still slower than any polynomial. One outside estimate puts the size where it starts to beat trying everything at 10^32 variables or more.",
+    "why_th": "ผลงานกว่ายี่สิบปีตั้งอยู่บนสมมติฐานนี้ สมมติฐานนี้แรงกว่า P ≠ NP การที่มันล้มจึงยังไม่ตอบ P กับ NP วิธีใหม่ยังช้ากว่าพหุนามทุกตัว การประเมินจากภายนอกชิ้นหนึ่งบอกว่า มันเริ่มชนะการลองทุกแบบเมื่อมีตัวแปร 10^32 ตัวขึ้นไป",
+    "exact_en": "ETH (Impagliazzo and Paturi, 1999): there is a constant c > 0 such that 3-SAT on n variables cannot be solved in 2^(cn) steps. A method running in 2^o(n) steps refutes it, and the strong form (SETH) with it. Anthropic's statement: one deterministic Turing machine counts the satisfying assignments of every k-CNF with n variables and m clauses in 2^O(min{k² n log log n/√log n, km/√log m}) steps. OpenAI's preprint, The Exponential Time Hypothesis is False, is dated 25 Oct 2026. Both labs say their models found the method on 16 Oct. Both have Lean proofs.",
+    "exact_th": "ETH (Impagliazzo และ Paturi, 1999): มีค่าคงที่ c > 0 ซึ่ง 3-SAT ที่มี n ตัวแปรแก้ไม่ได้ใน 2^(cn) ขั้น วิธีที่ใช้ 2^o(n) ขั้นจึงหักล้างสมมติฐานนี้ รวมถึงฉบับเข้ม (SETH) ด้วย ข้อความของ Anthropic: เครื่องทัวริงเชิงกำหนดเครื่องเดียวนับจำนวนคำตอบของ k-CNF ทุกสูตรที่มี n ตัวแปรและ m อนุประโยคได้ใน 2^O(min{k² n log log n/√log n, km/√log m}) ขั้น ต้นฉบับของ OpenAI ชื่อ The Exponential Time Hypothesis is False ลงวันที่ 25 ต.ค. 2026 ทั้งสองแล็บบอกว่าโมเดลค้นพบวิธีนี้เมื่อ 16 ต.ค. และทั้งคู่มีบทพิสูจน์ Lean",
+    "occurred_at": "2026-10-16", "published_at": "2026-10-26", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://github.com/anthropics/formal-math/tree/main/eth", "source_type": "primary", "artifact_ref": "https://github.com/anthropics/formal-math/tree/main/eth", "sources": ["anth", "oai", "ethblog", "f1028", "dias", "tnw", "aiw"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "two labs", "สองแล็บ"], "formal_artifact": ["yes", "two Lean proofs", "บทพิสูจน์ Lean สองชุด"], "check_reported": ["yes", "", ""],
+      "independently_reproduced": ["partial", "readers of the review blog compiled both", "ผู้อ่านบล็อกตรวจสอบคอมไพล์ได้ทั้งสองชุด"],
+      "statement_reviewed": ["partial", "Anthropic's notes: no machine checks that the Lean statement says what the paper says", "บันทึกของ Anthropic: ไม่มีเครื่องตรวจว่าข้อความ Lean ตรงกับบทความ"],
+      "expert_review": ["partial", "review by Impagliazzo, Paturi and Williams open, no verdict as of 26 Nov", "Impagliazzo, Paturi และ Williams กำลังตรวจ ยังไม่มีคำตัดสิน ณ 26 พ.ย."], "acceptance": ["no", "", ""]
+    },
+    "relationship_to_pnp": "stronger_hypothesis", "practical_impact": "none_now",
+    "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null,
+    "history": [
+      {"at": "2026-10-16", "en": "Both labs' models find the method (per the labs).", "th": "โมเดลของทั้งสองแล็บค้นพบวิธีนี้ (ตามที่แล็บบอก)"},
+      {"at": "2026-10-26", "en": "Both labs publish. Impagliazzo, Paturi and Williams open a review blog and write that their involvement is not a certification.", "th": "ทั้งสองแล็บเผยแพร่ Impagliazzo, Paturi และ Williams เปิดบล็อกตรวจสอบ และเขียนว่าการเข้าร่วมของพวกเขาไม่ใช่การรับรอง"},
+      {"at": "2026-10-28", "en": "Lance Fortnow writes that it is safe to assume the hypothesis is gone.", "th": "Lance Fortnow เขียนว่าถือได้แล้วว่าสมมติฐานนี้จบแล้ว"},
+      {"at": "2026-10-30", "en": "The review blog reports readers who compiled both Lean proofs themselves.", "th": "บล็อกตรวจสอบรายงานว่ามีผู้อ่านคอมไพล์บทพิสูจน์ Lean ทั้งสองชุดเองได้"},
+      {"at": "2026-10-31", "en": "Dias and Lima estimate where OpenAI's method starts to beat brute force: about 10^32 variables at the kindest constant.", "th": "Dias และ Lima ประเมินจุดที่วิธีของ OpenAI เริ่มชนะการลองทุกแบบ: ราว 10^32 ตัวแปร เมื่อค่าคงที่เป็นใจที่สุด"},
+      {"at": "2026-11-26", "en": "AI Weekly: the review group has not reported.", "th": "AI Weekly: กลุ่มตรวจสอบยังไม่รายงานผล"}
+    ]
+  },
+  {
+    "id": "aaronson-ambainis", "kind": "result", "topic": "quantum", "born": "2009", "standing": "carved", "direction": "neither",
+    "name": {"en": "Aaronson–Ambainis conjecture", "th": "Aaronson–Ambainis conjecture"},
+    "how": {"en": "Proved", "th": "พิสูจน์แล้ว"},
+    "headline_en": "A startup's AI proves the Aaronson–Ambainis conjecture", "headline_th": "AI ของสตาร์ตอัปพิสูจน์ Aaronson–Ambainis conjecture",
+    "summary_en": "A startup using a Claude model proved a conjecture about what quantum computers cannot do.",
+    "summary_th": "สตาร์ตอัปที่ใช้โมเดล Claude พิสูจน์ข้อคาดการณ์ว่าด้วยสิ่งที่คอมพิวเตอร์ควอนตัมทำไม่ได้",
+    "why_en": "It limits where quantum computers can beat ordinary ones on most inputs. It concerns quantum query counts and has no bearing on P vs NP.",
+    "why_th": "ผลนี้จำกัดว่าคอมพิวเตอร์ควอนตัมชนะคอมพิวเตอร์ธรรมดาได้ตรงไหนสำหรับอินพุตส่วนใหญ่ เป็นเรื่องจำนวนคำถามแบบควอนตัม ไม่เกี่ยวกับ P กับ NP",
+    "exact_en": "Every bounded polynomial of degree d with constant variance has a variable of influence at least about 1/d^6 (as stated in Scott Aaronson's post). Proved by Physical Superintelligence with an internal Claude model, with a Lean certificate. Exposition by Blanc, Docter, Strassle and Tan; a five-page proof by Podder and students, arXiv:2611.12795. Aaronson wrote that he believes the proof and has not yet understood it.",
+    "exact_th": "พหุนามที่มีขอบเขต ดีกรี d และความแปรปรวนคงที่ทุกตัว มีตัวแปรที่มีอิทธิพลอย่างน้อยราว 1/d^6 (ตามที่เขียนในโพสต์ของ Scott Aaronson) พิสูจน์โดย Physical Superintelligence ด้วยโมเดล Claude ภายใน พร้อมใบรับรอง Lean มีคำอธิบายโดย Blanc, Docter, Strassle และ Tan และบทพิสูจน์ห้าหน้าโดย Podder กับนักศึกษา arXiv:2611.12795 Aaronson เขียนว่าเขาเชื่อบทพิสูจน์นี้ และยังไม่เข้าใจมัน",
+    "occurred_at": "2026-11-08", "published_at": "2026-11-08", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://scottaaronson.blog/?p=10295", "source_type": "expert", "artifact_ref": null, "sources": ["a1108"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "", ""], "formal_artifact": ["yes", "Lean certificate", "ใบรับรอง Lean"], "check_reported": ["yes", "", ""], "independently_reproduced": ["unknown", "", ""], "statement_reviewed": ["unknown", "", ""],
+      "expert_review": ["yes", "two human write-ups", "มีงานเขียนโดยคนสองชิ้น"], "acceptance": ["partial", "preprints", "ต้นฉบับก่อนตีพิมพ์"]
+    },
+    "relationship_to_pnp": "none", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null,
+    "history": [{"at": "2026-11-08", "en": "Scott Aaronson reports the proof.", "th": "Scott Aaronson รายงานบทพิสูจน์นี้"}]
+  },
+  {
+    "id": "riemann", "kind": "result", "topic": "number theory", "born": "1859", "standing": "scaffolding", "direction": "neither",
+    "name": {"en": "Riemann Hypothesis", "th": "Riemann Hypothesis"},
+    "how": {"en": "Proof checked by machine", "th": "เครื่องตรวจบทพิสูจน์แล้ว"},
+    "headline_en": "A machine-checked proof of the Riemann Hypothesis, written by Claude", "headline_th": "บทพิสูจน์ Riemann Hypothesis ที่ Claude เขียน และเครื่องตรวจแล้ว",
+    "summary_en": "A mathematician at Anthropic posted a machine-checked proof of the Riemann Hypothesis, written by Claude.",
+    "summary_th": "นักคณิตศาสตร์ที่ Anthropic โพสต์บทพิสูจน์ Riemann Hypothesis ที่ Claude เขียน และเครื่องตรวจแล้ว",
+    "why_en": "It is the most famous open problem in mathematics, about how the primes are spread. No implication to or from P vs NP is known. It shows what this autumn is like: a proof can be checked by machine and read in full by nobody.",
+    "why_th": "นี่คือโจทย์เปิดที่โด่งดังที่สุดในคณิตศาสตร์ ว่าด้วยการกระจายตัวของจำนวนเฉพาะ ยังไม่รู้ว่ามีผลเชื่อมโยงกับ P กับ NP ทางใดทางหนึ่ง มันแสดงให้เห็นฤดูใบไม้ร่วงนี้: บทพิสูจน์ถูกเครื่องตรวจได้ โดยไม่มีใครอ่านจบ",
+    "exact_en": "Top-level Lean theorem: riemannHypothesis : RiemannHypothesis, where the statement is Mathlib's own definition. Further theorems cover Dirichlet L-functions, the generalized hypothesis for that family. 175,187 Lean files, about 17.4 million lines, on top of Mathlib (counts from the public mirror's README). Announced by Levent Alpöge on 20 Nov 2026.",
+    "exact_th": "ทฤษฎีบทระดับบนสุดใน Lean: riemannHypothesis : RiemannHypothesis โดยข้อความคือนิยามของ Mathlib เอง มีทฤษฎีบทเพิ่มเติมครอบคลุม Dirichlet L-functions คือสมมติฐานฉบับขยายสำหรับฟังก์ชันกลุ่มนั้น ไฟล์ Lean 175,187 ไฟล์ ราว 17.4 ล้านบรรทัด ไม่นับ Mathlib (ตัวเลขจาก README ของสำเนาสาธารณะ) Levent Alpöge ประกาศเมื่อ 20 พ.ย. 2026",
+    "occurred_at": "2026-11-20", "published_at": "2026-11-20", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://scottaaronson.blog/?p=10344", "source_type": "expert", "artifact_ref": "https://github.com/CocoSgt/riemann-hypothesis-lean", "sources": ["a1120", "rhlean", "aiw", "clayrh"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "", ""], "formal_artifact": ["yes", "17.4 million lines of Lean", "โค้ด Lean 17.4 ล้านบรรทัด"], "check_reported": ["yes", "", ""],
+      "independently_reproduced": ["yes", "Lean community, second checker, 21 Nov", "ชุมชน Lean ใช้ตัวตรวจตัวที่สอง 21 พ.ย."],
+      "statement_reviewed": ["yes", "the main statement is Mathlib's own definition", "ข้อความหลักคือนิยามของ Mathlib เอง"],
+      "expert_review": ["no", "no person had read it in full as of 26 Nov", "ณ 26 พ.ย. ยังไม่มีคนอ่านจบ"], "acceptance": ["partial", "Clay lists the problem as Active", "เคลย์ขึ้นสถานะโจทย์ว่า Active"]
+    },
+    "relationship_to_pnp": "none", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 2, "supersedes": null, "correction_reason": "Revision 1 named the stone Generalized Riemann Hypothesis without saying which family. The proof covers the Riemann Hypothesis itself and Dirichlet L-functions.",
+    "history": [
+      {"at": "2026-11-20", "en": "Levent Alpöge announces the proof and posts the Lean code.", "th": "Levent Alpöge ประกาศบทพิสูจน์และโพสต์โค้ด Lean"},
+      {"at": "2026-11-21", "en": "Scott Aaronson: verified independently by the Lean community with a second checker. The Lean FRO and the Mathlib Initiative say they are fully confident.", "th": "Scott Aaronson: ชุมชน Lean ตรวจยืนยันอย่างอิสระด้วยตัวตรวจตัวที่สอง Lean FRO และ Mathlib Initiative บอกว่ามั่นใจเต็มที่"},
+      {"at": "2026-11-26", "en": "AI Weekly: no person has yet read the proof in full.", "th": "AI Weekly: ยังไม่มีคนอ่านบทพิสูจน์จบ"},
+      {"at": "2026-11-30", "en": "This page corrected: scope of the theorem and what the line count covers. Clay's page for the problem reads Active.", "th": "หน้านี้แก้ไข: ขอบเขตของทฤษฎีบท และสิ่งที่จำนวนบรรทัดนับรวม หน้าของเคลย์สำหรับโจทย์นี้ขึ้นว่า Active"}
+    ]
+  },
+  {
+    "id": "vp-vnp", "kind": "result", "topic": "algebraic complexity", "born": "1979", "standing": "scaffolding", "direction": "lower_bound",
+    "name": {"en": "VP vs VNP", "th": "VP กับ VNP"},
+    "how": {"en": "Proof checked by machine", "th": "เครื่องตรวจบทพิสูจน์แล้ว"},
+    "headline_en": "Anthropic and OpenAI each post a proof that VP ≠ VNP", "headline_th": "Anthropic และ OpenAI ต่างโพสต์บทพิสูจน์ว่า VP ≠ VNP",
+    "summary_en": "Anthropic and OpenAI each posted a proof that two algebraic classes, modelled on P and NP, differ.",
+    "summary_th": "Anthropic และ OpenAI ต่างโพสต์บทพิสูจน์ว่า คลาสเชิงพีชคณิตสองคลาสที่จำลองแบบจาก P และ NP นั้นต่างกัน",
+    "why_en": "It is the algebra version of P vs NP, and a lower bound: evidence on the side that hard things exist. Anthropic's own notes say it does not settle P vs NP. Lance Fortnow: the matching statement for ordinary circuits does not follow from it.",
+    "why_th": "นี่คือ P กับ NP ฉบับพีชคณิต และเป็นขอบล่าง คือหลักฐานฝั่งที่ว่าของยากมีอยู่ บันทึกของ Anthropic เองบอกว่าผลนี้ไม่ได้ตัดสิน P กับ NP Lance Fortnow เขียนว่าข้อความคู่กันสำหรับวงจรธรรมดาไม่ได้ตามมาจากผลนี้",
+    "exact_en": "Anthropic: for every field, circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates for all large m, also for approximating circuits; so VP ≠ VNP. Paper by Claude; Lean 4, checked by the Lean kernel and a second kernel. The notes say AI models wrote both, no human mathematician has checked the proof, and no machine checks that the statement file says what is claimed. OpenAI: preprint VP and VNP are different, posted the same day.",
+    "exact_th": "Anthropic: สำหรับทุกฟีลด์ วงจรของพหุนาม Hamiltonian cycle และของ permanent เมื่อ characteristic ไม่ใช่ 2 ต้องใช้เกตมากกว่า m^(c (log m)^(1/3)) สำหรับ m ที่ใหญ่พอทุกค่า รวมถึงวงจรแบบประมาณ ดังนั้น VP ≠ VNP บทความเขียนโดย Claude มี Lean 4 ที่ตรวจด้วยเคอร์เนล Lean และเคอร์เนลตัวที่สอง บันทึกบอกว่าโมเดล AI เขียนทั้งสองอย่าง ยังไม่มีนักคณิตศาสตร์ที่เป็นคนตรวจบทพิสูจน์ และไม่มีเครื่องใดตรวจว่าไฟล์ข้อความพูดตรงกับที่อ้าง OpenAI: ต้นฉบับ VP and VNP are different โพสต์วันเดียวกัน",
+    "occurred_at": "2026-11-23", "published_at": "2026-11-23", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp", "source_type": "primary", "artifact_ref": "https://github.com/anthropics/formal-math/tree/main/vp-vnp", "sources": ["anth", "oai", "a1124", "f1124"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "two labs", "สองแล็บ"], "formal_artifact": ["yes", "", ""], "check_reported": ["yes", "Lean kernel and a second kernel", "เคอร์เนล Lean และเคอร์เนลตัวที่สอง"], "independently_reproduced": ["unknown", "", ""],
+      "statement_reviewed": ["no", "per Anthropic's notes", "ตามบันทึกของ Anthropic"], "expert_review": ["no", "per Anthropic's notes", "ตามบันทึกของ Anthropic"], "acceptance": ["no", "", ""]
+    },
+    "relationship_to_pnp": "algebraic_analogue", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null,
+    "history": [
+      {"at": "2026-11-23", "en": "Anthropic and OpenAI post their proofs.", "th": "Anthropic และ OpenAI โพสต์บทพิสูจน์"},
+      {"at": "2026-11-24", "en": "Scott Aaronson moves his P ≠ NP estimate from 95% to 96%. Lance Fortnow: settling P vs NP is still far out of reach.", "th": "Scott Aaronson ขยับค่าประเมิน P ≠ NP จาก 95% เป็น 96% Lance Fortnow: การตัดสิน P กับ NP ยังอยู่ไกลเกินเอื้อม"}
+    ]
+  },
+  {
+    "id": "omega", "kind": "result", "topic": "algorithms", "born": "1969", "standing": "scaffolding", "direction": "both",
+    "name": {"en": "Matrix multiplication exponent", "th": "เลขชี้กำลังการคูณเมทริกซ์"},
+    "how": {"en": "Lab reports ω = 9/4", "th": "แล็บรายงานว่า ω = 9/4"},
+    "headline_en": "OpenAI reports the matrix multiplication exponent is 9/4, for arithmetic circuits", "headline_th": "OpenAI รายงานว่าเลขชี้กำลังการคูณเมทริกซ์คือ 9/4 สำหรับวงจรเลขคณิต",
+    "summary_en": "OpenAI says the cost of multiplying two n-by-n tables of numbers grows like n to the power 2.25, for circuits that add, subtract, multiply and divide.",
+    "summary_th": "OpenAI บอกว่าต้นทุนการคูณตารางตัวเลขขนาด n คูณ n สองตาราง โตแบบ n ยกกำลัง 2.25 สำหรับวงจรที่บวก ลบ คูณ และหาร",
+    "why_en": "Matrix multiplication sits under graphics, physics and machine learning, and the exponent had been creeping down since 1969. Both ends of this result are inside P. It has no bearing on P vs NP.",
+    "why_th": "การคูณเมทริกซ์อยู่ใต้งานกราฟิก ฟิสิกส์ และการเรียนรู้ของเครื่อง เลขชี้กำลังนี้ค่อย ๆ ลดลงมาตั้งแต่ปี 1969 ผลนี้ทั้งสองด้านอยู่ภายใน P ไม่เกี่ยวกับ P กับ NP",
+    "exact_en": "Upper bound ω ≤ 9/4 in OpenAI's October release, over the complex numbers. Lower bound in the preprint of 24 Nov 2026: over any field, arithmetic circuits need at least n^2.25/2 multiplication or division gates (Bill Gasarch's summary). Gasarch and Emanuele Viola both note that nothing is proved for Boolean circuits, and a faster method outside the arithmetic model is not ruled out.",
+    "exact_th": "ขอบบน ω ≤ 9/4 อยู่ในชุดที่ OpenAI ปล่อยเดือนตุลาคม บนจำนวนเชิงซ้อน ขอบล่างอยู่ในต้นฉบับวันที่ 24 พ.ย. 2026: บนฟีลด์ใดก็ตาม วงจรเลขคณิตต้องใช้เกตคูณหรือหารอย่างน้อย n^2.25/2 เกต (สรุปโดย Bill Gasarch) Gasarch และ Emanuele Viola ต่างชี้ว่ายังไม่มีการพิสูจน์สำหรับวงจรบูลีน และยังไม่ตัดวิธีที่เร็วกว่านอกแบบจำลองเลขคณิตออกไป",
+    "occurred_at": "2026-11-24", "published_at": "2026-11-24", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://github.com/openai/math", "source_type": "primary", "artifact_ref": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026", "sources": ["oai", "g1129", "viola24", "a1125"],
+    "evidence_dimensions": {
+      "claimed": ["yes", "", ""], "formal_artifact": ["partial", "Lean for the October upper bound, per Fortnow", "มี Lean สำหรับขอบบนเดือนตุลาคม ตามที่ Fortnow เขียน"], "check_reported": ["unknown", "", ""], "independently_reproduced": ["unknown", "", ""], "statement_reviewed": ["unknown", "", ""],
+      "expert_review": ["partial", "commentary by Gasarch and Viola", "ความเห็นจาก Gasarch และ Viola"], "acceptance": ["no", "", ""]
+    },
+    "relationship_to_pnp": "inside_p", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 2, "supersedes": null, "correction_reason": "Revision 1 did not say which computing model the lower bound covers.",
+    "history": [
+      {"at": "2026-10-06", "en": "Upper bound released by OpenAI.", "th": "OpenAI ปล่อยขอบบน"},
+      {"at": "2026-11-24", "en": "Lower-bound preprint posted.", "th": "โพสต์ต้นฉบับขอบล่าง"},
+      {"at": "2026-11-29", "en": "Bill Gasarch: the lower bound is for arithmetic circuits; nothing is proved for Boolean circuits.", "th": "Bill Gasarch: ขอบล่างนี้ใช้กับวงจรเลขคณิต ยังไม่มีการพิสูจน์สำหรับวงจรบูลีน"},
+      {"at": "2026-11-30", "en": "This page corrected: the computing model is now named.", "th": "หน้านี้แก้ไข: ระบุแบบจำลองการคำนวณแล้ว"}
+    ]
+  },
+  {
+    "id": "p-vs-np", "kind": "open", "topic": "complexity", "born": "1971", "standing": "open", "direction": "neither",
+    "name": {"en": "P vs NP", "th": "P กับ NP"},
+    "how": {"en": "Open", "th": "ยังเปิดอยู่"},
+    "headline_en": "P vs NP is unsolved", "headline_th": "P กับ NP ยังไม่มีใครแก้ได้",
+    "summary_en": "Can every answer that is quick to check also be quick to find? Nobody knows.",
+    "summary_th": "คำตอบทุกอย่างที่ตรวจได้เร็ว จะหาได้เร็วด้วยหรือไม่ ยังไม่มีใครรู้",
+    "why_en": "The other stones are not steps toward this one. Some results this autumn are new fast methods, some are new proofs that things are hard, and none of them decides it.",
+    "why_th": "ป้ายหลุมอื่นไม่ใช่ขั้นบันไดมาสู่หลุมนี้ ผลงานบางชิ้นของฤดูใบไม้ร่วงนี้เป็นวิธีเร็วแบบใหม่ บางชิ้นเป็นบทพิสูจน์ใหม่ว่าบางอย่างยาก และไม่มีชิ้นใดตัดสินข้อนี้",
+    "exact_en": "Clay Mathematics Institute lists the problem as Unsolved. No lab, researcher or paper has shown P = NP or P ≠ NP. Views of people who work on it: Scott Aaronson put P ≠ NP at 96% on 28 Nov (97% before October). Ryan Williams told TechCrunch on 27 Oct that P = NP deserves a little more weight than it had. Emanuele Viola wrote on 17 Nov that the evidence points toward P = NP, and that the AI results did not prove it. Stephen Cook's description for Clay says most complexity theorists believe P ≠ NP.",
+    "exact_th": "สถาบันคณิตศาสตร์เคลย์ขึ้นสถานะโจทย์นี้ว่า Unsolved ยังไม่มีแล็บ นักวิจัย หรือบทความใดแสดงได้ว่า P = NP หรือ P ≠ NP มุมมองของคนที่ทำงานเรื่องนี้: Scott Aaronson ให้ P ≠ NP ที่ 96% เมื่อ 28 พ.ย. (97% ก่อนเดือนตุลาคม) Ryan Williams บอก TechCrunch เมื่อ 27 ต.ค. ว่า P = NP มีน้ำหนักขึ้นอีกหน่อย Emanuele Viola เขียนเมื่อ 17 พ.ย. ว่าหลักฐานชี้ไปทาง P = NP และผลงานของ AI ไม่ได้พิสูจน์ข้อนี้ คำอธิบายโจทย์ที่ Stephen Cook เขียนให้เคลย์บอกว่า นักทฤษฎีความซับซ้อนส่วนใหญ่เชื่อว่า P ≠ NP",
+    "occurred_at": "1971-05-01", "published_at": "1971-05-01", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://www.claymath.org/millennium/p-vs-np/", "source_type": "official", "artifact_ref": null, "sources": ["clay", "cook", "a1127", "a1124", "tc", "viola", "aiw"],
+    "evidence_dimensions": {},
+    "relationship_to_pnp": "is_the_problem", "practical_impact": "none",
+    "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null,
+    "history": [{"at": "2026-11-30", "en": "Clay's page read: Unsolved.", "th": "อ่านหน้าของเคลย์: Unsolved"}]
+  },
+
+  {
+    "id": "aaronson-cryptanalysis", "kind": "report", "report_type": "prediction", "topic": "cryptanalysis",
+    "headline_en": "Scott Aaronson: a major result in theoretical code-breaking is coming from the labs", "headline_th": "Scott Aaronson: แล็บกำลังจะปล่อยผลงานใหญ่ด้านการถอดรหัสเชิงทฤษฎี",
+    "summary_en": "He writes that he has specific information that the labs will soon release a major breakthrough in theoretical cryptanalysis.",
+    "summary_th": "เขาเขียนว่ามีข้อมูลเฉพาะเจาะจงว่าแล็บจะปล่อยความก้าวหน้าครั้งใหญ่ด้านการวิเคราะห์รหัสลับเชิงทฤษฎีในเร็ว ๆ นี้",
+    "found": {"en": "The same post says it breaks no cryptosystem now in use any time soon, and that other rumoured breaks are unconfirmed.", "th": "โพสต์เดียวกันบอกว่า ผลงานนี้ยังเจาะระบบรหัสลับที่ใช้งานอยู่ไม่ได้ในเร็ววันนี้ และข่าวลือเรื่องการเจาะอื่น ๆ ยังไม่ได้รับการยืนยัน"},
+    "occurred_at": "2026-11-27", "published_at": "2026-11-27", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://scottaaronson.blog/?p=10387", "source_type": "expert", "artifact_ref": null, "sources": ["a1127"],
+    "evidence_dimensions": {"claimed": ["yes", "", ""], "formal_artifact": ["no", "nothing released", "ยังไม่มีอะไรถูกปล่อย"]},
+    "relationship_to_pnp": "none", "practical_impact": "none_now", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "aaronson-bombshells", "kind": "report", "report_type": "hearsay", "topic": "cryptanalysis",
+    "headline_en": "Scott Aaronson: the labs are sitting on unpublished results in code-breaking", "headline_th": "Scott Aaronson: แล็บเก็บผลงานด้านการถอดรหัสที่ยังไม่เผยแพร่ไว้",
+    "summary_en": "He writes that he is virtually certain, from several sources, that the labs are sitting on one or more unpublished bombshells in this area.",
+    "summary_th": "เขาเขียนว่าแทบแน่ใจจากหลายแหล่งว่า แล็บเก็บผลงานใหญ่ด้านนี้ที่ยังไม่เผยแพร่ไว้อย่างน้อยหนึ่งชิ้น",
+    "found": {"en": "What they are, he is far less sure. He later asked people to stop citing him as saying a lab can factor numbers fast.", "th": "ส่วนจะเป็นผลงานอะไร เขามั่นใจน้อยกว่ามาก ต่อมาเขาขอให้เลิกอ้างว่าเขาพูดว่าแล็บแยกตัวประกอบได้เร็ว"},
+    "occurred_at": "2026-11-25", "published_at": "2026-11-25", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://scottaaronson.blog/?p=10379", "source_type": "expert", "artifact_ref": null, "sources": ["a1125", "a1124"],
+    "evidence_dimensions": {"claimed": ["yes", "", ""], "formal_artifact": ["no", "", ""]},
+    "relationship_to_pnp": "none", "practical_impact": "unknown", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "thorn-trace", "kind": "report", "report_type": "evaluation", "topic": "rumour",
+    "headline_en": "Galaxy Research traces the rumour: no paper, no announcement, no demonstration", "headline_th": "Galaxy Research ไล่ที่มาของข่าวลือ: ไม่มีบทความ ไม่มีประกาศ ไม่มีการสาธิต",
+    "summary_en": "Alex Thorn of Galaxy Research traced the claim that a lab broke cryptography or proved P = NP back through posts on X.",
+    "summary_th": "Alex Thorn จาก Galaxy Research ไล่ข้ออ้างว่าแล็บเจาะวิทยาการรหัสลับหรือพิสูจน์ P = NP ได้ ย้อนไปตามโพสต์บน X",
+    "found": {"en": "It was going round for days before Aaronson wrote anything, starting from a post of 15 Nov. No paper, lab announcement or checkable demonstration stands behind it.", "th": "ข่าวนี้วนอยู่หลายวันก่อนที่ Aaronson จะเขียนอะไร เริ่มจากโพสต์วันที่ 15 พ.ย. ไม่มีบทความ ประกาศจากแล็บ หรือการสาธิตที่ตรวจสอบได้รองรับ"},
+    "occurred_at": "2026-11-28", "published_at": "2026-11-28", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://www.tokenpost.com/news/technology/64374", "source_type": "reporting", "artifact_ref": null, "sources": ["tokenpost"],
+    "evidence_dimensions": {}, "relationship_to_pnp": "none", "practical_impact": "none", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "polymarket", "kind": "report", "report_type": "market", "topic": "rumour",
+    "headline_en": "A betting market on an AI lab announcing a solution by year end: 7%", "headline_th": "ตลาดพนันว่าแล็บ AI จะประกาศคำตอบภายในสิ้นปี: 7%",
+    "summary_en": "A Polymarket contract pays if an AI lab announces a full solution to P vs NP, either way, by 31 Dec 2026.",
+    "summary_th": "สัญญาบน Polymarket จ่ายเงินถ้าแล็บ AI ประกาศคำตอบสมบูรณ์ของ P กับ NP ไม่ว่าทางไหน ภายใน 31 ธ.ค. 2026",
+    "found": {"en": "13% on 27 Nov at 20:29 GMT, 7% on 28 Nov at 10:01 GMT (CryptoSlate). A market price is what bettors paid. It is not a mathematical probability.", "th": "13% เมื่อ 27 พ.ย. เวลา 20:29 GMT และ 7% เมื่อ 28 พ.ย. เวลา 10:01 GMT (CryptoSlate) ราคาตลาดคือสิ่งที่ผู้พนันจ่าย ไม่ใช่ความน่าจะเป็นทางคณิตศาสตร์"},
+    "occurred_at": "2026-11-28", "published_at": "2026-11-28", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://cryptonews.net/news/bitcoin/33821611/", "source_type": "reporting", "artifact_ref": null, "sources": ["cs"],
+    "evidence_dimensions": {}, "relationship_to_pnp": "none", "practical_impact": "none", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "x-45000-pages", "kind": "report", "report_type": "rumour", "topic": "rumour",
+    "headline_en": "A post on X: P = NP is proved, in 45,000 pages", "headline_th": "โพสต์บน X: พิสูจน์ P = NP ได้แล้ว ยาว 45,000 หน้า",
+    "summary_en": "A post on X on 25 Nov said a team had proved P = NP and promised an AI-assisted proof of 45,000 pages.",
+    "summary_th": "โพสต์บน X เมื่อ 25 พ.ย. บอกว่าทีมหนึ่งพิสูจน์ P = NP ได้แล้ว และสัญญาว่าจะเผยแพร่บทพิสูจน์ที่มี AI ช่วย ยาว 45,000 หน้า",
+    "found": {"en": "Two days later no proof had been posted.", "th": "ผ่านไปสองวัน ยังไม่มีบทพิสูจน์ถูกโพสต์"},
+    "occurred_at": "2026-11-25", "published_at": "2026-11-25", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://i10x.ai/news/ai-agents-p-vs-np-lean-proof-what-checked-means", "source_type": "reporting", "artifact_ref": null, "sources": ["i10x"],
+    "evidence_dimensions": {"claimed": ["yes", "", ""], "formal_artifact": ["no", "", ""]},
+    "relationship_to_pnp": "claims_to_settle", "practical_impact": "none", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "pequalnp-swarm", "kind": "report", "report_type": "project", "topic": "rumour",
+    "headline_en": "pequalnp.com: a public swarm of AI agents on the problem", "headline_th": "pequalnp.com: ฝูงเอเจนต์ AI สาธารณะที่ทำโจทย์นี้",
+    "summary_en": "A public project has AI agents writing Lean proofs toward P vs NP, with a repository opened on 22 Nov.",
+    "summary_th": "โครงการสาธารณะให้เอเจนต์ AI เขียนบทพิสูจน์ Lean มุ่งไปที่ P กับ NP เปิดที่เก็บโค้ดเมื่อ 22 พ.ย.",
+    "found": {"en": "Its own repository says nothing in it settles P vs NP. Most of its programs aim at P ≠ NP.", "th": "ที่เก็บโค้ดของโครงการเองบอกว่า ไม่มีอะไรในนั้นตัดสิน P กับ NP โปรแกรมส่วนใหญ่มุ่งพิสูจน์ P ≠ NP"},
+    "occurred_at": "2026-11-22", "published_at": "2026-11-22", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://i10x.ai/news/ai-agents-p-vs-np-lean-proof-what-checked-means", "source_type": "reporting", "artifact_ref": null, "sources": ["i10x"],
+    "evidence_dimensions": {}, "relationship_to_pnp": "none", "practical_impact": "none", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "x-secret-post", "kind": "report", "report_type": "rumour", "topic": "rumour",
+    "headline_en": "A post on X: the labs solved P vs NP in secret", "headline_th": "โพสต์บน X: แล็บแก้ P กับ NP ได้แบบลับ ๆ",
+    "summary_en": "A widely shared post on X said the labs had reached superintelligence and solved P vs NP in secret.",
+    "summary_th": "โพสต์บน X ที่ถูกแชร์กว้างขวางบอกว่า แล็บไปถึงซูเปอร์อินเทลลิเจนซ์แล้ว และแก้ P กับ NP ได้แบบลับ ๆ",
+    "found": {"en": "The post cited nothing. No lab has claimed a proof either way.", "th": "โพสต์ไม่ได้อ้างอะไรเลย ยังไม่มีแล็บใดอ้างว่าพิสูจน์ได้ ไม่ว่าทางไหน"},
+    "occurred_at": "2026-11-24", "published_at": "2026-11-24", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://finance.biggo.com/news/6ea2ef8b-5c6c-4ba2-ac0f-8a11002123a8", "source_type": "reporting", "artifact_ref": null, "sources": ["biggo", "aiw"],
+    "evidence_dimensions": {"claimed": ["yes", "", ""], "formal_artifact": ["no", "", ""]},
+    "relationship_to_pnp": "claims_to_settle", "practical_impact": "none", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "deepmind-rsa", "kind": "report", "report_type": "released", "topic": "cryptanalysis",
+    "headline_en": "Google DeepMind's agents make attacks on 1024-bit RSA cheaper", "headline_th": "เอเจนต์ของ Google DeepMind ทำให้การโจมตี RSA 1024 บิตถูกลง",
+    "summary_en": "DeepMind's AI agents, working with cryptographers at UC San Diego and Inria, lowered the cost of attacking 1024-bit RSA keys.",
+    "summary_th": "เอเจนต์ AI ของ DeepMind ทำงานร่วมกับนักวิทยาการรหัสลับที่ UC San Diego และ Inria ลดต้นทุนการโจมตีกุญแจ RSA 1024 บิต",
+    "found": {"en": "No key was factored. DeepMind says keys of 2048 bits or more are unaffected (SecurityWeek, via AI Weekly).", "th": "ยังไม่มีกุญแจใดถูกแยกตัวประกอบ DeepMind บอกว่ากุญแจ 2048 บิตขึ้นไปไม่ได้รับผล (SecurityWeek ผ่าน AI Weekly)"},
+    "occurred_at": "2026-11-26", "published_at": "2026-11-26", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://aiweekly.co/issues/ai-labs-hold-unpublished-crypto-bombshells-a-top-theorist", "source_type": "reporting", "artifact_ref": null, "sources": ["aiw"], "note": "stylecheck: allow, the article's own address",
+    "evidence_dimensions": {}, "relationship_to_pnp": "none", "practical_impact": "none_now", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  },
+  {
+    "id": "eth-ten-days", "kind": "report", "report_type": "released", "topic": "disclosure",
+    "headline_en": "The Exponential Time Hypothesis fell ten days before anyone was told", "headline_th": "Exponential Time Hypothesis ล้มสิบวันก่อนที่ใครจะได้รู้",
+    "summary_en": "Both labs say their models found the 3-SAT method on 16 Oct. Both published on 26 Oct.",
+    "summary_th": "ทั้งสองแล็บบอกว่าโมเดลค้นพบวิธีแก้ 3-SAT เมื่อ 16 ต.ค. และทั้งคู่เผยแพร่เมื่อ 26 ต.ค.",
+    "found": {"en": "The physicists reading OpenAI's Yang–Mills proof, led by David Gross, chose not to release that AI-written material for now.", "th": "นักฟิสิกส์ที่อ่านบทพิสูจน์ Yang–Mills ของ OpenAI นำโดย David Gross เลือกยังไม่เผยแพร่เนื้อหาที่ AI เขียนชิ้นนั้น"},
+    "occurred_at": "2026-10-26", "published_at": "2026-10-26", "observed_at": "2026-11-30", "reviewed_at": "2026-11-30", "updated_at": "2026-11-30",
+    "source_url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills", "source_type": "reporting", "artifact_ref": null, "sources": ["tnw"],
+    "evidence_dimensions": {}, "relationship_to_pnp": "none", "practical_impact": "none", "editorial_state": "approved", "revision": 1, "supersedes": null, "correction_reason": null, "history": []
+  }
+]

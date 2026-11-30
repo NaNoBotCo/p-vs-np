@@ -1,0 +1,7 @@
+{
+ "status": 200,
+ "headers": {
+  "ETag": "\"v1\""
+ },
+ "body": "<?xml version=\"1.0\"?><feed xmlns=\"http://www.w3.org/2005/Atom\"><title>arXiv</title><entry><id>http://arxiv.org/abs/2611.00001v1</id><title>Old result on matrices</title><summary>Linear algebra.</summary><published>2026-11-29T10:00:00Z</published><updated>2026-11-29T10:00:00Z</updated><link href=\"http://arxiv.org/abs/2611.00001v1\" rel=\"alternate\"/></entry><entry><id>http://arxiv.org/abs/2611.00002v1</id><title>A note on NP-complete games</title><summary>Hardness.</summary><published>2026-11-29T10:00:00Z</published><updated>2026-11-29T10:00:00Z</updated><link href=\"http://arxiv.org/abs/2611.00002v1\" rel=\"alternate\"/></entry></feed>"
+}

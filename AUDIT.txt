@@ -1,0 +1,40 @@
+P VS NP: A GHOST STORY — AUDIT AND CHANGE LEDGER
+Branch handoff, 30 November 2026. Built from ChatGPT's handoff notes of the same day. The live site is unchanged until this branch is merged.
+
+SOURCES RE-READ ON 30 NOV (01:30 to 01:50 UTC)
+Clay's pages for P vs NP (Unsolved) and the Riemann Hypothesis (Active). Anthropic's formal-math repository and its notes. OpenAI's math repository folder list, its Navier–Stokes page of 8 Sep and its page of 6 Oct. The public mirror of the Riemann Lean proof (README). Scott Aaronson's posts of 26 Oct, 8, 10, 20, 24, 25 and 27 Nov. The Computational Complexity blog posts of 7, 18, 28 Oct and 1, 24, 29 Nov. Emanuele Viola's posts of 17 and 24 Nov. The ETH discussion blog. arXiv 2611.00517. Stephen Cook's problem description, pages 1 to 7. No post dated 28 to 30 Nov reports a flaw, correction or withdrawal in any result on the page.
+
+CORRECTIONS TO WHAT THE LIVE SITE SAYS
+1. Riemann. Live: "Generalized Riemann Hypothesis". The Lean theorem is the Riemann Hypothesis itself (Mathlib's definition) plus Dirichlet L-functions. 17.4 million lines in 175,187 files, not counting Mathlib. Clay lists the problem as Active.
+2. Navier–Stokes. Live: "announced a solution". The claim is a finite-time blow-up with a smooth external force, with a paper and a Lean repository.
+3. The 6 October release. Live gave "722 manuscripts, 372 problems" as OpenAI's numbers. They are Lance Fortnow's count; OpenAI's page gives none. The stone now names the Unique Games Conjecture.
+4. Matrix multiplication. Live did not say the lower bound is for arithmetic circuits only.
+Each correction is in the event's history, in docs/changelog.txt, and in the feed.
+
+STILL FROM NEWS REPORTS, NOT FROM A PRIMARY SOURCE
+The two posts on X and the pequalnp project (i10X, BigGo). The Polymarket prices (CryptoSlate). The DeepMind RSA item (SecurityWeek via AI Weekly). The Yang–Mills material being withheld (The Next Web). "No person has read the Riemann proof in full" (AI Weekly, 26 Nov). Alex Thorn's trace of the rumour (TokenPost). Each is labelled by type on the page.
+
+CHATGPT'S NOTES, SECTION BY SECTION
+2 First ten seconds. Done: its opening lines; the status strip; the slash labelled a conjecture; a five-room puzzle on the first screen at 360 by 640; the four number tiles are gone; the slash no longer flickers; a SIMULATION bar with one-tap reset; no sound.
+3A House. Done: starter puzzle; wall-by-wall check with a count of looks; a generated annex of 40 to 800 rooms from a seed, with few, near-the-edge and many corridors; exhaustive search, backtracking with forward checking, and an oracle labelled fiction that only shows stored or already-found answers; a worker with cancel, slices and caps; rooms, corridors, placements, undone placements, elapsed time and solver named. Not done: a drawing of the search tree.
+3B Graveyard. Done: three layers per stone; carved against chalked stones; evidence as seven separate lines, never a score; relation to P vs NP in words; corrections with history; a latest list. Not done: inscriptions that appear on their own when the data changes.
+3C Five doors. Done: three ordinary situations in each world; a side-by-side table; the line that P ≠ NP is true behind four doors and locks work behind two.
+3D Locks. Done: three cases (today, method too slow, method fast), two marked illustration; the slash alone opens nothing; one-time pad; a toy vault searched for real; the list of what else a fast method finds, cut to Cook's own wording. Not done: one drawn scene; it is a grid of six.
+3E Unread library. Done: a 34.8 m corridor with a reader; seconds per line, readers, hours a year; four separate questions; the green-check toy, whose small checker runs: it accepts a proof of the wrong statement, then rejects the right one. The line count was reconfirmed. Not done: text of the proof on the shelves.
+3F The watch. Done: each entry typed (rumour, hearsay, prediction, released work, outside check, betting market, project); both halves of Aaronson's 27 Nov post; feed links.
+4 Infrastructure. Done: facts moved to data/; page, event pages, status.json, events.json, feed.xml, changelog.txt, llms.txt and sitemap built from them; the page re-reads status.json every minute; a watcher with 19 tests that polled all ten watched sources twice from this Mac. NOT RUNNING: the scheduled job starts only after a merge, and the page says "Automatic polling is off". Not done: Cloudflare, web push, email.
+5 Sharing. Done: links that restore an annex, the library settings, a lock case, the simulation and the language; a page and a picture for each of 18 events in both languages; status pictures wide and tall; a share sheet with share, copy and save-picture, the status and any SIMULATION label drawn into the picture. Not done: previews tried on LINE, Facebook, Discord, X and WhatsApp (they need the live address).
+6 Code debt. Done, each item: the 0/0 counters; the search with no end on an unsolvable house; the blocking loop under reduced motion; the oracle that searched while saying it did not; the 2n walls and n³ lines; focus lost on redraw; sources beside claims; card fonts; lastmod from the data; the background loop now stops when the scene is off screen.
+7 Gemba. Not done: real Android and iOS; five people explaining it back; a complexity theorist reading the copy.
+
+TESTED HERE
+Unit tests: 24 Python, plus the solver checks in node (backtracking agrees with exhaustive search on 120 small graphs; unsolvable cases end; the cap stops). build.py --check. In the built-in browser at 360 by 640, 390 by 844 and 1280 by 800: first screen, both houses, annex up to 800 rooms, doors, lock cases, vault, library, green check, share sheet, Thai, restored links, an event page. No failed requests, no console errors from the page.
+
+NOT TESTED
+A real phone. A screen reader. The scheduled job on GitHub. Link previews on any platform. The Thai has not been read by anyone but its writer.
+
+YOURS TO DECIDE
+1. Merge to the live site, or change things first.
+2. Turn the watcher on (it runs every 15 minutes on GitHub once merged, free on a public repository, and opens one issue called Watch inbox).
+3. Whether a complexity theorist reads it before it is promoted.
+4. A zip of this branch for ChatGPT.
