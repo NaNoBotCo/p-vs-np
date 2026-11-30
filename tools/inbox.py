@@ -119,6 +119,7 @@ def main(argv=None):
     ap.add_argument("--remote", default="origin")
     ap.add_argument("--log", default=str(DEFAULT_LOG))
     a = ap.parse_args(argv)
+    a.ids = [i for x in a.ids for i in x.replace(",", " ").split()]   # ids may arrive as one quoted string
     log = pathlib.Path(a.log)
     if a.cmd == "facts":
         print(json.dumps(facts(a.repo, a.remote, log), ensure_ascii=False, indent=1))
@@ -131,7 +132,10 @@ def main(argv=None):
         return 0
     done = close(a.repo, a.remote, a.ids, a.why, log)
     print("closed %d: %s" % (len(done), " ".join(done)))
-    return 0
+    missing = [i for i in a.ids if i not in done]
+    if missing:
+        print("not in the inbox: " + " ".join(missing), file=sys.stderr)
+    return 0 if done or not a.ids else 1
 
 
 if __name__ == "__main__":
