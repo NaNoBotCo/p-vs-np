@@ -1,6 +1,6 @@
 SOURCE WATCHER
 
-The job in .github/workflows/watch.yml runs tools/collect.py. Its schedule is off: it runs only when started by hand from the Actions tab. With the two schedule lines put back (the file says where), it runs every 15 minutes; GitHub may start scheduled jobs late.
+The job in .github/workflows/watch.yml runs tools/collect.py every 15 minutes, and can also be started by hand from the Actions tab. GitHub may start scheduled jobs late. Taking the two schedule lines out of that file stops the polling.
 It reads the sources in data/sources.json that have a "watch" entry: a page that must still show an expected word, an RSS or Atom feed, a GitHub repository's commits, and the arXiv cs.CC listing filtered by keywords.
 The first successful poll of a source records what is there and files nothing. Later polls file a candidate for a new item, a changed title or update time, wording about a withdrawal, retraction, erratum or correction, or a page that no longer shows its expected word.
 An item whose address is already in data/events.json or data/sources.json is skipped.
