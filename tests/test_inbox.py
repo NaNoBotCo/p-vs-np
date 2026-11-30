@@ -61,6 +61,12 @@ class InboxTest(unittest.TestCase):
         after, _ = inbox.read_branch(self.repo, "origin")
         self.assertEqual(before, after)
 
+    def test_ids_given_as_one_string_are_split(self):
+        rc = inbox.main(["close", "c1 c3", "--why", "x", "--repo", str(self.repo), "--log", str(self.log)])
+        self.assertEqual(rc, 0)
+        _, d = inbox.read_branch(self.repo, "origin")
+        self.assertEqual([c["id"] for c in d["inbox.json"]], ["c2"])
+
     def test_a_logged_decision_shows_in_facts(self):
         inbox.write_log(self.log, [("2026-11-30", "c1", "proposed", "", "", "", "")])
         f = inbox.facts(self.repo, "origin", self.log)
