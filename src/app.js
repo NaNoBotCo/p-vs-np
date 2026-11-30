@@ -517,6 +517,7 @@ function stamp(iso) {
 var live = { status: null, watch: null };
 function drawLive() {
   var s = live.status;
+  if (typeof silenceDraw === "function" && $("#silence-time")) silenceDraw();
   if (s && (s.revision !== D.status.revision || s.sources_checked_at !== D.status.sources_checked_at)) {
     $("#strip").innerHTML = "<b>P vs NP: " + esc(s.official_label[lang] || s.official_label.en) + '</b> <span class="when">' + L("sources checked ", "ตรวจที่มา ") + stamp(s.sources_checked_at) + ' · <a class="fresh" href="">' + L("this page has a newer revision: reload", "หน้านี้มีฉบับใหม่กว่า: โหลดใหม่") + "</a></span>";
   }
@@ -695,8 +696,45 @@ if ("IntersectionObserver" in window) {
 }
 size(); addEventListener("resize", function () { size(); scene(performance.now()); });
 renders.push(function () { scene(performance.now()); });
-if (!still) requestAnimationFrame(loop);
+/* Dread pass: static backdrop; no decorative animation loop. */
 $$("[data-flash]").forEach(function (w) { w.addEventListener("click", function () { if (!still) flash = 1; }); });
+
+/* ---------- The witness: real bounded computations, historical replay, and honest silence ---------- */
+var DC = window.DreadCore, ds = {phase:0,code:null,salt:0,target:null,found:null,ms:0}, dw = {human:false,first:null,second:null}, proofLines = null;
+function randomCode(){var a=new Uint32Array(1);if(window.crypto&&crypto.getRandomValues){do{crypto.getRandomValues(a);}while(a[0]>=4294960000);return a[0]%10000;}return Math.floor(Math.random()*10000);}
+function four(n){return String(n).padStart(4,'0');}
+function sealDraw(){
+  $('#seal-number').textContent=ds.phase===0?'— — — —':ds.phase===1?four(ds.code):ds.phase===2?'• • • •':four(ds.found.code);
+  $('#seal-number').dataset.phase=ds.phase;
+  $('#seal-close').hidden=ds.phase!==1;$('#seal-search').hidden=ds.phase!==2;
+  $('#seal-new').hidden=ds.phase===1||ds.phase===2;
+  $('#seal-result').textContent=ds.phase===0?L('Draw a number. Remember it.','สุ่มตัวเลข แล้วจำไว้'):ds.phase===1?L('For a moment, this number belongs to you.','ชั่วขณะหนึ่ง ตัวเลขนี้เป็นของคุณ'):ds.phase===2?L('The number has been discarded. Only its toy verifier remains: '+four(ds.target)+'.','ลบตัวเลขแล้ว เหลือเพียงค่าตัวตรวจจำลอง: '+four(ds.target)):L('Found. '+num(ds.found.attempts)+' candidates tested in '+ds.ms.toFixed(2)+' ms. No guess from you was needed.','พบแล้ว ทดสอบ '+num(ds.found.attempts)+' ค่าใน '+ds.ms.toFixed(2)+' มิลลิวินาที ไม่ต้องให้คุณเดา');
+}
+$('#seal-new').addEventListener('click',function(){ds={phase:1,code:randomCode(),salt:randomCode(),target:null,found:null,ms:0};sealDraw();$('#seal-close').focus();});
+$('#seal-close').addEventListener('click',function(){ds.target=DC.seal(ds.code,ds.salt);ds.code=null;ds.phase=2;sealDraw();$('#seal-search').focus();});
+$('#seal-search').addEventListener('click',function(){var t=performance.now();ds.found=DC.search(ds.target,ds.salt);ds.ms=performance.now()-t;ds.phase=3;sealDraw();$('#seal-new').focus();});
+function witnessDraw(){
+  var c=$('#witness-grid').getContext('2d'), i,x,y; c.fillStyle='#080a0c';c.fillRect(0,0,600,240);
+  for(i=0;i<1000;i++){x=(i%50)*12;y=Math.floor(i/50)*12;c.fillStyle=dw.second&&dw.second.ok?'#a2b8ac':dw.first&&dw.first.ok?'#527a68':'#232b2e';c.fillRect(x+1,y+1,10,10);}
+  if(dw.human){c.fillStyle='#ffdc91';c.fillRect(19*12+2,2,2,4);}
+  $('#witness-line').textContent='1,999,000 + 2,000 = 2,001,000';
+  $('#witness-human').disabled=dw.human;$('#witness-machine').disabled=!!dw.first;$('#witness-second').disabled=!dw.first||!!dw.second;
+  $('#witness-result').textContent=dw.second?L('Two different checks: '+(dw.first.ok&&dw.second.ok?'accepted':'rejected')+'. Your own check: '+(dw.human?'one line.':'none. Time to read is still yours.'),'วิธีตรวจสองแบบ: '+(dw.first.ok&&dw.second.ok?'ผ่าน':'ไม่ผ่าน')+' คุณตรวจเอง '+(dw.human?'หนึ่งบรรทัด':'ยังไม่มี เวลาที่จะอ่านยังเป็นของคุณ')):dw.first?L(num(dw.first.checked)+' lines checked in '+dw.first.ms.toFixed(2)+' ms. No human reading required for this test.','ตรวจ '+num(dw.first.checked)+' บรรทัดใน '+dw.first.ms.toFixed(2)+' มิลลิวินาที การทดสอบนี้ไม่ต้องให้มนุษย์อ่าน'):dw.human?L('You report checking 1 of 100,000 lines.','คุณระบุว่าตรวจแล้ว 1 จาก 100,000 บรรทัด'):L('Can you check the arithmetic above?','คุณตรวจเลขข้างบนได้ไหม');
+  $('#witness-grid').setAttribute('aria-label',L('Toy arithmetic: '+(dw.human?1:0)+' lines self-reported checked; '+(dw.first?dw.first.checked:0)+' recurrence checks; '+(dw.second?dw.second.checked:0)+' formula checks.','ตัวอย่างเลขคณิต: ตรวจเอง '+(dw.human?1:0)+' บรรทัด ตรวจสูตรเวียนเกิด '+(dw.first?dw.first.checked:0)+' ตรวจสูตรปิด '+(dw.second?dw.second.checked:0)));
+}
+$('#witness-human').addEventListener('click',function(){dw.human=true;witnessDraw();});
+function witnessRun(mode){if(!proofLines)proofLines=DC.generate(100000);var t=performance.now(),r=DC.check(proofLines,mode);r.ms=performance.now()-t;return r;}
+$('#witness-machine').addEventListener('click',function(){dw.first=witnessRun('recurrence');witnessDraw();});
+$('#witness-second').addEventListener('click',function(){dw.second=witnessRun('formula');witnessDraw();});
+$('#witness-reset').addEventListener('click',function(){dw={human:false,first:null,second:null};proofLines=null;witnessDraw();});
+var lagEvent=D.events.find(function(e){return e.id==='eth';}),lagDays=DC.dayGap(lagEvent.occurred,lagEvent.at);
+function lagDraw(){var n=+$('#lag-day').value,date=new Date(Date.parse(lagEvent.occurred)+n*86400000).toISOString().slice(0,10);$('#lag-clock').textContent=stamp(date);$('#lag-fill').style.width=(lagDays?100*n/lagDays:100)+'%';$('#lag-copy').textContent=n<lagDays?L('The labs later dated their discovery to '+stamp(lagEvent.occurred)+'. Their result was not yet published in this record. Day '+n+' of '+lagDays+'.','ต่อมาแล็บระบุวันค้นพบเป็น '+stamp(lagEvent.occurred)+' ตามบันทึกนี้ยังไม่เผยแพร่ผล วันที่ '+n+' จาก '+lagDays):L('Published. '+lagDays+' days after the reported discovery. P vs NP is still open in this record.','เผยแพร่แล้ว '+lagDays+' วันหลังวันที่รายงานว่าค้นพบ ตามบันทึกนี้ P กับ NP ยังเปิดอยู่');}
+$('#lag-day').max=lagDays;$('#lag-day').addEventListener('input',lagDraw);
+function silenceDraw(){var s=live.status||D.status, date=Date.parse(s.sources_checked_at), elapsed=Date.now()-date,txt;if(!Number.isFinite(date)||elapsed<0){txt='—';}else{var mins=Math.floor(elapsed/60000),days=Math.floor(mins/1440),h=Math.floor(mins/60)%24,m=mins%60;txt=(days?days+L('d ',' วัน '):'')+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');}$('#silence-time').textContent=txt;var w=live.watch,late=w&&(w.stale||Date.now()-Date.parse(w.polled_at)>10800000);$('#silence-state').textContent=L('Editorial check: ','ตรวจโดยบรรณาธิการ: ')+stamp(s.sources_checked_at)+'. '+(location.protocol==='file:'?L('Offline snapshot.','สำเนาออฟไลน์'):w&&w.polled_at?L('Watcher: ','ตัวตรวจอัตโนมัติ: ')+stamp(w.polled_at)+(late?L(' (delayed).',' (ล่าช้า)'):'.'):L('Watcher status not yet confirmed on this device.','ยังไม่ยืนยันสถานะตัวตรวจบนเครื่องนี้'));}
+function knocksDraw(){var rows=D.events.filter(function(e){return e.kind==='result';}).sort(function(a,b){return a.at.localeCompare(b.at);});var el=$('#knock-list');el.textContent='';rows.forEach(function(e,i){var row=document.createElement('div'),a=document.createElement('a'),gap=document.createElement('span');row.className='knock-row';a.href=(lang==='th'?'th/':'')+'e/'+e.id+'/';a.textContent=stamp(e.at)+' · '+e[lang];gap.textContent=i?DC.dayGap(rows[i-1].at,e.at)+L(' days later',' วันต่อมา'):L('First entry','รายการแรก');row.append(gap,a);el.append(row);});}
+$('#dread-share').addEventListener('click',function(){openShare({hash:'interval',title:['What has been found is not the same as what has been published.','สิ่งที่ค้นพบแล้วไม่เหมือนกับสิ่งที่เผยแพร่แล้ว'],lines:[[lagDays+' days between reported discovery and publication in the ETH record.','ช่วง '+lagDays+' วัน ระหว่างการค้นพบที่รายงานกับการเผยแพร่ผล ETH'],['P vs NP remains unsolved in this record.','ตามบันทึกนี้ P กับ NP ยังไม่มีใครแก้ได้']]});});
+renders.push(function(){sealDraw();witnessDraw();lagDraw();silenceDraw();knocksDraw();$$ ("[data-dread-event]").forEach(function(a){a.href=(lang==="th"?"th/":"")+"e/"+a.dataset.dreadEvent+"/";});});
+setInterval(function(){if(!document.hidden)silenceDraw();},15000);
 
 /* ---------- start: language, then whatever the link asked for ---------- */
 genAnnex(); annexSegs(); drawAnnex(); drawLib();

@@ -16,6 +16,6 @@ jobs:
       - name: Unit tests
         run: python3 -m unittest discover -s tests -v
       - name: Solver checks
-        run: node tests/solvers.test.js
+        run: node tests/solvers.test.js && node tests/dread.test.js
       - name: Build check
         run: python3 tools/build.py --check

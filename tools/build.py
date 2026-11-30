@@ -246,7 +246,7 @@ class Site:
         return "\n".join(f'<li id="s-{s["id"]}"><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a> <span class="note">{bi(*kind[s["type"]])}</span></li>' for s in self.d["sources"])
 
     def js_data(self):
-        slim = [{"id": e["id"], "kind": e["kind"], "en": e["headline_en"], "th": e["headline_th"], "at": e["published_at"]} for e in self.events]
+        slim = [{"id": e["id"], "kind": e["kind"], "en": e["headline_en"], "th": e["headline_th"], "at": e["published_at"], "occurred": e["occurred_at"]} for e in self.events]
         blob = {"status": self.st, "events": slim, "scenes": self.d["scenes"], "url": URL, "watch": WATCH_RAW}
         return json.dumps(blob, ensure_ascii=False).replace("</", "<\\/")
 
@@ -254,7 +254,7 @@ class Site:
         src = ROOT / "src"
         t = (src / "page.html").read_text()
         parts = {
-            "css": (src / "app.css").read_text(), "js": (src / "app.js").read_text(), "worker": (src / "worker.js").read_text(),
+            "css": (src / "app.css").read_text(), "js": (src / "app.js").read_text(), "worker": (src / "worker.js").read_text(), "dreadcore": (src / "dread-core.js").read_text(),
             "strip": self.strip(), "monitor": self.monitor(), "latest": self.latest(), "yard": self.yard(), "accounts": self.accounts(), "watch": self.watch(),
             "worlds": self.worlds(), "words": self.words(), "sources": self.sources(), "data": self.js_data(),
             "url": URL, "repo": REPO, "rev": str(self.st["revision"]),
