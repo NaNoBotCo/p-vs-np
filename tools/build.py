@@ -143,8 +143,8 @@ class Site:
     def monitor(self):
         en, th = stamp(self.st["sources_checked_at"], "en"), stamp(self.st["sources_checked_at"], "th")
         if self.st.get("monitoring") == "on":
-            return bi(f"A job polls the sources about every 15 minutes; its latest poll shows here once it loads. Read by hand: {en}.",
-                      f"มีงานอัตโนมัติตรวจที่มาราวทุก 15 นาที ผลการตรวจล่าสุดจะแสดงตรงนี้เมื่อโหลดเสร็จ อ่านด้วยมือล่าสุด: {th}")
+            return bi(f"A job polls the sources on a schedule; its latest poll shows here once it loads. Read by hand: {en}.",
+                      f"มีงานอัตโนมัติตรวจที่มาตามกำหนดเวลา ผลการตรวจล่าสุดจะแสดงตรงนี้เมื่อโหลดเสร็จ อ่านด้วยมือล่าสุด: {th}")
         return bi(f"Automatic polling is off. Sources were last checked by hand: {en}.", f"ยังไม่ได้เปิดการตรวจอัตโนมัติ ตรวจที่มาด้วยมือล่าสุด: {th}")
 
     def latest(self):

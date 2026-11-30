@@ -1,4 +1,4 @@
-# Polls the watched sources every 15 minutes and files candidates for a person to read.
+# Polls the watched sources four times an hour and files candidates for a person to read.
 # Results go to the branch "watch" (watch/watch.json, inbox.json, state.json) and into one
 # open issue titled "Watch inbox". It does not touch data/, docs/ or the default branch.
 # GitHub may start scheduled jobs late, so a run can arrive well after its time.
@@ -7,7 +7,7 @@ name: watch
 # To stop the polling, take the two schedule lines out; the job then runs only when started by hand.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"   # off the top of the hour, where GitHub says load is highest
   workflow_dispatch:
 
 permissions:
