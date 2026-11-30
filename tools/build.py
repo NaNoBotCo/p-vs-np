@@ -410,9 +410,24 @@ a:focus-visible{{outline:3px solid #ffd24a;outline-offset:3px}}
         return sorted(files)
 
 
+def preview(site, out):
+    """A copy for a private preview frame: the page without its document wrapper, event links spelled out to index.html."""
+    page = site.page()
+    css = page[page.index("<style>"):page.index("</style>") + 8]
+    fonts = "".join(re.findall(r'<link rel="(?:preconnect|stylesheet)"[^>]*>', page))
+    body = page[page.index("<body>") + 6:page.index("</body>")]
+    body = re.sub(r'href="((?:th/)?e/[\w-]+/)"', r'href="\1index.html"', body)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "p-vs-np-preview.html").write_text('<title>P vs NP Ghost Story</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n' + fonts + "\n" + css + "\n" + body)
+    names = site.write(out)
+    (out / "index.html").unlink()
+    return [n for n in names if n != "index.html"]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--preview", metavar="DIR", help="write a preview copy (page without its wrapper, plus the data files) to DIR")
     a = ap.parse_args(argv)
     data = load()
     errs = validate(data)
@@ -420,6 +435,9 @@ def main(argv=None):
         print("\n".join(errs), file=sys.stderr)
         return 1
     site = Site(data)
+    if a.preview:
+        print("\n".join(preview(site, pathlib.Path(a.preview))))
+        return 0
     if not a.check:
         names = site.write(ROOT / "docs")
         print(f"built {len(names)} files, lastmod {site.lastmod}")

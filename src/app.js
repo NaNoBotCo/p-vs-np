@@ -6,6 +6,7 @@ function $(s, c) { return (c || document).querySelector(s); }
 function $$(s, c) { return [].slice.call((c || document).querySelectorAll(s)); }
 var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 var lang = "en", sim = "off", regime = "base";
+root.dataset.sim = sim;
 function L(en, th) { return lang === "th" ? th : en; }
 function bi(en, th) { return '<span class="en">' + en + '</span><span class="th" lang="th">' + th + "</span>"; }
 function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
@@ -48,7 +49,7 @@ function setSim(on, keepRegime) {
   if (was !== sim) starterSim(on);
   rerender();
 }
-function placeBars() { $("#simbar").style.top = $("#bar").offsetHeight + "px"; }
+function placeBars() { $("#simbar").style.top = "calc(env(safe-area-inset-top, 0px) + " + $("#bar").offsetHeight + "px)"; }
 $$("[data-lang-set]").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.langSet); }); });
 $$("[data-sim-set]").forEach(function (b) { b.addEventListener("click", function () { setSim(false); $("#slash").focus(); }); });
 $("#slash").addEventListener("click", function () { setSim(sim !== "on"); });
@@ -594,7 +595,7 @@ function openShare(o) {
   $("#sharetext").textContent = o.title[lang === "th" ? 1 : 0];
   $("#sharelink").value = SH.url; $("#sh-say").textContent = "";
   $("#sh-share").hidden = !navigator.share;
-  var paint = function () { drawCard($("#sharecv"), false); };
+  var paint = function () { showPic(false); };
   paint(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(paint);
   var d = $("#sharebox"); if (d.showModal) d.showModal(); else d.setAttribute("open", "");
 }
@@ -608,14 +609,25 @@ $("#sh-copy").addEventListener("click", function () {
   function old() { inp.focus(); inp.select(); try { document.execCommand("copy"); said("Link copied.", "คัดลอกลิงก์แล้ว"); } catch (e) { said("Copying was refused. The link is selected: copy it by hand.", "คัดลอกไม่ได้ ลิงก์ถูกเลือกไว้แล้ว คัดลอกเองได้"); } }
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(SH.url).then(function () { said("Link copied.", "คัดลอกลิงก์แล้ว"); }, old); else old();
 });
-function savePic(tall) {
+/* The picture is shown as an image, so a long press saves it where a download is refused. */
+var picUrl = null;
+function showPic(tall, then) {
   var cv = document.createElement("canvas"); drawCard(cv, tall);
   cv.toBlob(function (b) {
     if (!b) { said("The picture could not be made here.", "สร้างรูปตรงนี้ไม่ได้"); return; }
-    var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "p-vs-np-" + (tall ? "tall" : "wide") + ".png";
-    document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-    said("Picture saved.", "บันทึกรูปแล้ว");
+    if (picUrl) URL.revokeObjectURL(picUrl);
+    picUrl = URL.createObjectURL(b);
+    var im = $("#sharepic"); im.src = picUrl; im.className = tall ? "tall" : "";
+    im.alt = SH.title[lang === "th" ? 1 : 0] + ". " + L("P vs NP: unsolved.", "P กับ NP: ยังไม่มีใครแก้ได้");
+    if (then) then();
   }, "image/png");
+}
+function savePic(tall) {
+  showPic(tall, function () {
+    var a = document.createElement("a"); a.href = picUrl; a.download = "p-vs-np-" + (tall ? "tall" : "wide") + ".png";
+    document.body.appendChild(a); a.click(); a.remove();
+    said("Picture ready. If nothing downloaded, long-press the picture to save it.", "รูปพร้อมแล้ว ถ้าไม่มีการดาวน์โหลด ให้กดค้างที่รูปเพื่อบันทึก");
+  });
 }
 $("#sh-wide").addEventListener("click", function () { savePic(false); });
 $("#sh-tall").addEventListener("click", function () { savePic(true); });
