@@ -1,0 +1,80 @@
+{
+  "polled_at": "2026-12-05T20:43:39Z",
+  "last_all_ok_at": "2026-12-05T20:43:39Z",
+  "stale": false,
+  "stale_after_hours": 6,
+  "candidates_open": 11,
+  "new_this_run": [],
+  "sources": {
+    "clay": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "clayrh": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "anth": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "oai": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "rhlean": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "ethblog": {
+      "ok": true,
+      "http": 304,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "arxiv": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "f1007": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "a1108": {
+      "ok": true,
+      "http": 304,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    },
+    "viola": {
+      "ok": true,
+      "http": 200,
+      "checked_at": "2026-12-05T20:43:39Z",
+      "last_success_at": "2026-12-05T20:43:39Z",
+      "error": null
+    }
+  }
+}
