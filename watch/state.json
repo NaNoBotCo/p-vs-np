@@ -1,0 +1,1019 @@
+{
+  "sources": {
+    "clay": {
+      "baselined": true,
+      "etag": null,
+      "last_modified": null,
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "clayrh": {
+      "baselined": true,
+      "etag": null,
+      "last_modified": null,
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "anth": {
+      "seen": {
+        "db8472ee0fe3ebea21765160a6e3a04f5eaba4c5": {
+          "title": "Merge pull request #54 from juliwind/readme-vp-vnp",
+          "updated": null
+        },
+        "d817c088ead81eb68dc1632eee84f7b176185ecd": {
+          "title": "README: drop review note from vp-vnp row",
+          "updated": null
+        },
+        "6b92873c997b87a3ed423000d77f03f4bfa5b062": {
+          "title": "README: add vp-vnp to project table",
+          "updated": null
+        },
+        "11b6c7e3c927df2658f513b6b68ea7f8929c62c5": {
+          "title": "Merge pull request #51 from anthropics/vp-vnp",
+          "updated": null
+        },
+        "918c8e2778aee18b0283dc5a33ed39ab3cd63a96": {
+          "title": "vp-vnp: VP != VNP, paper and Lean proof",
+          "updated": null
+        },
+        "16a5ce41304fcdaea4e0be7c132e1c361dc26da5": {
+          "title": "Add eth: paper and Lean 4 formalization of \"A 2^o(n) Time Algorithm for 3-SAT\" (#31)",
+          "updated": null
+        },
+        "e1a4e6508154ea59f030480661590a9fe3018011": {
+          "title": "Add 3sum-apsp: formalization of \"Truly Subquadratic 3SUM and Truly Subcubic APSP via Triangles in Sparse Lopsided Graphs\" (#28)",
+          "updated": null
+        },
+        "fbdc36bbf17d20af3fd0447c6d1a8a02773c9844": {
+          "title": "Bump leanprover/lean-action from 1.5.0 to 1.6.0 (#21)",
+          "updated": null
+        },
+        "2bafb8c88f177284a2123b5fefa2ff84e2365eb6": {
+          "title": "Merge pull request #24 from anthropics/zeta23-authorship",
+          "updated": null
+        },
+        "3d3e9f83ac5b0146cf8d8a6ffb633f41e02a4280": {
+          "title": "Merge pull request #20 from anthropics/zeta23-palomar-layout",
+          "updated": null
+        },
+        "ef1c370f2434deb22c1a8ed2dae8dda52e626757": {
+          "title": "Merge pull request #19 from anthropics/ci-per-project",
+          "updated": null
+        },
+        "8b675b8a4ed8afe021a214bac7ee22a87f2cb8c5": {
+          "title": "Drop the template-only workflow routing test",
+          "updated": null
+        },
+        "6d7d6ddab16c26cfce8a80fc75ced6bdc6381615": {
+          "title": "Lay out zeta23 as a Palomar template project",
+          "updated": null
+        },
+        "f8bbf02a5c7999751e566f55caf664ce833f1b6e": {
+          "title": "CI: cache per-project .lake/build on PR runs (clean build on main)",
+          "updated": null
+        },
+        "5a203422168aed5d2852e4bb7772231cfae67e27": {
+          "title": "CI: verify only changed project folders; CI/doc-only changes run nothing (full run via workflow_dispatch)",
+          "updated": null
+        },
+        "464f86ac0b3ed39270a04a6005c602b81fdd2a23": {
+          "title": "Root .gitignore: ignore Lake build artefacts repo-wide",
+          "updated": null
+        },
+        "8999337b90e90ca780227ac259bd39b74fe37414": {
+          "title": "Merge pull request #18 from anthropics/move-zeta23-subfolder",
+          "updated": null
+        },
+        "34e6e7ea7be625392d145902943f778d8bf54dc7": {
+          "title": "Add per-project Lean CI (build + comparator check, changed projects only)",
+          "updated": null
+        },
+        "1010de02f7813aa936b43bf1c62c069480b7262d": {
+          "title": "Move Zeta23 into zeta23/ subdirectory (multi-project layout)",
+          "updated": null
+        },
+        "cec57f919ccf34e5fa5372b4ba332f7c848bbb6e": {
+          "title": "Merge pull request #12 from anthropics/rfurman-patch-1",
+          "updated": null
+        },
+        "487d55985d80f85f6b749248c513ec43eae38336": {
+          "title": "Merge pull request #66 from anthropics/lattice-papers",
+          "updated": null
+        },
+        "44431b0b294e191241f480adc840c811fda1f44e": {
+          "title": "Add lattices: four papers and their Lean formalization",
+          "updated": null
+        },
+        "6bb031d7ecd6f25331359cd20e5d4333f389da9b": {
+          "title": "Merge pull request #72 from anthropics/isp-hilbert-spaces",
+          "updated": null
+        },
+        "9d13dac5bac6f5906b044da4b0d7fb114271117b": {
+          "title": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof)",
+          "updated": null
+        }
+      },
+      "baselined": true,
+      "etag": "\"77e5f58327a3477f82a6c804a4aed5120707c0c203abe0e3897ed266571c3c5e\"",
+      "last_modified": "Wed, 02 Dec 2026 18:16:55 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "oai": {
+      "seen": {
+        "3344da59991ed94f9ba711217b29c1d760badfa6": {
+          "title": "Merge pull request #6 from openai/codex/update-11-24",
+          "updated": null
+        },
+        "92b516ef8e2abf66c3db7aa31438d3010bc7956f": {
+          "title": "Add November 24 mathematics manuscripts and Lean formalizations",
+          "updated": null
+        },
+        "f5702854040e97fa7675c21ba37a9608f5f92dd3": {
+          "title": "Merge pull request #5 from openai/codex/update-11-23",
+          "updated": null
+        },
+        "e07100d36b22bcf8bb759f2f1abc7976ba472e47": {
+          "title": "Add VP != VNP manuscript and Lean.",
+          "updated": null
+        },
+        "4eaee87548250b2682affda7d05d947c05554bae": {
+          "title": "Merge pull request #4 from openai/codex/update-10-29",
+          "updated": null
+        },
+        "204e5f8f8a301d647f4bea76a5834e04fd2399ff": {
+          "title": "Align CM Hodge comparator declarations with the Lean solution",
+          "updated": null
+        },
+        "7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a": {
+          "title": "Merge pull request #3 from openai/codex/update-10-26",
+          "updated": null
+        },
+        "42907c9e999cc00d6abe7a50bfc1023250edd1b9": {
+          "title": "Update math/cs papers, formalizations, and verification data",
+          "updated": null
+        },
+        "1581d4cbdd69a0faf34b2089614fe2a814316a6a": {
+          "title": "Merge pull request #2 from openai/codex/lock-prs",
+          "updated": null
+        },
+        "2710f995ca1a469f236fda466400926d4a80cf4a": {
+          "title": "Lock pull request conversations when opened",
+          "updated": null
+        },
+        "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb": {
+          "title": "Merge pull request #1 from openai/codex/update-10-7",
+          "updated": null
+        },
+        "301488868beec11bfd897168433b0a64f5258559": {
+          "title": "Update manuscripts and Lean formalizations",
+          "updated": null
+        },
+        "adc7f1241b42e322a6451854ab7e4b4c146bf78a": {
+          "title": "Initial commit",
+          "updated": null
+        },
+        "231fff3d84657fd4e36282e32c099d048bbe6b68": {
+          "title": "Merge pull request #7 from openai/codex/update-12-04",
+          "updated": null
+        },
+        "14ea6cac63e09eabec378c78c21b8c106640cc33": {
+          "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+          "updated": null
+        }
+      },
+      "baselined": true,
+      "etag": "\"7c2c63cc0720ba0884cc6ec454e3d7c4b1f0302552e53e002925d2b5d4af17bc\"",
+      "last_modified": "Sat, 05 Dec 2026 01:03:54 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "rhlean": {
+      "seen": {
+        "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4": {
+          "title": "README: credit, statements, layout, download, build and checking guide",
+          "updated": null
+        },
+        "0fb9869c6e6d7b54b67de803af0e0be29d37fc22": {
+          "title": "Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis",
+          "updated": null
+        }
+      },
+      "baselined": true,
+      "etag": "\"857af6e5e125011b4d0190772c7be4610bf181270840f3b261b0dc0b2fa7f96a\"",
+      "last_modified": "Fri, 20 Nov 2026 15:13:33 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "ethblog": {
+      "seen": {
+        "https://ethdiscussion.blog/?p=189": {
+          "title": "OpenAI prompt that led to the ETH refutation",
+          "updated": null
+        },
+        "https://ethdiscussion.blog/?p=173": {
+          "title": "New Results Related to ETH",
+          "updated": null
+        },
+        "https://ethdiscussion.blog/?p=168": {
+          "title": "Lean Replications",
+          "updated": null
+        },
+        "https://ethdiscussion.blog/?p=146": {
+          "title": "Links To Other Work",
+          "updated": null
+        },
+        "https://ethdiscussion.blog/?p=22": {
+          "title": "ETH Refutation: Examination and Discussion",
+          "updated": null
+        }
+      },
+      "baselined": true,
+      "etag": "\"ba34d8cfa73b772e4387b82ce1e82e91\"",
+      "last_modified": "Thu, 12 Nov 2026 16:55:50 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "arxiv": {
+      "seen": {
+        "http://arxiv.org/abs/2611.35367": {
+          "title": "The Scratchpad Complexity of Autoregressive Multiplication with Hard Attention",
+          "updated": "2026-11-26T00:34:17Z"
+        },
+        "http://arxiv.org/abs/2611.35220": {
+          "title": "The Location-Dependent Knapsack Problem",
+          "updated": "2026-11-25T20:55:25Z"
+        },
+        "http://arxiv.org/abs/2611.35200": {
+          "title": "Explicit O(1) Tree Code",
+          "updated": "2026-11-25T20:37:28Z"
+        },
+        "http://arxiv.org/abs/2611.34921": {
+          "title": "Bound Entanglement with Negative Partial Transpose Exists",
+          "updated": "2026-11-25T18:58:48Z"
+        },
+        "http://arxiv.org/abs/2611.34897": {
+          "title": "Computing Normal-Form Correlated Equilibria in Extensive-Form Games is in PPAD",
+          "updated": "2026-11-25T18:48:36Z"
+        },
+        "http://arxiv.org/abs/2611.34814": {
+          "title": "Deterministic Verification and Computation of Real Matrix Products Have the Same Arithmetic Exponent",
+          "updated": "2026-11-25T18:01:25Z"
+        },
+        "http://arxiv.org/abs/2611.34803": {
+          "title": "$\\mathsf{AC}^0 \\not\\subseteq \\mathsf{BQAC}^0/\\mathsf{qpoly}$ via Sublinear-Degree Pauli Approximation",
+          "updated": "2026-11-25T17:53:53Z"
+        },
+        "http://arxiv.org/abs/2611.34740": {
+          "title": "Unitary Synthesis with a Unary Tracker",
+          "updated": "2026-11-25T17:19:01Z"
+        },
+        "http://arxiv.org/abs/2611.34734": {
+          "title": "From NP-Hardness to Exact Tractability Through Sample Abundance",
+          "updated": "2026-11-25T17:16:26Z"
+        },
+        "http://arxiv.org/abs/2611.34728": {
+          "title": "Low-degree hardness rules out eigenvalue tests but not eigenvector tests",
+          "updated": "2026-11-25T17:13:26Z"
+        },
+        "http://arxiv.org/abs/2611.34664": {
+          "title": "The asymptotic spectrum of tensors is connected",
+          "updated": "2026-11-25T16:35:00Z"
+        },
+        "http://arxiv.org/abs/2611.34501": {
+          "title": "New Insights into the Parameterized Complexity of Cutwidth",
+          "updated": "2026-11-25T14:54:52Z"
+        },
+        "http://arxiv.org/abs/2611.34242": {
+          "title": "Deterministic integer factorization from abundance decisions",
+          "updated": "2026-11-25T12:06:26Z"
+        },
+        "http://arxiv.org/abs/2611.34138": {
+          "title": "On the Hardness of Optimal CNOT Circuits",
+          "updated": "2026-11-26T06:19:02Z"
+        },
+        "http://arxiv.org/abs/2611.34107": {
+          "title": "Tropical and maximum colorful matchings in vertex-colored graphs",
+          "updated": "2026-11-25T10:12:46Z"
+        },
+        "http://arxiv.org/abs/2611.33928": {
+          "title": "Almost Tight Hardness of Approximation for $0$-Extension",
+          "updated": "2026-11-25T07:49:19Z"
+        },
+        "http://arxiv.org/abs/2611.33508": {
+          "title": "Merkle Trees Minimize Verifier Complexity in the ROM",
+          "updated": "2026-11-24T22:35:22Z"
+        },
+        "http://arxiv.org/abs/2611.33485": {
+          "title": "Fast Algorithms for Permanents of Permutationally-Dominant Matrices",
+          "updated": "2026-11-24T22:02:54Z"
+        },
+        "http://arxiv.org/abs/2611.33356": {
+          "title": "Approximate Counting and the Provability of Combinatorial Principles",
+          "updated": "2026-11-24T19:45:07Z"
+        },
+        "http://arxiv.org/abs/2611.33149": {
+          "title": "Envy-Free Cake-Cutting for Five Agents",
+          "updated": "2026-11-24T18:58:57Z"
+        },
+        "http://arxiv.org/abs/2611.33127": {
+          "title": "Winning and losing NoGo is PSPACE-complete",
+          "updated": "2026-11-24T18:51:59Z"
+        },
+        "http://arxiv.org/abs/2611.33126": {
+          "title": "A note on input-oblivious unambiguous hierarchies",
+          "updated": "2026-11-24T18:51:53Z"
+        },
+        "http://arxiv.org/abs/2611.32927": {
+          "title": "Algorithms and Complexity of Connectivity Switching in Graphs",
+          "updated": "2026-11-24T16:37:07Z"
+        },
+        "http://arxiv.org/abs/2611.32837": {
+          "title": "Communication Complexity of Disambiguations of Gap Hamming Distance",
+          "updated": "2026-11-24T15:50:14Z"
+        },
+        "http://arxiv.org/abs/2611.32633": {
+          "title": "Lower space bounds for polynomial-time quantum computation",
+          "updated": "2026-11-24T13:54:27Z"
+        },
+        "http://arxiv.org/abs/2611.32595": {
+          "title": "Degree-bounded Satisfiability of Local MPNNs with Sum Aggregation is NEXPTIME-hard",
+          "updated": "2026-11-25T07:47:06Z"
+        },
+        "http://arxiv.org/abs/2611.32313": {
+          "title": "Roman Hitting Functions",
+          "updated": "2026-11-24T10:10:28Z"
+        },
+        "http://arxiv.org/abs/2611.32163": {
+          "title": "Low-Degree Torus Approximations of the AND Function and $\\mathsf{ACC}^0$ Circuits",
+          "updated": "2026-11-24T08:15:48Z"
+        },
+        "http://arxiv.org/abs/2611.32095": {
+          "title": "Self-Reference and Relative Incompleteness: From Logical Obstructions to Hardness Hypotheses",
+          "updated": "2026-11-24T07:14:59Z"
+        },
+        "http://arxiv.org/abs/2611.32086": {
+          "title": "Asymptotically Optimal Two Source Extractors for Arbitrary Constant Entropy Rate",
+          "updated": "2026-11-24T07:10:05Z"
+        },
+        "http://arxiv.org/abs/2611.32060": {
+          "title": "Recognizing potentially planar degree sequences",
+          "updated": "2026-11-24T06:48:20Z"
+        },
+        "http://arxiv.org/abs/2611.31831": {
+          "title": "Breaking the Square-Root Space Barrier for Longest Increasing Subsequence",
+          "updated": "2026-11-24T02:28:43Z"
+        },
+        "http://arxiv.org/abs/2611.31236": {
+          "title": "Two messages suffice for quantum interactive proof systems",
+          "updated": "2026-11-23T18:59:31Z"
+        },
+        "http://arxiv.org/abs/2611.31145": {
+          "title": "Connecting \\textsc{$k$-Dimensional Matching} and \\textsc{Exact Cover by $k$-Sets}: A complete complexity classification of \\textsc{$k$-Partitioned 1-in-3-SAT} for planar, linear and $3$-connected instances",
+          "updated": "2026-11-23T18:15:43Z"
+        },
+        "http://arxiv.org/abs/2611.31004": {
+          "title": "Separating Kolmogorov-Loveland randomness from Martin-Löf randomness",
+          "updated": "2026-11-23T16:54:24Z"
+        },
+        "http://arxiv.org/abs/2611.30892": {
+          "title": "$\\mathrm{LogCFL} = \\mathrm{UAux}\\bigl(O(\\log n),\\mathrm{poly}(n)\\bigr)$",
+          "updated": "2026-11-23T15:56:04Z"
+        },
+        "http://arxiv.org/abs/2611.30887": {
+          "title": "A $(17/7-o(1))n$ Circuit Lower Bound for Binary-Encoded 3-SAT",
+          "updated": "2026-11-23T15:53:49Z"
+        },
+        "http://arxiv.org/abs/2611.30854": {
+          "title": "How Do Deep Networks Encode and Selectively Use Information? Shared Encoding and Conditional Signed Readout in Vision and Language Models",
+          "updated": "2026-11-23T15:31:58Z"
+        },
+        "http://arxiv.org/abs/2611.30657": {
+          "title": "Computational Complexity and Energy Landscapes of Coulomb Crystals",
+          "updated": "2026-11-23T13:20:46Z"
+        },
+        "http://arxiv.org/abs/2611.30432": {
+          "title": "Optimal XOR Lemmas for Information Complexity",
+          "updated": "2026-11-23T10:25:59Z"
+        },
+        "http://arxiv.org/abs/2611.37796": {
+          "title": "Three-Block Bounds for the Asymptotic Rank of Weighted Graph Tensors",
+          "updated": "2026-11-27T17:30:12Z"
+        },
+        "http://arxiv.org/abs/2611.37771": {
+          "title": "Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography",
+          "updated": "2026-11-27T17:11:20Z"
+        },
+        "http://arxiv.org/abs/2611.37642": {
+          "title": "Randomized versus deterministic optimization for convex and symmetric input classes",
+          "updated": "2026-11-27T15:49:22Z"
+        },
+        "http://arxiv.org/abs/2611.37552": {
+          "title": "Efficient adversaries",
+          "updated": "2026-11-27T14:47:06Z"
+        },
+        "http://arxiv.org/abs/2611.37549": {
+          "title": "Detecting autocatalytic cores: a simple proof of NP-completeness",
+          "updated": "2026-11-27T14:43:29Z"
+        },
+        "http://arxiv.org/abs/2611.37170": {
+          "title": "Edge Dominating Set is NP-complete on Chordal Graphs",
+          "updated": "2026-11-27T10:06:02Z"
+        },
+        "http://arxiv.org/abs/2611.37024": {
+          "title": "Foundations of Generative Solvability: Common-Success Coverage and Joint Resource Frontiers",
+          "updated": "2026-11-27T07:31:00Z"
+        },
+        "http://arxiv.org/abs/2611.36843": {
+          "title": "Compiling Low-Magic Protocols to have Short Messages",
+          "updated": "2026-11-27T03:26:29Z"
+        },
+        "http://arxiv.org/abs/2611.36704": {
+          "title": "Complete Rectangulations are no Easier to Guard",
+          "updated": "2026-11-26T22:39:31Z"
+        },
+        "http://arxiv.org/abs/2611.36680": {
+          "title": "Quantum Step Recursion: Complexity Classes, Exact Spectra, and Structural Separations",
+          "updated": "2026-11-26T22:04:21Z"
+        },
+        "http://arxiv.org/abs/2611.36285": {
+          "title": "The Asymptotic Rank of the Five-Cycle Tensor",
+          "updated": "2026-11-26T15:53:36Z"
+        },
+        "http://arxiv.org/abs/2611.36230": {
+          "title": "Solving One of Many Instances Is Almost as Hard as Solving One",
+          "updated": "2026-11-26T15:18:56Z"
+        },
+        "http://arxiv.org/abs/2611.36181": {
+          "title": "Rank Bounds for Half-Duplex Communication and a Linear Separation of Adversaries",
+          "updated": "2026-11-26T14:41:55Z"
+        },
+        "http://arxiv.org/abs/2611.36120": {
+          "title": "Graphical stability conditions for sparse matrix spaces: a two-sided gap",
+          "updated": "2026-11-26T14:05:21Z"
+        },
+        "http://arxiv.org/abs/2611.36070": {
+          "title": "Optimal prices for profit-maximizing envy-free allocations with general utilities",
+          "updated": "2026-11-26T13:18:59Z"
+        },
+        "http://arxiv.org/abs/2611.36034": {
+          "title": "Counting Is Easier than Optimizing Exponential Bounds in Ordered Quota Systems",
+          "updated": "2026-11-26T12:54:49Z"
+        },
+        "http://arxiv.org/abs/2611.35985": {
+          "title": "Solution-Space Geometry of Logarithmic-Width $K$-SAT and Self-Referential Hardness",
+          "updated": "2026-11-26T12:10:27Z"
+        },
+        "http://arxiv.org/abs/2611.35945": {
+          "title": "The Advice Complexity of Online AdWords with Hard Budgets",
+          "updated": "2026-11-26T11:36:02Z"
+        },
+        "http://arxiv.org/abs/2611.35830": {
+          "title": "Degree-$o(n)$ optimality of Approximate Message Passing",
+          "updated": "2026-11-26T09:48:25Z"
+        },
+        "http://arxiv.org/abs/2611.35630": {
+          "title": "A Representation-Independent Second-Moment Barrier for Nonadaptive Cyclic-Forrelation Estimators",
+          "updated": "2026-11-26T06:45:19Z"
+        },
+        "http://arxiv.org/abs/2611.35625": {
+          "title": "Mixed-Profile Recovery of Hidden Permutation Iterates",
+          "updated": "2026-11-26T06:36:37Z"
+        },
+        "http://arxiv.org/abs/2611.38941": {
+          "title": "Boolean Derivative Certificates and Maximal ANF Terms",
+          "updated": "2026-11-28T16:09:12Z"
+        },
+        "http://arxiv.org/abs/2611.38822": {
+          "title": "Promise Graph Coloring is NP-Hard",
+          "updated": "2026-11-28T13:34:34Z"
+        },
+        "http://arxiv.org/abs/2611.38707": {
+          "title": "A Dichotomy for Real Symmetric Ternary Holant$^*$ on Domain Four",
+          "updated": "2026-11-28T10:05:24Z"
+        },
+        "http://arxiv.org/abs/2611.38525": {
+          "title": "Asymptotic Spectral Geometry and the Complexity of Tensors",
+          "updated": "2026-11-28T04:55:31Z"
+        },
+        "http://arxiv.org/abs/2611.38240": {
+          "title": "No polynomial-time $\\frac78$-approximation algorithm for MAX SAT, assuming UGC and $\\mathsf{P} \\neq \\mathsf{NP}$",
+          "updated": "2026-11-27T19:57:52Z"
+        },
+        "http://arxiv.org/abs/2611.39749": {
+          "title": "Non-Evolvability of Monotone DNF under the Uniform Distribution",
+          "updated": "2026-11-29T15:12:48Z"
+        },
+        "http://arxiv.org/abs/2611.39623": {
+          "title": "Graphs of twin-width at most 2 have bounded mim-width",
+          "updated": "2026-11-29T12:37:51Z"
+        },
+        "http://arxiv.org/abs/2611.40233": {
+          "title": "Cal's Favourite Game Is NP-Hard: On the Hardness of Tenebrae Lux's Sliding Puzzles",
+          "updated": "2026-11-30T01:08:45Z"
+        },
+        "http://arxiv.org/abs/2611.40195": {
+          "title": "Shellsort on Random Interleavings of Sorted Chains Optimal Divisibility Tables and Unrestricted Bounds",
+          "updated": "2026-11-30T00:26:16Z"
+        },
+        "http://arxiv.org/abs/2611.40054": {
+          "title": "On the Proof of Friedgut's DNF Conjecture",
+          "updated": "2026-12-01T12:16:41Z"
+        },
+        "http://arxiv.org/abs/2611.39910": {
+          "title": "A closed-form nested-sum formula for fixed-size matchings on square tori",
+          "updated": "2026-11-29T17:34:16Z"
+        },
+        "http://arxiv.org/abs/2611.40889": {
+          "title": "On the Complexity of Minimal CNOT Circuit Synthesis",
+          "updated": "2026-11-30T10:38:34Z"
+        },
+        "http://arxiv.org/abs/2611.40880": {
+          "title": "Let There be Light: How Satisfiability Emerges from Periodic Shadows",
+          "updated": "2026-11-30T10:31:31Z"
+        },
+        "http://arxiv.org/abs/2611.40718": {
+          "title": "Tetris Survival is Hard with Only O Pieces",
+          "updated": "2026-11-30T09:01:43Z"
+        },
+        "http://arxiv.org/abs/2611.40648": {
+          "title": "Computing the Remoteness Function of Exact NIM(n,k) with $n \\leq 3k$",
+          "updated": "2026-11-30T08:13:12Z"
+        },
+        "http://arxiv.org/abs/2611.40522": {
+          "title": "Lowerbound for Minimum Spanning Tree",
+          "updated": "2026-11-30T06:03:20Z"
+        },
+        "http://arxiv.org/abs/2611.41566": {
+          "title": "Implications of Sub-Exponential Counting for Quantum Advantage",
+          "updated": "2026-11-30T16:32:45Z"
+        },
+        "http://arxiv.org/abs/2611.41514": {
+          "title": "Hardness of Learning Juntas and Decision Trees from Subexponential LWE",
+          "updated": "2026-12-01T16:30:55Z"
+        },
+        "http://arxiv.org/abs/2611.41431": {
+          "title": "Hamiltonian Property Testing via Block Encoding",
+          "updated": "2026-11-30T15:41:40Z"
+        },
+        "http://arxiv.org/abs/2611.41310": {
+          "title": "Fjords is hard on honeycomb trees",
+          "updated": "2026-11-30T14:44:26Z"
+        },
+        "http://arxiv.org/abs/2611.41792": {
+          "title": "Circuit complexity of $\\operatorname{CLIQUE}$ with a logarithmic negation budget",
+          "updated": "2026-11-30T18:19:30Z"
+        },
+        "http://arxiv.org/abs/2612.02338": {
+          "title": "Weighted Steiner Tree in Subexponential Time",
+          "updated": "2026-12-03T16:18:30Z"
+        },
+        "http://arxiv.org/abs/2612.02336": {
+          "title": "When do stateful traversals fuse?",
+          "updated": "2026-12-01T18:03:20Z"
+        },
+        "http://arxiv.org/abs/2612.02301": {
+          "title": "Approximating the Geometric Graph Distance: A Metric Relaxation, an Approximation Scheme, and Hardness",
+          "updated": "2026-12-01T17:45:16Z"
+        },
+        "http://arxiv.org/abs/2612.02300": {
+          "title": "Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs",
+          "updated": "2026-12-02T18:52:36Z"
+        },
+        "http://arxiv.org/abs/2612.02236": {
+          "title": "Exponential lower bounds on exact stabilizer rank of magic states",
+          "updated": "2026-12-01T17:10:39Z"
+        },
+        "http://arxiv.org/abs/2612.02217": {
+          "title": "How OpenAI Solved the $L_\\infty$-Norm Contraction Problem in Polynomial Time",
+          "updated": "2026-12-01T16:58:52Z"
+        },
+        "http://arxiv.org/abs/2612.02080": {
+          "title": "Reopening Pandora's Box: Complexity Results of Shift-Addition/Subtraction Sequences",
+          "updated": "2026-12-01T15:46:39Z"
+        },
+        "http://arxiv.org/abs/2612.01636": {
+          "title": "On the Arithmetic Complexity of Hypervolume Indicator Computation and Klee's Measure Problem: Lower Bounds via Reduction from the Permanent",
+          "updated": "2026-12-01T12:02:40Z"
+        },
+        "http://arxiv.org/abs/2612.01527": {
+          "title": "Untruncated Mollification and Explicit PTF Lower Bounds for Non-Gaussian Component Analysis",
+          "updated": "2026-12-01T10:59:33Z"
+        },
+        "http://arxiv.org/abs/2612.01022": {
+          "title": "How Many Tiles Does It Take to Build a Line in Expectation and with Confidence?",
+          "updated": "2026-12-01T05:41:49Z"
+        },
+        "http://arxiv.org/abs/2612.00999": {
+          "title": "Coefficient-space computation and arithmetic tensor complexity: Deterministic algorithms, integral descent, and smoothability",
+          "updated": "2026-12-01T05:27:26Z"
+        },
+        "http://arxiv.org/abs/2612.00857": {
+          "title": "Explicit Asymptotically Good Linear Tree Codes with Efficient Decoding",
+          "updated": "2026-12-01T03:44:09Z"
+        },
+        "http://arxiv.org/abs/2612.00841": {
+          "title": "Fifth-Power Lower Bounds for Products of Bounded-Degree Polynomials over Prime Fields",
+          "updated": "2026-12-01T03:24:11Z"
+        },
+        "http://arxiv.org/abs/2612.00811": {
+          "title": "Polynomial-Time Continuous Updates for Global Nash Convergence in Finite Games",
+          "updated": "2026-12-01T03:03:01Z"
+        },
+        "http://arxiv.org/abs/2612.00720": {
+          "title": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
+          "updated": "2026-12-03T06:27:01Z"
+        },
+        "http://arxiv.org/abs/2612.00487": {
+          "title": "The Complexity of Discrete Colonel Blotto Games",
+          "updated": "2026-11-30T22:43:33Z"
+        },
+        "http://arxiv.org/abs/2612.00464": {
+          "title": "Nearly Optimal Negation Bounds for Monotone Boolean Functions",
+          "updated": "2026-11-30T22:25:30Z"
+        },
+        "http://arxiv.org/abs/2612.00446": {
+          "title": "Quantum Step Recursion: Sharp Rank Characterization and Arithmetic Prediction Lower Bounds",
+          "updated": "2026-11-30T22:11:50Z"
+        },
+        "http://arxiv.org/abs/2612.00355": {
+          "title": "Optimal Gauss-Newton Methods: Lower Complexity Bounds and Matching Algorithms for Nonlinear Systems",
+          "updated": "2026-11-30T20:56:42Z"
+        },
+        "http://arxiv.org/abs/2612.00305": {
+          "title": "Improved Bounds on Half-Duplex Communication Complexity",
+          "updated": "2026-11-30T20:16:13Z"
+        },
+        "http://arxiv.org/abs/2612.00296": {
+          "title": "Quantum Authentication: Security against Authentication and Verification Queries",
+          "updated": "2026-11-30T20:10:11Z"
+        },
+        "http://arxiv.org/abs/2612.04105": {
+          "title": "The $κρ^2=1$ Threshold: Noise Breaks the Birthday Scale",
+          "updated": "2026-12-02T16:22:45Z"
+        },
+        "http://arxiv.org/abs/2612.04069": {
+          "title": "The Fine Structure of the Field of Sets for the Broken Mosquito Screen Problem",
+          "updated": "2026-12-02T16:04:06Z"
+        },
+        "http://arxiv.org/abs/2612.03901": {
+          "title": "Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms",
+          "updated": "2026-12-03T09:42:40Z"
+        },
+        "http://arxiv.org/abs/2612.03765": {
+          "title": "Alice, Bob, and Relational Structures",
+          "updated": "2026-12-02T12:49:52Z"
+        },
+        "http://arxiv.org/abs/2612.04325": {
+          "title": "Deterministic vs. randomized query complexity",
+          "updated": "2026-12-02T18:48:48Z"
+        },
+        "http://arxiv.org/abs/2612.04280": {
+          "title": "Catalytic P systems with one catalyst are computationally complete",
+          "updated": "2026-12-02T18:20:52Z"
+        },
+        "http://arxiv.org/abs/2612.04782": {
+          "title": "Feasible Proofs of the Lovász Local Lemma",
+          "updated": "2026-12-03T01:07:16Z"
+        },
+        "http://arxiv.org/abs/2612.04763": {
+          "title": "Average-Case Shellsort: Pass-Comparison Tradeoffs and Deterministic Construction",
+          "updated": "2026-12-03T00:30:34Z"
+        },
+        "http://arxiv.org/abs/2612.04697": {
+          "title": "Tight Half-Duplex Communication Bounds with Adversary",
+          "updated": "2026-12-02T22:34:04Z"
+        },
+        "http://arxiv.org/abs/2612.04664": {
+          "title": "Huge Squares, Hot Tiles, Tiny Logs: $N\\times N$ Squares from $O(\\log^* N)$ Tile Types in the High-Temperature Two-Handed Assembly Model",
+          "updated": "2026-12-02T21:45:57Z"
+        },
+        "http://arxiv.org/abs/2612.04558": {
+          "title": "Constant-Factor Hardness of Treewidth and Related Parameters",
+          "updated": "2026-12-02T19:37:50Z"
+        },
+        "http://arxiv.org/abs/2612.04549": {
+          "title": "The parameterized diameter problem for permutation groups",
+          "updated": "2026-12-02T19:33:27Z"
+        },
+        "http://arxiv.org/abs/2612.05360": {
+          "title": "The Complexity of Connecting Polygons",
+          "updated": "2026-12-03T09:46:28Z"
+        },
+        "http://arxiv.org/abs/2612.05167": {
+          "title": "DNFs and d-Ds are Superpolynomially Separated",
+          "updated": "2026-12-03T07:43:40Z"
+        },
+        "http://arxiv.org/abs/2612.05160": {
+          "title": "One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes",
+          "updated": "2026-12-03T07:41:23Z"
+        },
+        "http://arxiv.org/abs/2612.05091": {
+          "title": "Resolution Proofs of Hamiltonian-type Problems in Expanders",
+          "updated": "2026-12-03T06:46:22Z"
+        },
+        "http://arxiv.org/abs/2612.05064": {
+          "title": "When Waves Compete: Complexity and the Price of Decoupling in Multi-Wave Bottleneck Transportation",
+          "updated": "2026-12-03T06:12:30Z"
+        },
+        "http://arxiv.org/abs/2612.06123": {
+          "title": "Uniform Subexponential $\\mathsf{TC}^0$-Frege Refutations of CNFs",
+          "updated": "2026-12-03T17:30:51Z"
+        },
+        "http://arxiv.org/abs/2612.06110": {
+          "title": "An $Ω(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties",
+          "updated": "2026-12-03T17:25:29Z"
+        },
+        "http://arxiv.org/abs/2612.05892": {
+          "title": "The Complexity of Computing Homology and Homotopy Groups of Finite Topological Spaces",
+          "updated": "2026-12-03T15:16:59Z"
+        },
+        "http://arxiv.org/abs/2612.05879": {
+          "title": "Equitable Increasing Decompositions of Permutations",
+          "updated": "2026-12-03T15:10:58Z"
+        },
+        "http://arxiv.org/abs/2612.05853": {
+          "title": "Hardness of Approximation in $\\exists\\mathbb{R}$: Collinearity Logic, Order Types, and Stretchability",
+          "updated": "2026-12-03T14:54:44Z"
+        },
+        "http://arxiv.org/abs/2612.05835": {
+          "title": "New Perspectives on Depth-2 Linear Circuits",
+          "updated": "2026-12-03T14:46:07Z"
+        },
+        "http://arxiv.org/abs/2612.05707": {
+          "title": "Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph",
+          "updated": "2026-12-03T13:48:33Z"
+        },
+        "http://arxiv.org/abs/2612.06204": {
+          "title": "Shallow quantum circuits beat prime modular circuits",
+          "updated": "2026-12-03T18:18:10Z"
+        }
+      },
+      "baselined": true,
+      "etag": null,
+      "last_modified": null,
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "f1007": {
+      "seen": {
+        "tag:blogger.com,1999:blog-3722233.post-9134605262994184121": {
+          "title": "Reflections on the lower bound on Matrix Mult",
+          "updated": "2026-11-29T16:50:59.669-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-232253208386917045": {
+          "title": "VP ≠ VNP",
+          "updated": "2026-11-24T16:28:27.273-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-7431641230173201702": {
+          "title": "Why read proofs anymore?",
+          "updated": "2026-11-23T07:38:59.815-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-4252903294312500744": {
+          "title": "How Will We Judge?",
+          "updated": "2026-11-19T09:15:02.849-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-8785625913510631891": {
+          "title": "A More Impressive Use of AI than Proving the Unique Game Conjecture",
+          "updated": "2026-11-15T09:59:35.132-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-5606902564828474212": {
+          "title": "Fall Jobs Post 2026",
+          "updated": "2026-11-11T10:38:02.731-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-5002127439597736207": {
+          "title": "Demaine-Gasarch-Hajiaghayi have written a book that is a sequel to Garey and Johnson",
+          "updated": "2026-11-08T21:28:04.795-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-7880671642388461539": {
+          "title": "Another Step Towards Optiland",
+          "updated": "2026-11-04T10:45:09.437-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-1239647937217788194": {
+          "title": "3SUM and APSP and ETH, Oh My!",
+          "updated": "2026-11-01T16:59:42.769-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-3254656705984379798": {
+          "title": "The Exponential Time Refutation",
+          "updated": "2026-10-29T20:02:17.510-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-6782882136437862707": {
+          "title": "When is it plausible that a result is optimal?",
+          "updated": "2026-12-05T11:29:30.836-06:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-4959195466022730386": {
+          "title": "Reading Messy Proofs",
+          "updated": "2026-10-21T13:32:02.493-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-371291255107737133": {
+          "title": "AI, Math, the document-drop. Non-Tech Thoughts",
+          "updated": "2026-10-19T04:34:19.339-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-4753749875801360584": {
+          "title": "Complexity and Lean",
+          "updated": "2026-10-15T10:21:35.597-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-5568165131471474496": {
+          "title": "Conjectures that I thought would not be proved in my lifetime....were",
+          "updated": "2026-10-12T10:18:55.309-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-3480016448434581979": {
+          "title": "Open No More",
+          "updated": "2026-10-07T10:42:22.797-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-4830946252279413513": {
+          "title": "How many humans does it take to make tech seem human? Do you want to be one of them?",
+          "updated": "2026-10-05T10:28:50.429-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-7859479834608702913": {
+          "title": "Does Programming Help You Understand Complexity?",
+          "updated": "2026-09-30T10:52:36.846-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-4420557289212328759": {
+          "title": "What is the point of AI-disclosure?",
+          "updated": "2026-09-28T08:39:20.011-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-6013148373450142380": {
+          "title": "The New STOC Rules for the AI Era",
+          "updated": "2026-09-23T10:18:39.911-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-479014441343079924": {
+          "title": "I don't care about majors, minors, or honors programs. Do you?",
+          "updated": "2026-09-20T14:13:11.094-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-3104091057580982964": {
+          "title": "AI and Manufacturing Redux",
+          "updated": "2026-09-17T09:54:56.030-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-8718397106007554624": {
+          "title": "Math, AI, and the Navier-Stokes Equations",
+          "updated": "2026-09-14T07:42:50.866-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-6472714798888176183": {
+          "title": "Navier-Stokes and Lean",
+          "updated": "2026-09-10T14:06:10.960-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-6658559765577405589": {
+          "title": "Richard Stearns (1936-2026)",
+          "updated": "2026-09-04T16:07:15.069-05:00"
+        },
+        "tag:blogger.com,1999:blog-3722233.post-284568056107691112": {
+          "title": "Uneasy Lies the Head that Wears the Crown",
+          "updated": "2026-12-03T09:09:55.537-06:00"
+        }
+      },
+      "baselined": true,
+      "etag": null,
+      "last_modified": "Sun, 06 Dec 2026 15:03:18 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "a1108": {
+      "seen": {
+        "https://scottaaronson.blog/?p=10387": {
+          "title": "Every call",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10379": {
+          "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10362": {
+          "title": "I’ve been drinking wine in my kitchen",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10359": {
+          "title": "Moar Videos and Links",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10344": {
+          "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10321": {
+          "title": "More podcasts, conversations, talks",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10318": {
+          "title": "Dana’s talk on OpenAI’s proof of the Unique Games Conjecture, now on YouTube!",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10295": {
+          "title": "Aaronson-Ambainis Conjecture proved! (By AI, of course)",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10283": {
+          "title": "Thoughts on a historic week",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10270": {
+          "title": "Podcasts about the Topic: Part III, with Brian Greene",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10405": {
+          "title": "Now It Can Be Told",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10425": {
+          "title": "Two podcasts about the quasi-cryptocalypse!",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10430": {
+          "title": "Facts only",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10448": {
+          "title": "Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman",
+          "updated": null
+        },
+        "https://scottaaronson.blog/?p=10454": {
+          "title": "BQP lives another day!",
+          "updated": null
+        }
+      },
+      "baselined": true,
+      "etag": "\"e2631485e8ea6c5a582219cb6c01460f\"",
+      "last_modified": "Sat, 05 Dec 2026 21:53:13 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    },
+    "viola": {
+      "seen": {
+        "http://emanueleviola.wordpress.com/?p=1864": {
+          "title": "Welcome to the golden age of computational complexity theory",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1854": {
+          "title": "VP != VNP: “I do not complain, the antelope falls with the arrow”",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1848": {
+          "title": "mathematics of the impossible: update",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1842": {
+          "title": "What happened in fall 2026: AI and P vs NP",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1836": {
+          "title": "nothing left to prove song, and a ripoff of my heroic age post?",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1828": {
+          "title": "STOC submissions are online, a dream finally come true!",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1811": {
+          "title": "On ETH, 3SUM, integer multiplication, etc being false",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1805": {
+          "title": "We, the community, must build our own AI telescope for math",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1798": {
+          "title": "Will literature survive?",
+          "updated": null
+        },
+        "http://emanueleviola.wordpress.com/?p=1794": {
+          "title": "OpenAI should release unsuccessful prompts",
+          "updated": null
+        }
+      },
+      "baselined": true,
+      "etag": null,
+      "last_modified": "Thu, 26 Nov 2026 18:09:28 GMT",
+      "last_success_at": "2026-12-06T16:40:35Z",
+      "last_checked_at": "2026-12-06T16:40:35Z"
+    }
+  },
+  "last_all_ok_at": "2026-12-06T16:40:35Z",
+  "filed": [
+    "d22764c5fef5f2be454ab2fead876aebb06df54a",
+    "96298aa78ce6f9a45186a76bb01d70faf7bfa4fc",
+    "ae3d61302f79f0a920f3b2515ea3deea0d52d777",
+    "16c862a5e6dfd55a381a7a7166453c8e901dc2ed",
+    "1cef22ba32e816f000641a3fbe80fede475674f1",
+    "9451538a125af2e90e74459c33e1c1b2dd64ef8a",
+    "902608357c8ea539e0fd4d288ea50bd384504031",
+    "7b5c9d4fd98542a3f8b07868de19e8b70512f6b9",
+    "8af3344eda92b023ae6ccfc8364c9fc73a755ccf",
+    "799d4665bd79b0338c67b60fe4183608e69ecc54",
+    "0da08b7b13ff292fc135a66222fa6ebca8272625",
+    "7b73ce9cfb7689e6f787ee89bfe8fe6f7930a32f",
+    "c52a1f0202771463d3fe488bf3832290f2baf982",
+    "78f96f883d63782e843d21332b83ca89b7fbc859",
+    "bf8eb9d891c06b0425beeff3627eebde2ff27b3d",
+    "12a666899694c56715fd2eec61231db409482083",
+    "2f6a656155f8e7faa1f02f0e6aeb55fd9636deef",
+    "7d2dd6e8cae003999d0e6c6ddec3e6acdb2b8851",
+    "c132e100bb873e42e73e0389d7b9c28aeaa42d09",
+    "fa9d940d0ffaa49cea4a72a377317fee71fe1c36",
+    "955b74f51c1830fbaa03c450c80ba4fdc61c1dae",
+    "e3def751f997da963f9c439b1e722bc464b4886f",
+    "4787cdc6d1348b6ef22e8ac39306f6e89e936855",
+    "0202c5e26528af7eb4e0cfde120d327c0884e212",
+    "606bc0e645a174aa5ca8a24fcd81a45249f0fd37",
+    "d2043d220c8b2369362e1d95688aec4225c6eb36"
+  ]
+}
