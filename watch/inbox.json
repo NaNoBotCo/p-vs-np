@@ -1,0 +1,123 @@
+[
+  {
+    "id": "9451538a125af2e90e74459c33e1c1b2dd64ef8a",
+    "source_id": "a1108",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "Now It Can Be Told",
+    "url": "https://scottaaronson.blog/?p=10405",
+    "published_at": "2026-11-30T18:17:02Z",
+    "observed_at": "2026-11-30T18:23:30Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "902608357c8ea539e0fd4d288ea50bd384504031",
+    "source_id": "anth",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #66 from anthropics/lattice-papers",
+    "url": "https://github.com/anthropics/formal-math/commit/487d55985d80f85f6b749248c513ec43eae38336",
+    "published_at": "2026-11-30T22:47:28Z",
+    "observed_at": "2026-11-30T22:54:58Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "7b5c9d4fd98542a3f8b07868de19e8b70512f6b9",
+    "source_id": "anth",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Add lattices: four papers and their Lean formalization",
+    "url": "https://github.com/anthropics/formal-math/commit/44431b0b294e191241f480adc840c811fda1f44e",
+    "published_at": "2026-11-30T20:54:18Z",
+    "observed_at": "2026-11-30T22:54:58Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "bf8eb9d891c06b0425beeff3627eebde2ff27b3d",
+    "source_id": "a1108",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "Two podcasts about the quasi-cryptocalypse!",
+    "url": "https://scottaaronson.blog/?p=10425",
+    "published_at": "2026-12-02T16:13:25Z",
+    "observed_at": "2026-12-02T16:19:35Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "12a666899694c56715fd2eec61231db409482083",
+    "source_id": "anth",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #72 from anthropics/isp-hilbert-spaces",
+    "url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "published_at": "2026-12-02T18:16:55Z",
+    "observed_at": "2026-12-02T18:20:25Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "2f6a656155f8e7faa1f02f0e6aeb55fd9636deef",
+    "source_id": "anth",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof)",
+    "url": "https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b",
+    "published_at": "2026-12-02T18:08:15Z",
+    "observed_at": "2026-12-02T18:20:25Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "7d2dd6e8cae003999d0e6c6ddec3e6acdb2b8851",
+    "source_id": "a1108",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "Facts only",
+    "url": "https://scottaaronson.blog/?p=10430",
+    "published_at": "2026-12-02T19:50:53Z",
+    "observed_at": "2026-12-02T19:50:53Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "4787cdc6d1348b6ef22e8ac39306f6e89e936855",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #7 from openai/codex/update-12-04",
+    "url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "published_at": "2026-12-05T01:03:54Z",
+    "observed_at": "2026-12-05T01:08:00Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "0202c5e26528af7eb4e0cfde120d327c0884e212",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+    "url": "https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33",
+    "published_at": "2026-12-05T00:56:16Z",
+    "observed_at": "2026-12-05T01:08:00Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "d2043d220c8b2369362e1d95688aec4225c6eb36",
+    "source_id": "a1108",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "BQP lives another day!",
+    "url": "https://scottaaronson.blog/?p=10454",
+    "published_at": "2026-12-05T19:29:54Z",
+    "observed_at": "2026-12-05T19:43:19Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "4ad1d6ff3e334f3d1876e85949f373f1e1bde547",
+    "source_id": "f1007",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "Cryptography Primer",
+    "url": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
+    "published_at": "2026-12-09T15:04:05Z",
+    "observed_at": "2026-12-09T15:11:37Z",
+    "note": "New item in the source."
+  }
+]
