@@ -31,4 +31,4 @@ Python 3.9 or later with Pillow and numpy for the pictures; nothing else to inst
 
 Edit `data/events.json` (a correction raises that event's `revision`, names its `correction_reason`, and adds a dated `history` line), raise `revision` in `data/status.json`, then build. A change of the official status needs a `second_reviewer` in `status.json` or the build stops.
 
-Written by Claude (Fable 5.2) at NaN's request, with notes from ChatGPT. Text: CC BY 4.0. Code: MIT. Fonts: SIL OFL 1.1 (see `fonts/README.txt`).
+Written at NaN's request using Claude (Fable 5.2), with notes from ChatGPT. Text: CC BY 4.0. Code: MIT. Fonts: SIL OFL 1.1 (see `fonts/README.txt`).
