@@ -1,0 +1,35 @@
+[
+  {
+    "id": "d6790353fffb9a8139c654759dc2af8ccdf72e5a",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #10 from openai/codex/update-12-19",
+    "url": "https://github.com/openai/math/commit/25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "published_at": "2026-12-20T01:19:35Z",
+    "observed_at": "2026-12-20T01:24:57Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "381bf15963e24af87b151c21e52d39b3c408f2b1",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Add December 19 mathematics manuscripts and Lean formalizations",
+    "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+    "published_at": "2026-12-20T01:14:40Z",
+    "observed_at": "2026-12-20T01:24:57Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "a6689fc00cf23509a7ec2998dc3895384c5a33fe",
+    "source_id": "viola",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "Quanta’s article on the disproof of ETH implicitly misrepresents my position",
+    "url": "https://emanueleviola.wordpress.com/2026/12/23/quantas-article-on-the-disproof-of-eth-implicitly-misrepresents-my-position/",
+    "published_at": "2026-12-23T14:51:42Z",
+    "observed_at": "2026-12-23T14:56:12Z",
+    "note": "New item in the source."
+  }
+]
