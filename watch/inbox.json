@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d6790353fffb9a8139c654759dc2af8ccdf72e5a",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #10 from openai/codex/update-12-19",
+    "url": "https://github.com/openai/math/commit/25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "published_at": "2026-12-20T01:19:35Z",
+    "observed_at": "2026-12-20T01:24:57Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "381bf15963e24af87b151c21e52d39b3c408f2b1",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Add December 19 mathematics manuscripts and Lean formalizations",
+    "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+    "published_at": "2026-12-20T01:14:40Z",
+    "observed_at": "2026-12-20T01:24:57Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "a6689fc00cf23509a7ec2998dc3895384c5a33fe",
+    "source_id": "viola",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "Quanta’s article on the disproof of ETH implicitly misrepresents my position",
+    "url": "https://emanueleviola.wordpress.com/2026/12/23/quantas-article-on-the-disproof-of-eth-implicitly-misrepresents-my-position/",
+    "published_at": "2026-12-23T14:51:42Z",
+    "observed_at": "2026-12-23T14:56:12Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "e12b803fb8c3cc1d4b5e1ba75fba95cdcd0a209d",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #11 from openai/codex/update-12-25",
+    "url": "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15",
+    "published_at": "2026-12-27T07:10:00Z",
+    "observed_at": "2026-12-27T08:37:58Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "132f008857906f7ddd1ee350be4f51b37493b6cc",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Add December 25 mathematics manuscripts and Lean formalizations",
+    "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+    "published_at": "2026-12-27T06:53:23Z",
+    "observed_at": "2026-12-27T08:37:58Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "e51d6dd132d12aa6b73ca38ac7ec52b1daaad846",
+    "source_id": "viola",
+    "source_type": "expert",
+    "kind": "new",
+    "title": "News on correlation bounds",
+    "url": "https://emanueleviola.wordpress.com/2026/12/28/news-on-correlation-bounds/",
+    "published_at": "2026-12-28T22:27:01Z",
+    "observed_at": "2026-12-29T00:39:10Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "14c22f938ebfc8fecfc2a0f8ab583982a3987e2d",
+    "source_id": "arxiv",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Watching Systems on Interval Graphs: A Quasi-Polynomial-Time Algorithm",
+    "url": "https://arxiv.org/abs/2612.42816",
+    "published_at": "2026-12-26T13:57:44Z",
+    "observed_at": "2026-12-29T07:43:16Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "df1e320a234ea8a53529341d3be4bf27f2d3e0d3",
+    "source_id": "arxiv",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Maximum Rectilinear and Pseudolinear Crossing Numbers: Complexity, Separation, and Coordinate Bounds",
+    "url": "https://arxiv.org/abs/2612.47140",
+    "published_at": "2026-12-29T18:38:39Z",
+    "observed_at": "2026-12-30T09:56:40Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "5b686d7bbad469e4947f2413b1213c20a294dd6e",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Merge pull request #12 from openai/codex/update-12-31",
+    "url": "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+    "published_at": "2026-12-31T22:34:17Z",
+    "observed_at": "2027-01-01T00:15:24Z",
+    "note": "New item in the source."
+  },
+  {
+    "id": "30240c8e2f630f3b9ebf61cfe3f58d777621abf4",
+    "source_id": "oai",
+    "source_type": "primary",
+    "kind": "new",
+    "title": "Add December 31 mathematics manuscripts and Lean formalizations",
+    "url": "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a",
+    "published_at": "2026-12-31T22:12:31Z",
+    "observed_at": "2027-01-01T00:15:24Z",
+    "note": "New item in the source."
+  }
+]
